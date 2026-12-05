@@ -1,0 +1,26 @@
+# Aurora Theme project memory
+
+Aurora Theme is Marcelo Marcon’s FreeCAD UI theme. The target installation is FreeCAD 1.1.4 on Fedora. Keep the source, identifiers, comments, documentation and user-visible theme strings in English. Preserve upstream artwork attribution in Icon-Sources.txt and the SVG metadata.
+
+## Design and entry points
+
+- Light panels and inputs, graphite viewport (#343D49), compact Model/Tasks tabs, 24 px command icons, teal and copper modeling accents. Keep focus and disabled states distinguishable. The user prefers native UI adjustments when a simple drag or preference suffices.
+- Install this repository as Mod/Aurora-Theme. The root package.xml registers the native preference pack. The display name and pack directory are both Aurora Theme. The Qt icon theme ID is AuroraTheme.
+- InitGui.py and Aurora Theme/post.FCMacro both dispatch to Aurora Theme/startup.py. The latter establishes the Qt icon search path, applies command icons after workbench activation and starts sidebar.py. Keep these entry points consistent when renaming or packaging.
+- Aurora Theme/Aurora-Theme.qss controls widgets. Aurora Theme/Aurora Theme.cfg sets the viewport and other preferences. The icon catalog is in Aurora Theme/icons/AuroraTheme/scalable. The native ZIP must have Aurora-Theme/package.xml exactly one directory below its root.
+
+## Completed work
+
+- Migrated the project to the Aurora name and English, and recorded Marcelo Marcon as author. Added explicit light input backgrounds and text colors, softened the borders of groups and Start page cards, and packaged the sidebar and icons with the stylesheet.
+- Six operations have original designs: Sketch, Pad, Pocket, Hole, Fillet and Chamfer. Most other assets are palette adaptations of FreeCAD 1.1.4 SVGs. The Windows checkout contained 1,574 scalable SVGs at review time. Upstream has both Warning.svg and warning.svg; check filename case when building for Linux.
+- Fedora screenshots from December 5, 2026 show the graphite viewport, compact panels and many themed toolbar icons across Part Design, Part, Sketcher, Draft, Points, Assembly and Spreadsheet. They also show legacy-colored workbench tabs and the additive/subtractive primitive buttons. Screenshots alone do not identify every command or its enabled state.
+- Version 1.1.1 updates the workbench activation actions and the displayed WbTabBar icons, and handles child actions and the selected toolbar icon of split buttons. FreeCAD 1.1.4 source references: src/Gui/Action.cpp, src/Gui/WorkbenchSelector.cpp and src/Mod/PartDesign/Gui/CommandPrimitive.cpp.
+
+## Verification and next steps
+
+1. On Fedora, restart with the updated checkout. Compare the seven workbench tabs, including Sketcher, Draft and Assembly. In Part Design, choose a different additive and subtractive primitive and verify that the main button follows the most recent choice.
+2. Exercise Sketcher in sketch edit mode, Points with a point cloud, Assembly with an active assembly, and Spreadsheet with an open sheet and selected cells. The original screenshots showed EngineBlock and several disabled commands. Record tooltip, command ID, enabled state and workbench for any remaining mismatches.
+3. Check shared navigation controls, body/sketch task buttons, and Draft's auxiliary toolbar separately. Some widgets assign pixmaps directly or rebuild their buttons. Trace the actual resource and caller before adding duplicate SVGs.
+4. For regressions, compare the same document and UI state on Fedora. Locally, verify XML/SVG parsing, render changed icons at 24 px, test the selector and split buttons with Qt, then verify the ZIP contains the current checkout and excludes .git. Local Qt component tests do not establish full FreeCAD behavior.
+
+Update this file when a design decision changes, a Fedora result is reported, or a remaining mismatch is resolved. Keep installation instructions in README.md.

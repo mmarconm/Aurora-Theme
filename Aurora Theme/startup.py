@@ -2,7 +2,7 @@ import runpy
 from pathlib import Path
 import FreeCAD as App
 import FreeCADGui as Gui
-from PySide import QtGui, QtCore
+from PySide import QtGui, QtCore, QtWidgets
 
 def initialize_aurora_theme():
     prefs = App.ParamGet("User parameter:BaseApp/Preferences/MainWindow")
@@ -20,31 +20,81 @@ def initialize_aurora_theme():
 
     cache = {}
 
+    def load_icon(key):
+        path = icon_files.get(key)
+        if path is None:
+            return None
+        if key not in cache:
+            icon = QtGui.QIcon(str(path))
+            cache[key] = None if icon.pixmap(24, 24).isNull() else icon
+        return cache[key]
+
+    def apply_icon(action, icon):
+        if icon is not None and action.icon().cacheKey() != icon.cacheKey():
+            action.setIcon(icon)
+
+    def update_workbench_tabs(actions, window):
+        # FreeCAD copies the activation action's icon when constructing each tab.
+        workbenches = Gui.listWorkbenches()
+        by_key = {}
+        by_label = {}
+        for action in actions:
+            name = action.objectName()
+            resource = getattr(workbenches.get(name), "Icon", "")
+            icon = load_icon(Path(resource).stem) if isinstance(resource, str) else None
+            if icon is None:
+                icon = load_icon(name)
+            if icon is None:
+                continue
+            if not action.icon().isNull():
+                by_key[action.icon().cacheKey()] = icon
+            by_label[action.text()] = icon
+            apply_icon(action, icon)
+        for selector in window.findChildren(QtWidgets.QWidget, "WbTabBar"):
+            for bar in selector.findChildren(QtWidgets.QTabBar):
+                for index in range(bar.count()):
+                    current = bar.tabIcon(index)
+                    if current.isNull():  # Respect text-only mode.
+                        continue
+                    icon = by_key.get(current.cacheKey()) or by_label.get(bar.tabText(index))
+                    if icon is not None and icon.cacheKey() != current.cacheKey():
+                        bar.setTabIcon(index, icon)
+
     def update_command_icons():
         if not is_theme_active():
             return
+        window = Gui.getMainWindow()
+        groups = {}
         for name in Gui.Command.listAll():
             command = Gui.Command.get(name)
             if not command:
                 continue
             try:
+                actions = command.getAction()
                 resource = command.getInfo().get("pixmap") or name
             except (RuntimeError, TypeError, ValueError):
                 continue
-            icon_file = icon_files.get(Path(resource).stem) or icon_files.get(name)
-            if not icon_file:
-                continue
-            try:
-                actions = command.getAction()
-            except (RuntimeError, TypeError):
-                continue
-            if len(actions) == 1:
-                if icon_file not in cache:
-                    icon = QtGui.QIcon(str(icon_file))
-                    cache[icon_file] = None if icon.pixmap(24, 24).isNull() else icon
-                icon = cache[icon_file]
-                if icon is not None and actions[0].icon().cacheKey() != icon.cacheKey():
-                    actions[0].setIcon(icon)
+            if name == "Std_Workbench":
+                update_workbench_tabs(actions, window)
+            elif len(actions) == 1:
+                apply_icon(actions[0], load_icon(Path(resource).stem) or load_icon(name))
+            elif actions:
+                # Each child can represent a different operation or a separator.
+                for child in actions:
+                    apply_icon(child, load_icon(child.objectName()) or load_icon(child.whatsThis()))
+                groups[name] = actions
+
+        # Split buttons have a separate parent action and remember the last tool.
+        for toolbar in window.findChildren(QtWidgets.QToolBar):
+            for parent in toolbar.actions():
+                children = groups.get(parent.objectName())
+                if not children or parent.parent() is None:
+                    continue
+                index = parent.parent().property("defaultAction")
+                if isinstance(index, int) and 0 <= index < len(children):
+                    child = children[index]
+                    if not child.isSeparator() and not child.icon().isNull():
+                        apply_icon(parent, child.icon())
 
     def schedule_icon_update(*args):
         QtCore.QTimer.singleShot(0, update_command_icons)
