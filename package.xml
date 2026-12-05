@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<package format="1" xmlns="https://wiki.freecad.org/Package_Metadata">
+  <name>Aurora Theme</name><version>1.1.0</version>
+  <description>A light theme for FreeCAD 1.1.4 with icons for the built-in workbenches and a compact sidebar.</description>
+  <author>Marcelo Marcon</author>
+  <license file="LICENSE">LGPL-2.1-or-later</license>
+  <content><preferencepack><name>Aurora Theme</name><type>Theme</type>
+    <tag>light</tag><file>Aurora-Theme.qss</file>
+  </preferencepack><workbench><name>Aurora Theme UI</name><subdirectory>.</subdirectory></workbench></content>
+</package>

@@ -1,0 +1,11 @@
+[Icon Theme]
+Name=Aurora Theme
+Comment=Part Design
+Inherits=FreeCAD-default,hicolor
+Directories=scalable
+
+[scalable]
+Size=24
+Type=Scalable
+MinSize=8
+MaxSize=256
