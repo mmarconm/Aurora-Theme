@@ -12,6 +12,8 @@ def initialize_aurora_theme():
     if not is_theme_active():
         return
     theme_directory = Path(App.getUserAppDataDir()) / "Mod" / "Aurora-Theme" / "Aurora Theme"
+    if "Inter" not in QtGui.QFontDatabase().families():
+        QtGui.QFontDatabase.addApplicationFont(str(theme_directory / "fonts" / "Inter.ttf"))
     icon_path = str(theme_directory / "icons")
     search_paths = list(QtGui.QIcon.themeSearchPaths())
     QtGui.QIcon.setThemeSearchPaths([icon_path] + [p for p in search_paths if p != icon_path])

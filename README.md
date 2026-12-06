@@ -16,6 +16,8 @@ Aurora Theme is a light theme for FreeCAD 1.1.4 with a graphite 3D background, i
 
 See [icon sources and credits](Icon-Sources.txt) for the original artwork.
 
+The package includes Inter for interface text. FreeCAD loads it automatically when Aurora Theme is active. See the [font license](Aurora%20Theme/fonts/OFL.txt).
+
 ## Removal
 
 Select your previous theme and restart FreeCAD. To uninstall Aurora Theme, close FreeCAD and remove the `Mod/Aurora-Theme` directory. Earlier standalone experimental installers are managed separately.

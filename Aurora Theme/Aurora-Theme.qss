@@ -2891,8 +2891,14 @@ QDockWidget[windowTitle="Model"] QSplitter::handle:vertical:hover {
 /* Aurora Theme v6: compact typography and a continuous sidebar. */
 QDockWidget QTreeView, Gui--TreeWidget, Gui--PropertyEditor--PropertyEditor,
 QTabBar, QMenuBar, QMenu, QToolBar QToolButton, QStatusBar, QStatusBar QLabel,
+QDockWidget QLabel, QDockWidget QCheckBox, QDockWidget QPushButton,
+QDialog QLabel, QDialog QAbstractButton, QDialog QComboBox, QDialog QLineEdit,
+QDialog QAbstractSpinBox, QDialog QGroupBox, QDialog QAbstractItemView {
+    font-family: "Inter", "Noto Sans", "DejaVu Sans", sans-serif;
+}
+QDockWidget QTreeView, Gui--TreeWidget, Gui--PropertyEditor--PropertyEditor,
+QTabBar, QMenuBar, QMenu, QToolBar QToolButton, QStatusBar, QStatusBar QLabel,
 QDockWidget QLabel, QDockWidget QCheckBox, QDockWidget QPushButton {
-    font-family: "Noto Sans", "DejaVu Sans", sans-serif;
     font-size: 12px;
 }
 QDockWidget QTreeView, Gui--TreeWidget, Gui--PropertyEditor--PropertyEditor {
