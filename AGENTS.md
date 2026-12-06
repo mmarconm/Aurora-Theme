@@ -20,6 +20,8 @@ Aurora Theme is Marcelo Marcon’s FreeCAD UI theme. The target installation is 
 
 ## Verification and next steps
 
+Version 1.2.5 increases vertical padding from 2 px to 4 px on menu bar items and workbench tabs after Marcelo found both strips too tight on Fedora.
+
 Version 1.2.4 sets the native General/ToolbarIconSize preference to 20 when the pack is applied. The menu strip uses graphite with light text. Menu items, workbench tabs and horizontal toolbars use less vertical padding. The desktop continues to manage window decorations. Compare the Draft and Spreadsheet layouts on Fedora after reapplying the pack.
 
 Version 1.2.3 supplies a right-pointing submenu chevron through the auroraui Qt search path. In Part Design, additive operations use teal accents and subtractive operations use copper accents. The horizontal divider between the model tree and properties has a thin visible line, a five-pixel drag target in the compact sidebar and a stronger hover color. Marcelo will check these changes on Fedora.

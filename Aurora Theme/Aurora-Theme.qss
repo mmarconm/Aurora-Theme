@@ -2730,7 +2730,7 @@ QMenuBar {
     background: #343d49;
     color: #f1f5fa;
 }
-QMenuBar::item { background: transparent; color: #f1f5fa; padding: 2px 7px; }
+QMenuBar::item { background: transparent; color: #f1f5fa; padding: 4px 7px; }
 QMenuBar::item:selected, QMenuBar::item:pressed {
     background: #465966;
     color: white;
@@ -2853,7 +2853,7 @@ QToolBar QTabBar::tab:top:!selected:hover, QToolBar QTabBar::tab:bottom:!selecte
     border: none;
     border-radius: 5px;
     margin: 1px;
-    padding: 2px 7px;
+    padding: 4px 7px;
     min-width: 0px;
     background: transparent;
     color: #35445a;
