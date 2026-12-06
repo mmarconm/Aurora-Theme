@@ -19,31 +19,31 @@
       <stop
          id="stop4011"
          offset="0"
-         style="stop-color:#548075;stop-opacity:1" />
+         style="stop-color:#3c7552;stop-opacity:1" />
       <stop
          id="stop4013"
          offset="1"
-         style="stop-color:#6c9b8c;stop-opacity:1" />
+         style="stop-color:#609e6d;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        id="linearGradient4001">
       <stop
          id="stop4003"
          offset="0"
-         style="stop-color:#548075;stop-opacity:1" />
+         style="stop-color:#3c7552;stop-opacity:1" />
       <stop
          id="stop4005"
          offset="1"
-         style="stop-color:#6c9b8c;stop-opacity:1" />
+         style="stop-color:#609e6d;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        id="linearGradient4072">
       <stop
-         style="stop-color:#293b47;stop-opacity:1;"
+         style="stop-color:#16283c;stop-opacity:1;"
          offset="0"
          id="stop4074" />
       <stop
-         style="stop-color:#293b47;stop-opacity:0;"
+         style="stop-color:#16283c;stop-opacity:0;"
          offset="1"
          id="stop4076" />
     </linearGradient>
@@ -52,20 +52,20 @@
       <stop
          id="stop3866"
          offset="0"
-         style="stop-color:#a97e60;stop-opacity:1;" />
+         style="stop-color:#bb7134;stop-opacity:1;" />
       <stop
          id="stop3868"
          offset="1"
-         style="stop-color:#293b47;stop-opacity:0;" />
+         style="stop-color:#16283c;stop-opacity:0;" />
     </linearGradient>
     <linearGradient
        id="linearGradient3377">
       <stop
-         style="stop-color:#9cafb8;stop-opacity:1;"
+         style="stop-color:#8fb4d1;stop-opacity:1;"
          offset="0"
          id="stop3379" />
       <stop
-         style="stop-color:#596e7b;stop-opacity:1;"
+         style="stop-color:#3e6385;stop-opacity:1;"
          offset="1"
          id="stop3381" />
     </linearGradient>
@@ -74,11 +74,11 @@
       <stop
          id="stop3379-7"
          offset="0"
-         style="stop-color:#9cafb8;stop-opacity:1;" />
+         style="stop-color:#8fb4d1;stop-opacity:1;" />
       <stop
          id="stop3381-9"
          offset="1"
-         style="stop-color:#596e7b;stop-opacity:1;" />
+         style="stop-color:#3e6385;stop-opacity:1;" />
     </linearGradient>
     <linearGradient
        gradientUnits="userSpaceOnUse"
@@ -91,66 +91,66 @@
     <linearGradient
        id="linearGradient3377-73">
       <stop
-         style="stop-color:#9cafb8;stop-opacity:1;"
+         style="stop-color:#8fb4d1;stop-opacity:1;"
          offset="0"
          id="stop3379-3" />
       <stop
-         style="stop-color:#596e7b;stop-opacity:1;"
+         style="stop-color:#3e6385;stop-opacity:1;"
          offset="1"
          id="stop3381-96" />
     </linearGradient>
     <linearGradient
        id="linearGradient4112">
       <stop
-         style="stop-color:#9cafb8;stop-opacity:1;"
+         style="stop-color:#8fb4d1;stop-opacity:1;"
          offset="0"
          id="stop4114" />
       <stop
-         style="stop-color:#596e7b;stop-opacity:1;"
+         style="stop-color:#3e6385;stop-opacity:1;"
          offset="1"
          id="stop4116" />
     </linearGradient>
     <linearGradient
        id="linearGradient4119">
       <stop
-         style="stop-color:#9cafb8;stop-opacity:1;"
+         style="stop-color:#8fb4d1;stop-opacity:1;"
          offset="0"
          id="stop4121" />
       <stop
-         style="stop-color:#596e7b;stop-opacity:1;"
+         style="stop-color:#3e6385;stop-opacity:1;"
          offset="1"
          id="stop4123" />
     </linearGradient>
     <linearGradient
        id="linearGradient4126">
       <stop
-         style="stop-color:#9cafb8;stop-opacity:1;"
+         style="stop-color:#8fb4d1;stop-opacity:1;"
          offset="0"
          id="stop4128" />
       <stop
-         style="stop-color:#596e7b;stop-opacity:1;"
+         style="stop-color:#3e6385;stop-opacity:1;"
          offset="1"
          id="stop4130" />
     </linearGradient>
     <linearGradient
        id="linearGradient4133">
       <stop
-         style="stop-color:#9cafb8;stop-opacity:1;"
+         style="stop-color:#8fb4d1;stop-opacity:1;"
          offset="0"
          id="stop4135" />
       <stop
-         style="stop-color:#596e7b;stop-opacity:1;"
+         style="stop-color:#3e6385;stop-opacity:1;"
          offset="1"
          id="stop4137" />
     </linearGradient>
     <linearGradient
        id="linearGradient4140">
       <stop
-         style="stop-color:#9cafb8;stop-opacity:1;"
+         style="stop-color:#8fb4d1;stop-opacity:1;"
          offset="0"
          id="stop4142" />
       <stop
-         style="stop-color:#596e7b;stop-opacity:1;"
+         style="stop-color:#3e6385;stop-opacity:1;"
          offset="1"
          id="stop4144" />
     </linearGradient>
@@ -166,11 +166,11 @@
     <linearGradient
        id="linearGradient4147">
       <stop
-         style="stop-color:#9cafb8;stop-opacity:1;"
+         style="stop-color:#8fb4d1;stop-opacity:1;"
          offset="0"
          id="stop4149" />
       <stop
-         style="stop-color:#596e7b;stop-opacity:1;"
+         style="stop-color:#3e6385;stop-opacity:1;"
          offset="1"
          id="stop4151" />
     </linearGradient>
@@ -255,27 +255,27 @@
        transform="translate(-8,6)"
        id="g3950">
       <path
-         style="fill:#9b7356;stroke:#704c37;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         style="fill:#ab6029;stroke:#7a2a02;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          d="M 57,7 17,1 v 48 l 40,6 z"
          id="path3854" />
       <path
-         style="fill:none;stroke:#b08464;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         style="fill:none;stroke:#c3793a;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          d="M 55,8.68 19.021773,3.3701333 V 47.211137 l 36,5.484047 z"
          id="path3854-6" />
     </g>
     <g
-       style="stroke:#3c665f;stroke-width:6;stroke-miterlimit:4;stroke-dasharray:none"
+       style="stroke:#194d37;stroke-width:6;stroke-miterlimit:4;stroke-dasharray:none"
        id="g4070-3">
       <path
-         style="fill:none;stroke:#3c665f;stroke-width:6;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:2, 8;stroke-dashoffset:6.8;stroke-opacity:1"
+         style="fill:none;stroke:#194d37;stroke-width:6;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:2, 8;stroke-dashoffset:6.8;stroke-opacity:1"
          d="M 17,17 41,9 59,13 41,21 Z"
          id="path4017-2-6" />
       <path
-         style="fill:none;stroke:#3c665f;stroke-width:6;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:2, 8;stroke-dashoffset:6.8;stroke-opacity:1"
+         style="fill:none;stroke:#194d37;stroke-width:6;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:2, 8;stroke-dashoffset:6.8;stroke-opacity:1"
          d="M 41,21 59,13 V 43 L 41,51 Z"
          id="path4019-7-0" />
       <path
-         style="fill:none;stroke:#3c665f;stroke-width:6;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:2, 8;stroke-dashoffset:6.8;stroke-opacity:1"
+         style="fill:none;stroke:#194d37;stroke-width:6;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:2, 8;stroke-dashoffset:6.8;stroke-opacity:1"
          d="m 17,47 24,-8 18,4"
          id="path4017-2-9-6" />
     </g>
@@ -286,72 +286,72 @@
         <path
            id="path4017-2"
            d="M 17,17 41,9 59,13 41,21 Z"
-           style="fill:none;stroke:#6c9b8c;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:2, 8;stroke-dashoffset:6.8;stroke-opacity:1" />
+           style="fill:none;stroke:#609e6d;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:2, 8;stroke-dashoffset:6.8;stroke-opacity:1" />
       </g>
       <g
          id="g1151">
         <path
            id="path4019-7"
            d="M 41,21 59,13 V 43 L 41,51 Z"
-           style="fill:none;stroke:#6c9b8c;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:2, 8;stroke-dashoffset:6.8;stroke-opacity:1" />
+           style="fill:none;stroke:#609e6d;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:2, 8;stroke-dashoffset:6.8;stroke-opacity:1" />
       </g>
     </g>
     <path
        id="path4017-2-9"
        d="m 17,47 24,-8 18,4"
-       style="fill:none;stroke:#6c9b8c;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:2, 8;stroke-dashoffset:6.8;stroke-opacity:1" />
+       style="fill:none;stroke:#609e6d;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:2, 8;stroke-dashoffset:6.8;stroke-opacity:1" />
     <g
        style="opacity:0.6"
        transform="translate(-8,6)"
        id="g3950-2">
       <path
-         style="fill:#9b7356;stroke:#704c37;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         style="fill:#ab6029;stroke:#7a2a02;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          d="M 57,7 17,1 v 48 l 40,6 z"
          id="path3854-61" />
       <path
-         style="fill:none;stroke:#b08464;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         style="fill:none;stroke:#c3793a;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          d="M 55,8.68 19.021773,3.3701333 V 47.211137 l 36,5.484047 z"
          id="path3854-6-8" />
     </g>
     <path
        id="path3044"
        d="m 3,21 v 30 l 26,4 V 25 Z"
-       style="fill:url(#linearGradient4007);fill-opacity:1;stroke:#3c665f;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1" />
+       style="fill:url(#linearGradient4007);fill-opacity:1;stroke:#194d37;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1" />
     <path
        id="path3832"
        d="m 3,21 14,-4 24,4 -12,4 z"
-       style="fill:#6c9b8c;stroke:#3c665f;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1" />
+       style="fill:#609e6d;stroke:#194d37;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1" />
     <path
        id="path3852"
        d="M 29,25 V 55 L 41,51 V 21 Z"
-       style="fill:url(#linearGradient4015);fill-opacity:1;stroke:#3c665f;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+       style="fill:url(#linearGradient4015);fill-opacity:1;stroke:#194d37;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
     <path
        id="path3997"
        d="M 4.9846045,23.354097 5.030791,49.246328 27,52.645903 26.984604,26.738276 Z"
-       style="fill:none;stroke:#6c9b8c;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+       style="fill:none;stroke:#609e6d;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
     <path
        id="path3999"
        d="m 30.976418,26.471657 0.0075,25.765208 8.014631,-2.625294 0.02615,-25.872258 z"
-       style="fill:none;stroke:#6c9b8c;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+       style="fill:none;stroke:#609e6d;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
     <path
        id="path1159"
        d="M 3,21 29,55 41,21"
-       style="fill:none;stroke:#3c665f;stroke-width:1.5;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+       style="fill:none;stroke:#194d37;stroke-width:1.5;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
     <path
        id="path1161"
        d="m 17,17 12,8"
-       style="fill:none;stroke:#3c665f;stroke-width:1.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+       style="fill:none;stroke:#194d37;stroke-width:1.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
     <path
        id="path1163"
        d="M 21,45 3,51"
-       style="fill:#3c665f;stroke:#3c665f;stroke-width:1.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+       style="fill:#194d37;stroke:#194d37;stroke-width:1.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
     <path
        id="path1165"
        d="M 15,37 28,25"
-       style="fill:none;stroke:#3c665f;stroke-width:1.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+       style="fill:none;stroke:#194d37;stroke-width:1.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
     <path
        id="path1167"
        d="m 29,25 6,12"
-       style="fill:none;stroke:#3c665f;stroke-width:1.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+       style="fill:none;stroke:#194d37;stroke-width:1.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
   </g>
 </svg>

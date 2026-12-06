@@ -10,7 +10,7 @@
      id="defs26" />
   <g
      id="pale-red"
-     style="fill:none;stroke:#704c37;stroke-width:13.0001"
+     style="fill:none;stroke:#7a2a02;stroke-width:13.0001"
      transform="matrix(0.61538495,0,0,0.61538495,10.309556,10.309556)">
     <path
        d="M 17.15836,17.158356 52.874794,52.87479"
@@ -30,7 +30,7 @@
   </g>
   <g
      id="red"
-     style="fill:none;stroke:#9b7356;stroke-width:5.82365"
+     style="fill:none;stroke:#ab6029;stroke-width:5.82365"
      transform="matrix(-0.68685493,0,0,-0.68685493,54.001462,53.947177)">
     <circle
        r="26"
@@ -49,18 +49,18 @@
   </g>
   <g
      id="red-6"
-     style="fill:none;stroke:#9b7356;stroke-width:5.16915"
+     style="fill:none;stroke:#ab6029;stroke-width:5.16915"
      transform="matrix(-0.77382069,0,0,-0.77382069,68.948538,68.948534)">
     <circle
        r="24.325176"
        cy="47.670937"
        cx="47.67094"
        id="circle9-7"
-       style="fill:none;fill-opacity:1;stroke:#b08464;stroke-width:2.58457;stroke-dasharray:none;stroke-opacity:1" />
+       style="fill:none;fill-opacity:1;stroke:#c3793a;stroke-width:2.58457;stroke-dasharray:none;stroke-opacity:1" />
   </g>
   <g
      id="dark"
-     style="fill:none;stroke:#b08464;stroke-width:2.91182"
+     style="fill:none;stroke:#c3793a;stroke-width:2.91182"
      transform="matrix(-0.68685493,0,0,-0.68685493,53.94718,53.947177)">
     <path
        d="M 50,52 12,14"

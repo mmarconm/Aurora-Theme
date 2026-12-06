@@ -3,20 +3,20 @@
 <svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="64px" height="64px" id="svg2816" version="1.1" inkscape:version="0.48.5 r10040" sodipodi:docname="Arch_Cell.svg">
   <defs id="defs2818">
     <linearGradient inkscape:collect="always" id="linearGradient3838">
-      <stop style="stop-color:#bdc4c8;stop-opacity:1" offset="0" id="stop3840"/>
-      <stop style="stop-color:#d1d7d9;stop-opacity:1" offset="1" id="stop3842"/>
+      <stop style="stop-color:#c2c8ce;stop-opacity:1" offset="0" id="stop3840"/>
+      <stop style="stop-color:#dbdfe4;stop-opacity:1" offset="1" id="stop3842"/>
     </linearGradient>
     <linearGradient inkscape:collect="always" id="linearGradient3828">
-      <stop style="stop-color:#d1d7d9;stop-opacity:1" offset="0" id="stop3830"/>
-      <stop style="stop-color:#f4f7f8;stop-opacity:1" offset="1" id="stop3832"/>
+      <stop style="stop-color:#dbdfe4;stop-opacity:1" offset="0" id="stop3830"/>
+      <stop style="stop-color:#f8fafc;stop-opacity:1" offset="1" id="stop3832"/>
     </linearGradient>
     <linearGradient inkscape:collect="always" id="linearGradient3818">
-      <stop style="stop-color:#bdc4c8;stop-opacity:1" offset="0" id="stop3820"/>
-      <stop style="stop-color:#d1d7d9;stop-opacity:1" offset="1" id="stop3822"/>
+      <stop style="stop-color:#c2c8ce;stop-opacity:1" offset="0" id="stop3820"/>
+      <stop style="stop-color:#dbdfe4;stop-opacity:1" offset="1" id="stop3822"/>
     </linearGradient>
     <linearGradient id="linearGradient3633">
-      <stop style="stop-color:#f4f7f8;stop-opacity:1;" offset="0" id="stop3635"/>
-      <stop style="stop-color:#569298;stop-opacity:1;" offset="1" id="stop3637"/>
+      <stop style="stop-color:#f8fafc;stop-opacity:1;" offset="0" id="stop3635"/>
+      <stop style="stop-color:#3d9b99;stop-opacity:1;" offset="1" id="stop3637"/>
     </linearGradient>
     <inkscape:perspective sodipodi:type="inkscape:persp3d" inkscape:vp_x="0 : 32 : 1" inkscape:vp_y="0 : 1000 : 0" inkscape:vp_z="64 : 32 : 1" inkscape:persp3d-origin="32 : 21.333333 : 1" id="perspective2824"/>
     <inkscape:perspective id="perspective3622" inkscape:persp3d-origin="0.5 : 0.33333333 : 1" inkscape:vp_z="1 : 0.5 : 1" inkscape:vp_y="0 : 1000 : 0" inkscape:vp_x="0 : 0.5 : 1" sodipodi:type="inkscape:persp3d"/>
@@ -43,24 +43,24 @@
     <pattern patternTransform="matrix(0.67643728,-0.81829155,2.4578314,1.8844554,-26.450606,18.294947)" id="pattern5231" xlink:href="#Strips1_1-4" inkscape:collect="always"/>
     <inkscape:perspective id="perspective5224" inkscape:persp3d-origin="0.5 : 0.33333333 : 1" inkscape:vp_z="1 : 0.5 : 1" inkscape:vp_y="0 : 1000 : 0" inkscape:vp_x="0 : 0.5 : 1" sodipodi:type="inkscape:persp3d"/>
     <pattern inkscape:stockid="Stripes 1:1" id="Strips1_1-4" patternTransform="matrix(0.66772843,-1.0037085,2.4261878,2.3114548,3.4760987,3.534923)" height="1" width="2" patternUnits="userSpaceOnUse" inkscape:collect="always">
-      <rect id="rect4483-4" height="2" width="1" y="-0.5" x="0" style="fill:#293b47;stroke:none"/>
+      <rect id="rect4483-4" height="2" width="1" y="-0.5" x="0" style="fill:#16283c;stroke:none"/>
     </pattern>
     <inkscape:perspective id="perspective5224-9" inkscape:persp3d-origin="0.5 : 0.33333333 : 1" inkscape:vp_z="1 : 0.5 : 1" inkscape:vp_y="0 : 1000 : 0" inkscape:vp_x="0 : 0.5 : 1" sodipodi:type="inkscape:persp3d"/>
     <pattern patternTransform="matrix(0.66772843,-1.0037085,2.4261878,2.3114548,39.618381,8.9692804)" id="pattern5231-4" xlink:href="#Strips1_1-6" inkscape:collect="always"/>
     <inkscape:perspective id="perspective5224-3" inkscape:persp3d-origin="0.5 : 0.33333333 : 1" inkscape:vp_z="1 : 0.5 : 1" inkscape:vp_y="0 : 1000 : 0" inkscape:vp_x="0 : 0.5 : 1" sodipodi:type="inkscape:persp3d"/>
     <pattern inkscape:stockid="Stripes 1:1" id="Strips1_1-6" patternTransform="matrix(0.66772843,-1.0037085,2.4261878,2.3114548,3.4760987,3.534923)" height="1" width="2" patternUnits="userSpaceOnUse" inkscape:collect="always">
-      <rect id="rect4483-0" height="2" width="1" y="-0.5" x="0" style="fill:#293b47;stroke:none"/>
+      <rect id="rect4483-0" height="2" width="1" y="-0.5" x="0" style="fill:#16283c;stroke:none"/>
     </pattern>
     <pattern patternTransform="matrix(0.66513382,-1.0631299,2.4167603,2.4482973,-49.762569,2.9546807)" id="pattern5296" xlink:href="#pattern5231-3" inkscape:collect="always"/>
     <inkscape:perspective id="perspective5288" inkscape:persp3d-origin="0.5 : 0.33333333 : 1" inkscape:vp_z="1 : 0.5 : 1" inkscape:vp_y="0 : 1000 : 0" inkscape:vp_x="0 : 0.5 : 1" sodipodi:type="inkscape:persp3d"/>
     <pattern patternTransform="matrix(0.66772843,-1.0037085,2.4261878,2.3114548,-26.336284,10.887197)" id="pattern5231-3" xlink:href="#Strips1_1-4-3" inkscape:collect="always"/>
     <pattern inkscape:stockid="Stripes 1:1" id="Strips1_1-4-3" patternTransform="matrix(0.66772843,-1.0037085,2.4261878,2.3114548,3.4760987,3.534923)" height="1" width="2" patternUnits="userSpaceOnUse" inkscape:collect="always">
-      <rect id="rect4483-4-6" height="2" width="1" y="-0.5" x="0" style="fill:#293b47;stroke:none"/>
+      <rect id="rect4483-4-6" height="2" width="1" y="-0.5" x="0" style="fill:#16283c;stroke:none"/>
     </pattern>
     <pattern patternTransform="matrix(0.42844886,-0.62155849,1.5567667,1.431396,27.948414,13.306456)" id="pattern5330" xlink:href="#Strips1_1-9" inkscape:collect="always"/>
     <inkscape:perspective id="perspective5323" inkscape:persp3d-origin="0.5 : 0.33333333 : 1" inkscape:vp_z="1 : 0.5 : 1" inkscape:vp_y="0 : 1000 : 0" inkscape:vp_x="0 : 0.5 : 1" sodipodi:type="inkscape:persp3d"/>
     <pattern inkscape:stockid="Stripes 1:1" id="Strips1_1-9" patternTransform="matrix(0.66772843,-1.0037085,2.4261878,2.3114548,3.4760987,3.534923)" height="1" width="2" patternUnits="userSpaceOnUse" inkscape:collect="always">
-      <rect id="rect4483-3" height="2" width="1" y="-0.5" x="0" style="fill:#293b47;stroke:none"/>
+      <rect id="rect4483-3" height="2" width="1" y="-0.5" x="0" style="fill:#16283c;stroke:none"/>
     </pattern>
     <inkscape:perspective id="perspective5361" inkscape:persp3d-origin="0.5 : 0.33333333 : 1" inkscape:vp_z="1 : 0.5 : 1" inkscape:vp_y="0 : 1000 : 0" inkscape:vp_x="0 : 0.5 : 1" sodipodi:type="inkscape:persp3d"/>
     <inkscape:perspective id="perspective5383" inkscape:persp3d-origin="0.5 : 0.33333333 : 1" inkscape:vp_z="1 : 0.5 : 1" inkscape:vp_y="0 : 1000 : 0" inkscape:vp_x="0 : 0.5 : 1" sodipodi:type="inkscape:persp3d"/>
@@ -114,17 +114,17 @@
     </rdf:RDF>
   </metadata>
   <g id="layer1" inkscape:label="Layer 1" inkscape:groupmode="layer">
-    <path style="color:#000000;fill:#bdc4c8;fill-opacity:1;fill-rule:nonzero;stroke:#51606a;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" d="M 41,5 41,15 36,7 z" id="path3775" inkscape:connector-curvature="0" sodipodi:nodetypes="cccc"/>
-    <path style="color:#000000;fill:url(#linearGradient3834);fill-opacity:1;fill-rule:nonzero;stroke:#51606a;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" d="M 29,9 54.163191,14.880747 49,53 29,45 z" id="path3773" sodipodi:nodetypes="ccccc" inkscape:connector-curvature="0"/>
-    <path style="fill:none;stroke:#f4f7f8;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 31.002213,43.626485 0.01105,-31.941338 19.41229,5.866776 -2.353339,32.582155 z" id="path3826" inkscape:connector-curvature="0" sodipodi:nodetypes="ccccc"/>
-    <path style="fill:#f4f7f8;fill-opacity:1;stroke:#51606a;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" d="M 35,3 3,13 9,15 29,9 49,15 35,21 41,23 61,14 36,7 41,5 z" id="path2993" sodipodi:nodetypes="ccccccccccc" inkscape:connector-curvature="0"/>
-    <path style="fill:url(#linearGradient3824);fill-opacity:1;stroke:#51606a;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" d="M 41,23 61,14 61,49 41,61 41,23" id="path3767" sodipodi:nodetypes="ccccc" inkscape:connector-curvature="0"/>
-    <path style="fill:#f4f7f8;fill-opacity:1;stroke:#51606a;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" d="M 3,13 3,51 9,53 9,15 z" id="path3769" inkscape:connector-curvature="0" sodipodi:nodetypes="ccccc"/>
-    <rect style="color:#000000;fill:#f4f7f8;fill-opacity:1;fill-rule:nonzero;stroke:#51606a;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" id="rect3810" width="4.7431488" height="20.430214" x="19" y="17"/>
-    <path style="color:#000000;fill:#f4f7f8;fill-opacity:1;fill-rule:nonzero;stroke:#51606a;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" d="M 23.743147,32.132904 19,31 l -8,2 4.243774,3.165059 z" id="path3820" inkscape:connector-curvature="0" sodipodi:nodetypes="ccccc"/>
-    <path style="fill:url(#linearGradient3844);fill-opacity:1;stroke:#51606a;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" d="M 29,9 9,15 9,53 29,45 z m -6,8 0,16 -8,2 0,-16 z" id="path3771" inkscape:connector-curvature="0" sodipodi:nodetypes="cccccccccc"/>
-    <path style="color:#000000;fill:#f4f7f8;fill-opacity:1;fill-rule:nonzero;stroke:#51606a;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" d="m 35,21 0,38 6,2 0,-38 z" id="path3830" inkscape:connector-curvature="0" sodipodi:nodetypes="ccccc"/>
-    <path style="fill:none;stroke:#d1d7d9;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 43.004994,24.2854 -0.0054,33.18255 16.00435,-9.596856 L 59,17.092573 z" id="path3048" inkscape:connector-curvature="0" sodipodi:nodetypes="ccccc"/>
-    <path style="fill:none;stroke:#d1d7d9;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 26.998267,11.595971 -15.994265,4.924325 0.0036,33.648898 15.991009,-6.557301 z" id="path3836" inkscape:connector-curvature="0" sodipodi:nodetypes="ccccc"/>
+    <path style="color:#000000;fill:#c2c8ce;fill-opacity:1;fill-rule:nonzero;stroke:#394859;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" d="M 41,5 41,15 36,7 z" id="path3775" inkscape:connector-curvature="0" sodipodi:nodetypes="cccc"/>
+    <path style="color:#000000;fill:url(#linearGradient3834);fill-opacity:1;fill-rule:nonzero;stroke:#394859;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" d="M 29,9 54.163191,14.880747 49,53 29,45 z" id="path3773" sodipodi:nodetypes="ccccc" inkscape:connector-curvature="0"/>
+    <path style="fill:none;stroke:#f8fafc;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 31.002213,43.626485 0.01105,-31.941338 19.41229,5.866776 -2.353339,32.582155 z" id="path3826" inkscape:connector-curvature="0" sodipodi:nodetypes="ccccc"/>
+    <path style="fill:#f8fafc;fill-opacity:1;stroke:#394859;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" d="M 35,3 3,13 9,15 29,9 49,15 35,21 41,23 61,14 36,7 41,5 z" id="path2993" sodipodi:nodetypes="ccccccccccc" inkscape:connector-curvature="0"/>
+    <path style="fill:url(#linearGradient3824);fill-opacity:1;stroke:#394859;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" d="M 41,23 61,14 61,49 41,61 41,23" id="path3767" sodipodi:nodetypes="ccccc" inkscape:connector-curvature="0"/>
+    <path style="fill:#f8fafc;fill-opacity:1;stroke:#394859;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" d="M 3,13 3,51 9,53 9,15 z" id="path3769" inkscape:connector-curvature="0" sodipodi:nodetypes="ccccc"/>
+    <rect style="color:#000000;fill:#f8fafc;fill-opacity:1;fill-rule:nonzero;stroke:#394859;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" id="rect3810" width="4.7431488" height="20.430214" x="19" y="17"/>
+    <path style="color:#000000;fill:#f8fafc;fill-opacity:1;fill-rule:nonzero;stroke:#394859;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" d="M 23.743147,32.132904 19,31 l -8,2 4.243774,3.165059 z" id="path3820" inkscape:connector-curvature="0" sodipodi:nodetypes="ccccc"/>
+    <path style="fill:url(#linearGradient3844);fill-opacity:1;stroke:#394859;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" d="M 29,9 9,15 9,53 29,45 z m -6,8 0,16 -8,2 0,-16 z" id="path3771" inkscape:connector-curvature="0" sodipodi:nodetypes="cccccccccc"/>
+    <path style="color:#000000;fill:#f8fafc;fill-opacity:1;fill-rule:nonzero;stroke:#394859;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" d="m 35,21 0,38 6,2 0,-38 z" id="path3830" inkscape:connector-curvature="0" sodipodi:nodetypes="ccccc"/>
+    <path style="fill:none;stroke:#dbdfe4;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 43.004994,24.2854 -0.0054,33.18255 16.00435,-9.596856 L 59,17.092573 z" id="path3048" inkscape:connector-curvature="0" sodipodi:nodetypes="ccccc"/>
+    <path style="fill:none;stroke:#dbdfe4;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 26.998267,11.595971 -15.994265,4.924325 0.0036,33.648898 15.991009,-6.557301 z" id="path3836" inkscape:connector-curvature="0" sodipodi:nodetypes="ccccc"/>
   </g>
 </svg>

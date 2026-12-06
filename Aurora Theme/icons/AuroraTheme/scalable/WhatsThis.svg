@@ -17,22 +17,22 @@
     <linearGradient
        id="linearGradient3825">
       <stop
-         style="stop-color:#6e838e;stop-opacity:1;"
+         style="stop-color:#587d9e;stop-opacity:1;"
          offset="0"
          id="stop3827" />
       <stop
-         style="stop-color:#8fa3ad;stop-opacity:1"
+         style="stop-color:#80a5c3;stop-opacity:1"
          offset="1"
          id="stop3829" />
     </linearGradient>
     <linearGradient
        id="linearGradient3817">
       <stop
-         style="stop-color:#5f7480;stop-opacity:1"
+         style="stop-color:#466b8d;stop-opacity:1"
          offset="0"
          id="stop3819" />
       <stop
-         style="stop-color:#8fa3ad;stop-opacity:1"
+         style="stop-color:#80a5c3;stop-opacity:1"
          offset="1"
          id="stop3821" />
     </linearGradient>
@@ -57,11 +57,11 @@
     <linearGradient
        id="linearGradient3765">
       <stop
-         style="stop-color:#d1d7d9;stop-opacity:1;"
+         style="stop-color:#dbdfe4;stop-opacity:1;"
          offset="0"
          id="stop3767" />
       <stop
-         style="stop-color:#f4f7f8;stop-opacity:1"
+         style="stop-color:#f8fafc;stop-opacity:1"
          offset="1"
          id="stop3769" />
     </linearGradient>
@@ -90,11 +90,11 @@
      id="g1"
      transform="translate(0,-988.36218)">
     <path
-       style="fill:none;stroke:#384e5c;stroke-width:8;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:none;stroke:#173c61;stroke-width:8;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        d="m 34,1000.4737 c 4.063356,-4.35208 5.945884,-5.86192 12.441368,-6.11149 10.077279,0.5307 11.683617,7.03199 11.551427,12.07709 -0.351392,6.7038 -6.753894,8.6997 -12.020912,10.2707 v 10.9925"
        id="path4479" />
     <path
-       style="fill:none;stroke:#384e5c;stroke-width:8;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:none;stroke:#173c61;stroke-width:8;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        d="m 46,1040.8004 v 3.507"
        id="path4479-3" />
     <path
@@ -106,11 +106,11 @@
        d="m 46,1040.8004 v 3.507"
        id="path4479-3-7" />
     <path
-       style="fill:none;stroke:#8fa3ad;stroke-width:2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:none;stroke:#80a5c3;stroke-width:2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        d="m 33.111112,999.74646 c 4.063356,-4.35216 5.945884,-5.862 12.441368,-6.11157 10.077279,0.5307 11.683617,7.03211 11.551427,12.07721 -0.351392,6.7038 -6.753894,8.6997 -12.020912,10.2707 v 10.9925"
        id="path4479-36-5" />
     <path
-       style="fill:none;stroke:#8fa3ad;stroke-width:2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:none;stroke:#80a5c3;stroke-width:2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        d="m 45.111112,1040.0732 v 3.507"
        id="path4479-3-7-3" />
   </g>
@@ -121,10 +121,10 @@
     <path
        id="path3761-6"
        d="m 8.320476,54.786589 4.414566,4.438612 11.036417,-11.09653 3.310925,6.657918 8.829133,-23.302713 -23.176475,8.877224 6.621851,3.328959 z"
-       style="display:inline;fill:url(#linearGradient3771-0-8);fill-opacity:1;stroke:#51606a;stroke-width:1.14795;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+       style="display:inline;fill:url(#linearGradient3771-0-8);fill-opacity:1;stroke:#394859;stroke-width:1.14795;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
     <path
        id="path3763-1"
        d="M 9.8756073,54.786589 21.213017,43.336988 15.494147,40.512417 34.005227,33.40055 26.931887,52.012457 24.122618,46.262437 12.735042,57.661599 Z"
-       style="display:inline;fill:none;stroke:#f4f7f8;stroke-width:0.860964;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+       style="display:inline;fill:none;stroke:#f8fafc;stroke-width:0.860964;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
   </g>
 </svg>

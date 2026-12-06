@@ -22,11 +22,11 @@
        inkscape:collect="always"
        id="linearGradient3799">
       <stop
-         style="stop-color:#5f7480;stop-opacity:1;"
+         style="stop-color:#466b8d;stop-opacity:1;"
          offset="0"
          id="stop3801" />
       <stop
-         style="stop-color:#6e838e;stop-opacity:1"
+         style="stop-color:#587d9e;stop-opacity:1"
          offset="1"
          id="stop3803" />
     </linearGradient>
@@ -34,11 +34,11 @@
        inkscape:collect="always"
        id="linearGradient3791">
       <stop
-         style="stop-color:#6e838e;stop-opacity:1;"
+         style="stop-color:#587d9e;stop-opacity:1;"
          offset="0"
          id="stop3793" />
       <stop
-         style="stop-color:#8fa3ad;stop-opacity:1"
+         style="stop-color:#80a5c3;stop-opacity:1"
          offset="1"
          id="stop3795" />
     </linearGradient>
@@ -69,11 +69,11 @@
     <linearGradient
        id="linearGradient4095">
       <stop
-         style="stop-color:#667b87;stop-opacity:1;"
+         style="stop-color:#4e7394;stop-opacity:1;"
          offset="0"
          id="stop4097" />
       <stop
-         style="stop-color:#788c97;stop-opacity:1;"
+         style="stop-color:#6489a8;stop-opacity:1;"
          offset="1"
          id="stop4099" />
     </linearGradient>
@@ -158,13 +158,13 @@
          inkscape:connector-curvature="0"
          id="path3969"
          d="m 479.25595,111.0061 4.07087,18 -18.31892,-4 -2.03543,-4 12.21261,-12 z"
-         style="fill:#f4f7f8;stroke:#384e5c;stroke-width:2.01763964;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1" />
+         style="fill:#f8fafc;stroke:#173c61;stroke-width:2.01763964;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1" />
       <path
          sodipodi:nodetypes="ccccc"
          inkscape:connector-curvature="0"
          id="path3843"
          d="m 438.54725,71.006094 -4.07087,4 40.7087,40.000006 c 0,-3 1.01772,-4 4.07087,-4 z"
-         style="fill:#8fa3ad;stroke:none" />
+         style="fill:#80a5c3;stroke:none" />
       <path
          sodipodi:nodetypes="ccccc"
          inkscape:connector-curvature="0"
@@ -182,15 +182,15 @@
          inkscape:connector-curvature="0"
          id="path3843-5-6"
          d="m 438.54725,71.006097 -4.07087,4 40.7087,40.000003 c 0,-3 1.01772,-4 4.07087,-4 z"
-         style="fill:none;stroke:#384e5c;stroke-width:2.01763964;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1" />
+         style="fill:none;stroke:#173c61;stroke-width:2.01763964;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1" />
       <path
          sodipodi:nodetypes="ccccc"
          inkscape:connector-curvature="0"
          id="path3843-5-6-2"
          d="m 434.47638,75.006097 -6.10631,6.000003 40.7087,40 c 0,-3 3.05316,-6 6.10631,-6 z"
-         style="fill:none;stroke:#384e5c;stroke-width:2.01763964;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1" />
+         style="fill:none;stroke:#173c61;stroke-width:2.01763964;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1" />
       <path
-         style="fill:none;stroke:#6e838e;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         style="fill:none;stroke:#587d9e;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
          d="M 4.9999978,16 43.999998,55.156281"
          id="path3807"
          inkscape:connector-curvature="0"
@@ -201,13 +201,13 @@
          inkscape:connector-curvature="0"
          id="path3843-5-6-9"
          d="m 428.37007,81.0061 -4.07087,4 40.7087,40 c 0,-3 1.01772,-4 4.07087,-4 z"
-         style="fill:none;stroke:#384e5c;stroke-width:2.01763964;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1" />
+         style="fill:none;stroke:#173c61;stroke-width:2.01763964;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1" />
       <path
          sodipodi:nodetypes="ccccc"
          inkscape:connector-curvature="0"
          id="path3971"
          d="m 479.25595,122.0061 c -1.01772,0 -3.63385,2.51623 -4.07087,5 l 8.14174,2 -3.05315,-7 -1.01772,0"
-         style="fill:#384e5c;stroke:#384e5c;stroke-width:1.00881982px;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1" />
+         style="fill:#173c61;stroke:#173c61;stroke-width:1.00881982px;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1" />
     </g>
   </g>
 </svg>

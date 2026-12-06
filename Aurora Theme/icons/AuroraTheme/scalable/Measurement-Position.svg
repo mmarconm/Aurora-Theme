@@ -17,47 +17,47 @@
     <linearGradient
        id="linearGradient5">
       <stop
-         style="stop-color:#b08464;stop-opacity:1;"
+         style="stop-color:#c3793a;stop-opacity:1;"
          offset="0"
          id="stop19" />
       <stop
-         style="stop-color:#b08464;stop-opacity:0;"
+         style="stop-color:#c3793a;stop-opacity:0;"
          offset="1"
          id="stop20" />
     </linearGradient>
     <linearGradient
        id="swatch18">
       <stop
-         style="stop-color:#b08464;stop-opacity:1;"
+         style="stop-color:#c3793a;stop-opacity:1;"
          offset="0"
          id="stop18" />
     </linearGradient>
     <linearGradient
        id="swatch15">
       <stop
-         style="stop-color:#75513b;stop-opacity:1;"
+         style="stop-color:#803007;stop-opacity:1;"
          offset="0"
          id="stop15" />
     </linearGradient>
     <linearGradient
        id="linearGradient5-1">
       <stop
-         style="stop-color:#b08464;stop-opacity:1;"
+         style="stop-color:#c3793a;stop-opacity:1;"
          offset="0"
          id="stop5" />
       <stop
-         style="stop-color:#b08464;stop-opacity:0;"
+         style="stop-color:#c3793a;stop-opacity:0;"
          offset="1"
          id="stop6" />
     </linearGradient>
     <linearGradient
        id="linearGradient3836-9">
       <stop
-         style="stop-color:#91694e;stop-opacity:1"
+         style="stop-color:#9f531f;stop-opacity:1"
          offset="0"
          id="stop3838-8" />
       <stop
-         style="stop-color:#b08464;stop-opacity:1"
+         style="stop-color:#c3793a;stop-opacity:1"
          offset="1"
          id="stop3840-1" />
     </linearGradient>
@@ -92,15 +92,15 @@
     </rdf:RDF>
   </metadata>
   <path
-     style="color:#000000;fill:#293b47;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;-inkscape-stroke:none"
+     style="color:#000000;fill:#16283c;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;-inkscape-stroke:none"
      d="M 32,9.3535156 C 19.527776,9.3535156 9.3535156,19.527776 9.3535156,32 9.3535156,44.472224 19.527776,54.646484 32,54.646484 44.472224,54.646484 54.646484,44.472224 54.646484,32 54.646484,19.527776 44.472224,9.3535156 32,9.3535156 Z m 0,6.0000004 c 9.229581,0 16.646484,7.416903 16.646484,16.646484 0,9.229581 -7.416903,16.646484 -16.646484,16.646484 -9.229581,0 -16.646484,-7.416903 -16.646484,-16.646484 0,-9.229581 7.416903,-16.646484 16.646484,-16.646484 z"
      id="path25" />
   <path
-     style="color:#000000;fill:#293b47;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;-inkscape-stroke:none"
+     style="color:#000000;fill:#16283c;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;-inkscape-stroke:none"
      d="m 32,2 a 3.000005,3.000005 0 0 0 -3,3 v 54 a 3.000005,3.000005 0 0 0 3,3 3.000005,3.000005 0 0 0 3,-3 V 5 A 3.000005,3.000005 0 0 0 32,2 Z"
      id="path26" />
   <path
-     style="color:#000000;fill:#293b47;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;-inkscape-stroke:none"
+     style="color:#000000;fill:#16283c;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;-inkscape-stroke:none"
      d="m 5,29 a 3.000005,3.000005 0 0 0 -3,3 3.000005,3.000005 0 0 0 3,3 h 54 a 3.000005,3.000005 0 0 0 3,-3 3.000005,3.000005 0 0 0 -3,-3 z"
      id="path27" />
 </svg>

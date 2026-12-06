@@ -27,22 +27,22 @@
        inkscape:collect="always"
        id="linearGradient6349">
       <stop
-         style="stop-color:#293b47;stop-opacity:1;"
+         style="stop-color:#16283c;stop-opacity:1;"
          offset="0"
          id="stop6351" />
       <stop
-         style="stop-color:#293b47;stop-opacity:0;"
+         style="stop-color:#16283c;stop-opacity:0;"
          offset="1"
          id="stop6353" />
     </linearGradient>
     <linearGradient
        id="linearGradient3377">
       <stop
-         style="stop-color:#5d737f;stop-opacity:1;"
+         style="stop-color:#44698b;stop-opacity:1;"
          offset="0"
          id="stop3379" />
       <stop
-         style="stop-color:#7a8e9a;stop-opacity:1;"
+         style="stop-color:#668baa;stop-opacity:1;"
          offset="1"
          id="stop3381" />
     </linearGradient>
@@ -87,11 +87,11 @@
        inkscape:collect="always"
        id="linearGradient3776">
       <stop
-         style="stop-color:#9b7356;stop-opacity:1"
+         style="stop-color:#ab6029;stop-opacity:1"
          offset="0"
          id="stop3778" />
       <stop
-         style="stop-color:#b08464;stop-opacity:1"
+         style="stop-color:#c3793a;stop-opacity:1"
          offset="1"
          id="stop3780" />
     </linearGradient>
@@ -180,7 +180,7 @@
          inkscape:export-ydpi="3.2478156"
          transform="translate(-2.96179e-7,2.9614273e-6)">
         <rect
-           style="fill:none;fill-opacity:1;stroke:#a9b2b7;stroke-width:13.32335281;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           style="fill:none;fill-opacity:1;stroke:#a9b0b9;stroke-width:13.32335281;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
            id="rect4154-1-6"
            width="159.81442"
            height="17.821106"
@@ -190,7 +190,7 @@
            rx="0"
            transform="matrix(0.00460402,0.9999894,0.91491552,0.40364539,0,0)" />
         <rect
-           style="fill:#d3d9dc;fill-opacity:1;stroke:none;stroke-width:14.62134743;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           style="fill:#dee2e6;fill-opacity:1;stroke:none;stroke-width:14.62134743;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
            id="rect4156-2-2"
            width="152.29231"
            height="14.910007"
@@ -199,7 +199,7 @@
            ry="0"
            transform="matrix(0.00476296,0.99998866,0.91984657,0.39227832,0,0)" />
         <rect
-           style="fill:none;fill-opacity:1;stroke:#a9b2b7;stroke-width:13.20813465;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           style="fill:none;fill-opacity:1;stroke:#a9b0b9;stroke-width:13.20813465;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
            id="rect4154-1-0-6"
            width="142.08241"
            height="17.514164"
@@ -217,7 +217,7 @@
              height="123.37255"
              width="257.15802"
              id="rect3860-36-5"
-             style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:none;stroke:#a9b2b7;stroke-width:36.89744186;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate" />
+             style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:none;stroke:#a9b0b9;stroke-width:36.89744186;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate" />
           <rect
              ry="2.5860298"
              transform="matrix(0.8660254,0.5,0,-1,0,0)"
@@ -226,7 +226,7 @@
              height="121.7711"
              width="257.15515"
              id="rect3860-3-3"
-             style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:none;stroke:#d3d9dc;stroke-width:15.71166039;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate" />
+             style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:none;stroke:#dee2e6;stroke-width:15.71166039;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate" />
         </g>
         <g
            transform="matrix(-0.51241169,-0.85873992,-0.85873992,0.51241169,2834.223,1489.9542)"
@@ -238,7 +238,7 @@
              height="119.95981"
              width="249.13022"
              id="rect3860-36-5-6"
-             style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:none;stroke:#a9b2b7;stroke-width:36.89744186;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate" />
+             style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:none;stroke:#a9b0b9;stroke-width:36.89744186;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate" />
           <rect
              ry="2.5860298"
              transform="matrix(0.8660254,0.5,0,-1,0,0)"
@@ -247,10 +247,10 @@
              height="119.96159"
              width="250.72145"
              id="rect3860-3-3-2"
-             style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:none;stroke:#d3d9dc;stroke-width:15.71166039;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate" />
+             style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:none;stroke:#dee2e6;stroke-width:15.71166039;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate" />
         </g>
         <rect
-           style="fill:#d3d9dc;fill-opacity:1;stroke:none;stroke-width:14.62134743;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           style="fill:#dee2e6;fill-opacity:1;stroke:none;stroke-width:14.62134743;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
            id="rect4156-2-9-0"
            width="140.069"
            height="14.732181"
@@ -259,7 +259,7 @@
            ry="0"
            transform="matrix(-0.84758419,0.53066095,-0.80658385,-0.59111969,0,0)" />
         <rect
-           style="fill:none;fill-opacity:1;stroke:#5a6972;stroke-width:13.20813465;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           style="fill:none;fill-opacity:1;stroke:#455464;stroke-width:13.20813465;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
            id="rect4154-1-0"
            width="142.08241"
            height="17.514164"
@@ -269,7 +269,7 @@
            rx="0"
            transform="matrix(-0.84758418,0.53066096,-0.80658387,-0.59111967,0,0)" />
         <rect
-           style="fill:none;fill-opacity:1;stroke:#5a6972;stroke-width:13.32335186;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           style="fill:none;fill-opacity:1;stroke:#455464;stroke-width:13.32335186;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
            id="rect4154-1"
            width="159.81442"
            height="17.821106"
@@ -286,13 +286,13 @@
              inkscape:connector-curvature="0"
              id="path4353-2"
              d="m 1133.1792,1477.744 84.0879,-50.835 -51.7877,-28.456"
-             style="fill:none;fill-rule:evenodd;stroke:#5a6972;stroke-width:34.36016464;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+             style="fill:none;fill-rule:evenodd;stroke:#455464;stroke-width:34.36016464;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
           <path
              sodipodi:nodetypes="ccc"
              inkscape:connector-curvature="0"
              id="path4353-7-0"
              d="m 1131.4538,1477.2628 84.6627,-50.5477 -49.8052,-28.3368"
-             style="fill:none;fill-rule:evenodd;stroke:#929ca2;stroke-width:14.62134743;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+             style="fill:none;fill-rule:evenodd;stroke:#8b949f;stroke-width:14.62134743;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
         </g>
         <g
            id="g4370">
@@ -301,13 +301,13 @@
              inkscape:connector-curvature="0"
              id="path4353"
              d="m 1216.5068,1301.894 c 0,117.0303 -0.1017,120.9923 -0.1017,120.9923 l -49.4685,-28.0496"
-             style="fill:none;fill-rule:evenodd;stroke:#5a6972;stroke-width:34.36016464;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+             style="fill:none;fill-rule:evenodd;stroke:#455464;stroke-width:34.36016464;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
           <path
              sodipodi:nodetypes="ccc"
              inkscape:connector-curvature="0"
              id="path4353-7"
              d="m 1216.2181,1300.2634 c 0,117.0303 -0.1016,120.9923 -0.1016,120.9923 l -46.2177,-25.6114"
-             style="fill:none;fill-rule:evenodd;stroke:#929ca2;stroke-width:14.62134743;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+             style="fill:none;fill-rule:evenodd;stroke:#8b949f;stroke-width:14.62134743;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
         </g>
         <g
            id="g4172"
@@ -319,7 +319,7 @@
              height="156.81886"
              width="259.90057"
              id="rect3860-36"
-             style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:none;stroke:#5a6972;stroke-width:36.89362717;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate" />
+             style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:none;stroke:#455464;stroke-width:36.89362717;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate" />
           <rect
              ry="2.5860298"
              transform="matrix(0.8660254,-0.5,0,1,0,0)"
@@ -328,7 +328,7 @@
              height="153.50916"
              width="260.38702"
              id="rect3860-3"
-             style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:none;stroke:#929ca2;stroke-width:15.71166039;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate" />
+             style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:none;stroke:#8b949f;stroke-width:15.71166039;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate" />
         </g>
         <g
            id="g4172-3"
@@ -340,7 +340,7 @@
              height="273.94797"
              width="129.5808"
              id="rect3860-36-6"
-             style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:none;stroke:#5a6972;stroke-width:39.57482485;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate" />
+             style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:none;stroke:#455464;stroke-width:39.57482485;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate" />
           <rect
              ry="2.5860298"
              transform="matrix(0.8660254,-0.5,0,1,0,0)"
@@ -349,10 +349,10 @@
              height="271.62369"
              width="126.19986"
              id="rect3860-3-7"
-             style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:none;stroke:#929ca2;stroke-width:16.85174353;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate" />
+             style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:none;stroke:#8b949f;stroke-width:16.85174353;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate" />
         </g>
         <rect
-           style="fill:#929ca2;fill-opacity:1;stroke:none;stroke-width:14.62134743;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           style="fill:#8b949f;fill-opacity:1;stroke:none;stroke-width:14.62134743;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
            id="rect4156-2-9"
            width="130.56709"
            height="13.718992"
@@ -361,7 +361,7 @@
            ry="0"
            transform="matrix(-0.85111096,0.52498585,-0.81075463,-0.58538613,0,0)" />
         <rect
-           style="fill:#929ca2;fill-opacity:1;stroke:none;stroke-width:14.62134743;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           style="fill:#8b949f;fill-opacity:1;stroke:none;stroke-width:14.62134743;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
            id="rect4156-2"
            width="152.29231"
            height="14.910007"

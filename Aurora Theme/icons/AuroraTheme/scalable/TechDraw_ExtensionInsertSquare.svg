@@ -53,13 +53,13 @@
      id="layer2"
      style="display:inline;enable-background:new">
     <path
-       style="enable-background:new;display:inline;fill:#67a6a9;stroke:#265e69;stroke-width:0.529167;stroke-linecap:square;stroke-linejoin:round;stroke-dasharray:none;paint-order:normal"
+       style="enable-background:new;display:inline;fill:#51b5ae;stroke:#05565f;stroke-width:0.529167;stroke-linecap:square;stroke-linejoin:round;stroke-dasharray:none;paint-order:normal"
        d="m 2.3812499,14.552084 2.38125,-1.5875 v 1.058333 h 7.4083331 v -1.058333 l 2.38125,1.5875 -2.38125,1.5875 -3e-6,-1.058333 H 4.7624999 v 1.058333 z"
        id="path2" />
     <path
        d="m 4.4979166,11.377084 h 8.7312494 l 0,-8.7312506 z m -0.79375,-9.5250006 0,8.7312506 8.7312494,-8.7312506 z M 2.6458385,0.79375466 H 14.287496 V 12.435412 H 2.6458385 Z"
        id="text4"
-       style="font-size:12.7001px;line-height:0px;text-align:end;text-anchor:end;fill:#67a6a9;stroke:#265e69;stroke-width:0.529177;stroke-linecap:square;stroke-dashoffset:3;paint-order:normal"
+       style="font-size:12.7001px;line-height:0px;text-align:end;text-anchor:end;fill:#51b5ae;stroke:#05565f;stroke-width:0.529177;stroke-linecap:square;stroke-dashoffset:3;paint-order:normal"
        aria-label="〼" />
   </g>
 </svg>

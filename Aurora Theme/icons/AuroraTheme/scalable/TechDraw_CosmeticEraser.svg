@@ -32,11 +32,11 @@
        inkscape:collect="always"
        id="linearGradient5062">
       <stop
-         style="stop-color:#8fa3ad;stop-opacity:1"
+         style="stop-color:#80a5c3;stop-opacity:1"
          offset="0"
          id="stop5058" />
       <stop
-         style="stop-color:#5f7480;stop-opacity:1"
+         style="stop-color:#466b8d;stop-opacity:1"
          offset="1"
          id="stop5060" />
     </linearGradient>
@@ -95,33 +95,33 @@
      id="a">
     <stop
        offset="0"
-       stop-color="#f4f7f8"
+       stop-color="#f8fafc"
        id="stop894" />
     <stop
        offset="1"
-       stop-color="#d2d8db"
+       stop-color="#dde1e5"
        id="stop896" />
   </linearGradient>
   <linearGradient
      id="c">
     <stop
        offset="0"
-       stop-color="#a97e60"
+       stop-color="#bb7134"
        id="stop899" />
     <stop
        offset=".746"
-       stop-color="#a97e60"
+       stop-color="#bb7134"
        id="stop901" />
     <stop
        offset="1"
-       stop-color="#528f94"
+       stop-color="#389694"
        id="stop903" />
   </linearGradient>
   <linearGradient
      id="d">
     <stop
        offset="0"
-       stop-color="#8d979e"
+       stop-color="#848f9a"
        id="stop906" />
     <stop
        offset="1"
@@ -141,22 +141,22 @@
      id="f">
     <stop
        offset="0"
-       stop-color="#569298"
+       stop-color="#3d9b99"
        id="stop916" />
     <stop
        offset="1"
-       stop-color="#7a553e"
+       stop-color="#85360b"
        id="stop918" />
   </linearGradient>
   <linearGradient
      id="b">
     <stop
        offset="0"
-       stop-color="#f4f7f8"
+       stop-color="#f8fafc"
        id="stop921" />
     <stop
        offset="1"
-       stop-color="#f4f7f8"
+       stop-color="#f8fafc"
        stop-opacity="0"
        id="stop923" />
   </linearGradient>
@@ -286,17 +286,17 @@
      gradientUnits="userSpaceOnUse">
     <stop
        offset="0"
-       stop-color="#f4f7f8"
+       stop-color="#f8fafc"
        stop-opacity=".475"
        id="stop939" />
     <stop
        offset=".5"
-       stop-color="#f4f7f8"
+       stop-color="#f8fafc"
        stop-opacity=".258"
        id="stop941" />
     <stop
        offset="1"
-       stop-color="#f4f7f8"
+       stop-color="#f8fafc"
        stop-opacity=".108"
        id="stop943" />
   </radialGradient>
@@ -440,22 +440,22 @@
      d="m 56.358158,16.495653 -22.672767,14.86923 c -0.69747,0.33704 -1.636554,0.244147 -2.092413,0.0059 L 15.854189,21.92123 30.918141,31.929419 c 0.224946,0.400183 0.02707,1.164863 -0.412416,1.443775 l -10.103131,7.47511 10.515547,-6.872182 c 0.639141,-0.458784 0.795062,0.232952 0.830174,0.709723 l 0.518337,10.180273 0.715593,-11.033696 c 0.02461,-0.625078 0.472036,-1.335433 0.979871,-1.603239 z" />
   <path
      inkscape:connector-curvature="0"
-     style="opacity:0.45100014;fill:#8fa3ad;fill-rule:evenodd;stroke-width:1.22323501"
+     style="opacity:0.45100014;fill:#80a5c3;fill-rule:evenodd;stroke-width:1.22323501"
      id="path996"
      d="M 21.211228,20.988832 24.081089,22.83351 42.36871,9.9109229 39.455947,8.1129329 Z" />
   <path
      inkscape:connector-curvature="0"
-     style="opacity:0.45100014;fill:#8fa3ad;fill-rule:evenodd;stroke-width:1.22323501"
+     style="opacity:0.45100014;fill:#80a5c3;fill-rule:evenodd;stroke-width:1.22323501"
      id="path998"
      d="m 28.516923,22.844535 2.86986,1.844678 15.975433,-11.508791 -2.912762,-1.797989 z" />
   <path
      inkscape:connector-curvature="0"
-     style="opacity:0.45100014;fill:#8fa3ad;fill-rule:evenodd;stroke-width:1.22323501"
+     style="opacity:0.45100014;fill:#80a5c3;fill-rule:evenodd;stroke-width:1.22323501"
      id="path1000"
      d="M 35.998525,24.189994 38.868384,26.034672 52.29244,16.3555 49.379678,14.557511 Z" />
   <path
      inkscape:connector-curvature="0"
-     style="fill:none;stroke:#5f7480;stroke-width:1.14494801;stroke-linecap:round"
+     style="fill:none;stroke:#466b8d;stroke-width:1.14494801;stroke-linecap:round"
      id="path1002"
      d="M 15.466415,21.844611 39.496613,5.469047 56.935993,16.078863 56.77709,28.423566 32.57849,44.894256" />
   <path

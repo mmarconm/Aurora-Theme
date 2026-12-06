@@ -19,22 +19,22 @@
       <stop
          id="stop6351"
          offset="0"
-         style="stop-color:#293b47;stop-opacity:1;" />
+         style="stop-color:#16283c;stop-opacity:1;" />
       <stop
          id="stop6353"
          offset="1"
-         style="stop-color:#293b47;stop-opacity:0;" />
+         style="stop-color:#16283c;stop-opacity:0;" />
     </linearGradient>
     <linearGradient
        id="linearGradient3377">
       <stop
          id="stop3379"
          offset="0"
-         style="stop-color:#5d737f;stop-opacity:1;" />
+         style="stop-color:#44698b;stop-opacity:1;" />
       <stop
          id="stop3381"
          offset="1"
-         style="stop-color:#7a8e9a;stop-opacity:1;" />
+         style="stop-color:#668baa;stop-opacity:1;" />
     </linearGradient>
     <linearGradient
        gradientTransform="matrix(-1,0,0,1,2199.356,0)"
@@ -60,11 +60,11 @@
       <stop
          id="stop3793-7"
          offset="0"
-         style="stop-color:#5f7480;stop-opacity:1" />
+         style="stop-color:#466b8d;stop-opacity:1" />
       <stop
          id="stop3795-5"
          offset="1"
-         style="stop-color:#8fa3ad;stop-opacity:1" />
+         style="stop-color:#80a5c3;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        gradientUnits="userSpaceOnUse"
@@ -79,11 +79,11 @@
       <stop
          id="stop3793-6"
          offset="0"
-         style="stop-color:#5f7480;stop-opacity:1" />
+         style="stop-color:#466b8d;stop-opacity:1" />
       <stop
          id="stop3795-2"
          offset="1"
-         style="stop-color:#8fa3ad;stop-opacity:1" />
+         style="stop-color:#80a5c3;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        gradientUnits="userSpaceOnUse"
@@ -98,11 +98,11 @@
       <stop
          id="stop3793-7-7"
          offset="0"
-         style="stop-color:#5f7480;stop-opacity:1" />
+         style="stop-color:#466b8d;stop-opacity:1" />
       <stop
          id="stop3795-5-3"
          offset="1"
-         style="stop-color:#8fa3ad;stop-opacity:1" />
+         style="stop-color:#80a5c3;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        gradientTransform="matrix(1.251547,0,0,1.2214422,104.06364,54.837797)"
@@ -118,11 +118,11 @@
       <stop
          id="stop3793-9"
          offset="0"
-         style="stop-color:#5f7480;stop-opacity:1" />
+         style="stop-color:#466b8d;stop-opacity:1" />
       <stop
          id="stop3795-3"
          offset="1"
-         style="stop-color:#8fa3ad;stop-opacity:1" />
+         style="stop-color:#80a5c3;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        gradientUnits="userSpaceOnUse"
@@ -177,27 +177,27 @@
       <path
          id="path864"
          d="m 1002.6968,1380.7642 h 233.9416"
-         style="fill:none;fill-rule:evenodd;stroke:#394f5c;stroke-width:14.62134731;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:43.86404194,14.62134731;stroke-opacity:0.50196078;stroke-dashoffset:0" />
+         style="fill:none;fill-rule:evenodd;stroke:#183d61;stroke-width:14.62134731;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:43.86404194,14.62134731;stroke-opacity:0.50196078;stroke-dashoffset:0" />
       <path
-         style="fill:none;fill-rule:evenodd;stroke:#394f5c;stroke-width:14.62134731;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:43.86404194,14.62134731;stroke-opacity:0.50196078;stroke-dashoffset:0"
+         style="fill:none;fill-rule:evenodd;stroke:#183d61;stroke-width:14.62134731;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:43.86404194,14.62134731;stroke-opacity:0.50196078;stroke-dashoffset:0"
          d="M 944.21145,1322.2788 V 1088.3372"
          id="path862" />
       <path
          id="path858"
          d="M 973.45414,1329.5894 1096.1609,1117.5799"
-         style="fill:none;fill-rule:evenodd;stroke:#394f5c;stroke-width:14.62134731;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:43.86404194,14.62134731;stroke-opacity:0.50196078;stroke-dashoffset:0" />
+         style="fill:none;fill-rule:evenodd;stroke:#183d61;stroke-width:14.62134731;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:43.86404194,14.62134731;stroke-opacity:0.50196078;stroke-dashoffset:0" />
       <path
-         style="fill:none;fill-rule:evenodd;stroke:#394f5c;stroke-width:14.62134731;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:43.86404194,14.62134731;stroke-opacity:0.50196078;stroke-dashoffset:0"
+         style="fill:none;fill-rule:evenodd;stroke:#183d61;stroke-width:14.62134731;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:43.86404194,14.62134731;stroke-opacity:0.50196078;stroke-dashoffset:0"
          d="M 1002.6968,1351.5215 1222.017,1234.5507"
          id="path860" />
       <path
          d="m 943.94776,1099.3995 a 285.37994,281.36465 0 0 1 285.37994,281.3647"
          id="path944"
-         style="opacity:0.5;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#384e5c;stroke-width:14.62134743;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+         style="opacity:0.5;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#173c61;stroke-width:14.62134743;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
       <g
          id="g903">
         <rect
-           style="fill:url(#linearGradient3834-6);fill-opacity:1;fill-rule:nonzero;stroke:#8fa3ad;stroke-width:14.62134743;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+           style="fill:url(#linearGradient3834-6);fill-opacity:1;fill-rule:nonzero;stroke:#80a5c3;stroke-width:14.62134743;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
            id="rect3808-6-1-20"
            width="73.106735"
            height="73.106735"
@@ -208,7 +208,7 @@
          transform="translate(0,14.621347)"
          id="g916">
         <rect
-           style="fill:#6e838e;fill-opacity:1;fill-rule:nonzero;stroke:#384e5c;stroke-width:14.62134838;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+           style="fill:#587d9e;fill-opacity:1;fill-rule:nonzero;stroke:#173c61;stroke-width:14.62134838;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
            id="rect3808-2-6"
            width="102.34941"
            height="102.34943"
@@ -220,7 +220,7 @@
            height="73.106735"
            width="73.106735"
            id="rect905"
-           style="fill:url(#linearGradient911);fill-opacity:1;fill-rule:nonzero;stroke:#8fa3ad;stroke-width:14.62134743;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+           style="fill:url(#linearGradient911);fill-opacity:1;fill-rule:nonzero;stroke:#80a5c3;stroke-width:14.62134743;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
       </g>
       <g
          transform="translate(-29.242576,-131.59199)"
@@ -231,9 +231,9 @@
            height="102.34943"
            width="102.34941"
            id="rect918"
-           style="fill:#6e838e;fill-opacity:1;fill-rule:nonzero;stroke:#384e5c;stroke-width:14.62134838;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+           style="fill:#587d9e;fill-opacity:1;fill-rule:nonzero;stroke:#173c61;stroke-width:14.62134838;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
         <rect
-           style="fill:url(#linearGradient926);fill-opacity:1;fill-rule:nonzero;stroke:#8fa3ad;stroke-width:14.62134743;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+           style="fill:url(#linearGradient926);fill-opacity:1;fill-rule:nonzero;stroke:#80a5c3;stroke-width:14.62134743;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
            id="rect920"
            width="73.106735"
            height="73.106735"
@@ -244,7 +244,7 @@
          id="g932"
          transform="translate(-153.52403,-248.56277)">
         <rect
-           style="fill:#6e838e;fill-opacity:1;fill-rule:nonzero;stroke:#384e5c;stroke-width:14.62134838;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+           style="fill:#587d9e;fill-opacity:1;fill-rule:nonzero;stroke:#173c61;stroke-width:14.62134838;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
            id="rect928"
            width="102.34941"
            height="102.34943"
@@ -256,7 +256,7 @@
            height="73.106735"
            width="73.106735"
            id="rect930"
-           style="fill:url(#linearGradient934);fill-opacity:1;fill-rule:nonzero;stroke:#8fa3ad;stroke-width:14.62134743;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+           style="fill:url(#linearGradient934);fill-opacity:1;fill-rule:nonzero;stroke:#80a5c3;stroke-width:14.62134743;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
       </g>
       <g
          transform="translate(-307.04835,-292.42682)"
@@ -267,9 +267,9 @@
            height="102.34943"
            width="102.34941"
            id="rect936"
-           style="fill:#6e838e;fill-opacity:1;fill-rule:nonzero;stroke:#384e5c;stroke-width:14.62134838;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+           style="fill:#587d9e;fill-opacity:1;fill-rule:nonzero;stroke:#173c61;stroke-width:14.62134838;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
         <rect
-           style="fill:url(#linearGradient942);fill-opacity:1;fill-rule:nonzero;stroke:#8fa3ad;stroke-width:14.62134743;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+           style="fill:url(#linearGradient942);fill-opacity:1;fill-rule:nonzero;stroke:#80a5c3;stroke-width:14.62134743;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
            id="rect938"
            width="73.106735"
            height="73.106735"

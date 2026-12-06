@@ -17,11 +17,11 @@
       <stop
          id="stop3948"
          offset="0"
-         style="stop-color:#959fa5;stop-opacity:1" />
+         style="stop-color:#9099a3;stop-opacity:1" />
       <stop
          id="stop3950"
          offset="1"
-         style="stop-color:#f4f7f8;stop-opacity:1" />
+         style="stop-color:#f8fafc;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        gradientUnits="userSpaceOnUse"
@@ -93,30 +93,30 @@
       <path
          id="path2996"
          d="M 53.287468,444.76412 V 765.49796"
-         style="fill:none;stroke:#51606a;stroke-width:49.3437;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
+         style="fill:none;stroke:#394859;stroke-width:49.3437;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
       <path
          id="path2996-3"
          d="M 158.14276,444.76412 V 765.49796"
-         style="fill:none;stroke:#51606a;stroke-width:49.3437;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
+         style="fill:none;stroke:#394859;stroke-width:49.3437;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
       <path
          id="path2996-6"
          d="m 262.99806,444.76412 -0.88114,320.73384"
-         style="fill:none;stroke:#51606a;stroke-width:49.3437;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
+         style="fill:none;stroke:#394859;stroke-width:49.3437;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
       <path
          id="path2996-7"
          d="M 318.50969,494.10779 H -2.2241553"
-         style="fill:none;stroke:#51606a;stroke-width:49.3437;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
+         style="fill:none;stroke:#394859;stroke-width:49.3437;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
       <path
          id="path2996-7-3"
          d="M 318.50968,605.13104 H -2.2241572"
-         style="fill:none;stroke:#51606a;stroke-width:49.3437;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
+         style="fill:none;stroke:#394859;stroke-width:49.3437;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
       <path
          id="path2996-7-5"
          d="M 318.5097,709.98633 H -2.2241483"
-         style="fill:none;stroke:#51606a;stroke-width:49.3437;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
+         style="fill:none;stroke:#394859;stroke-width:49.3437;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
       <g
          transform="translate(0.88113641,-4.4056837)"
-         style="fill:#65a3a6;fill-opacity:1"
+         style="fill:#4eb1ab;fill-opacity:1"
          id="g3890">
         <g
            style="stroke:url(#linearGradient3952)"
@@ -128,49 +128,49 @@
           <path
              id="path2996-3-9"
              d="M 157.26163,449.1698 V 769.90364"
-             style="fill:#65a3a6;fill-opacity:1;stroke:url(#linearGradient3964);stroke-width:24.6718;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
+             style="fill:#4eb1ab;fill-opacity:1;stroke:url(#linearGradient3964);stroke-width:24.6718;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
           <path
              id="path2996-6-1"
              d="M 262.11692,449.1698 V 769.90364"
-             style="fill:#65a3a6;fill-opacity:1;stroke:url(#linearGradient3966);stroke-width:24.6718;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
+             style="fill:#4eb1ab;fill-opacity:1;stroke:url(#linearGradient3966);stroke-width:24.6718;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
           <path
              id="path2996-7-2"
              d="M 317.62857,498.51347 H -3.105291"
-             style="fill:#65a3a6;fill-opacity:1;stroke:url(#linearGradient3968);stroke-width:24.6718;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
+             style="fill:#4eb1ab;fill-opacity:1;stroke:url(#linearGradient3968);stroke-width:24.6718;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
           <path
              id="path2996-7-3-7"
              d="M 317.62856,609.53672 H -3.1053025"
-             style="fill:#65a3a6;fill-opacity:1;stroke:url(#linearGradient3970);stroke-width:24.6718;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
+             style="fill:#4eb1ab;fill-opacity:1;stroke:url(#linearGradient3970);stroke-width:24.6718;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
           <path
              id="path2996-7-5-0"
              d="M 317.62856,714.39202 H -3.1053025"
-             style="fill:#65a3a6;fill-opacity:1;stroke:url(#linearGradient3972);stroke-width:24.6718;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
+             style="fill:#4eb1ab;fill-opacity:1;stroke:url(#linearGradient3972);stroke-width:24.6718;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
         </g>
       </g>
       <path
          id="path2996-9"
          d="M 47.11951,444.76412 V 765.49796"
-         style="fill:none;stroke:#f4f7f8;stroke-width:12.3359;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
+         style="fill:none;stroke:#f8fafc;stroke-width:12.3359;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
       <path
          id="path2996-3-3"
          d="M 151.9748,444.76412 V 765.49796"
-         style="fill:none;stroke:#f4f7f8;stroke-width:12.3359;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
+         style="fill:none;stroke:#f8fafc;stroke-width:12.3359;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
       <path
          id="path2996-6-6"
          d="M 256.8301,444.76412 V 765.49796"
-         style="fill:none;stroke:#f4f7f8;stroke-width:12.3359;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
+         style="fill:none;stroke:#f8fafc;stroke-width:12.3359;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
       <path
          id="path2996-7-0"
          d="M 318.50966,487.93983 H -2.2241543"
-         style="fill:none;stroke:#f4f7f8;stroke-width:12.3359;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
+         style="fill:none;stroke:#f8fafc;stroke-width:12.3359;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
       <path
          id="path2996-7-3-6"
          d="M 318.50966,598.96308 H -2.2241543"
-         style="fill:none;stroke:#f4f7f8;stroke-width:12.3359;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
+         style="fill:none;stroke:#f8fafc;stroke-width:12.3359;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
       <path
          id="path2996-7-5-2"
          d="M 318.50966,703.81837 H -2.2241543"
-         style="fill:none;stroke:#f4f7f8;stroke-width:12.3359;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
+         style="fill:none;stroke:#f8fafc;stroke-width:12.3359;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
     </g>
   </g>
   <metadata

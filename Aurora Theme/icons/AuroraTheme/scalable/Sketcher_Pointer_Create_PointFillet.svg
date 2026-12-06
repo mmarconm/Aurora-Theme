@@ -87,11 +87,11 @@
     <linearGradient
        id="linearGradient3836-9">
       <stop
-         style="stop-color:#91694e;stop-opacity:1"
+         style="stop-color:#9f531f;stop-opacity:1"
          offset="0"
          id="stop3838-8" />
       <stop
-         style="stop-color:#b08464;stop-opacity:1"
+         style="stop-color:#c3793a;stop-opacity:1"
          offset="1"
          id="stop3840-1" />
     </linearGradient>
@@ -106,7 +106,7 @@
   </defs>
   <g
      id="symbol"
-     style="display:inline;fill:none;stroke:#9b7356;stroke-width:2"
+     style="display:inline;fill:none;stroke:#ab6029;stroke-width:2"
      transform="translate(4,-2)">
     <circle
        cx="26.439085"
@@ -118,13 +118,13 @@
        cy="54.646351"
        r="4"
        id="circle4-9"
-       style="display:inline;fill:none;stroke:#9b7356;stroke-width:2" />
+       style="display:inline;fill:none;stroke:#ab6029;stroke-width:2" />
     <circle
        cx="26.439085"
        cy="54.646351"
        r="4"
        id="circle4-9-7"
-       style="display:inline;fill:none;stroke:#9b7356;stroke-width:2" />
+       style="display:inline;fill:none;stroke:#ab6029;stroke-width:2" />
     <path
        id="rect4"
        d="M 53.021065,54.646352 H 42.978943 c -9.163081,0 -16.539858,-7.376777 -16.539858,-16.539858 V 28.064372"
@@ -132,7 +132,7 @@
   </g>
   <g
      id="crosshair"
-     style="stroke:#f4f7f8;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:miter">
+     style="stroke:#f8fafc;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:miter">
     <path
        d="m16,3v9m0,8v9m-13-13h9m8,0h9"
        id="path7" />

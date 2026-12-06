@@ -19,11 +19,11 @@
       <stop
          id="stop3817"
          offset="0"
-         style="stop-color:#d1d7d9;stop-opacity:1;" />
+         style="stop-color:#dbdfe4;stop-opacity:1;" />
       <stop
          id="stop3819"
          offset="1"
-         style="stop-color:#f4f7f8;stop-opacity:1" />
+         style="stop-color:#f8fafc;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        xlink:href="#linearGradient3815"
@@ -120,11 +120,11 @@
      transform="matrix(1.5298962,0,0,1.5282988,-16.690014,-13.850775)">
     <path
        d="M 27.250224,20.840975 50.127593,30.001487 37.05481,40.470644 14.177442,31.310132 Z"
-       style="display:inline;overflow:visible;fill:url(#linearGradient1);fill-rule:evenodd;stroke:#51606a;stroke-width:1.30796;stroke-linejoin:round;stroke-dasharray:none;marker:none;enable-background:accumulate"
+       style="display:inline;overflow:visible;fill:url(#linearGradient1);fill-rule:evenodd;stroke:#394859;stroke-width:1.30796;stroke-linejoin:round;stroke-dasharray:none;marker:none;enable-background:accumulate"
        id="path1-2-9" />
     <path
        id="path3-5"
-       style="display:inline;fill:none;stroke:#f4f7f8;stroke-width:1.30796;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
+       style="display:inline;fill:none;stroke:#f8fafc;stroke-width:1.30796;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
        d="m 16.744141,30.928014 c 6.697265,2.682292 13.394531,5.364583 20.091797,8.046875 3.574869,-2.863281 7.149739,-5.726563 10.724609,-8.589844 -6.697266,-2.682292 -13.394531,-5.364583 -20.091797,-8.046875 -3.57487,2.863281 -7.14974,5.726563 -10.724609,8.589844 z" />
   </g>
 </svg>

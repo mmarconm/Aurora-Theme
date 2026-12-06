@@ -17,33 +17,33 @@
     <linearGradient
        id="linearGradient3844">
       <stop
-         style="stop-color:#91694e;stop-opacity:1"
+         style="stop-color:#9f531f;stop-opacity:1"
          offset="0"
          id="stop3846" />
       <stop
-         style="stop-color:#b08464;stop-opacity:1"
+         style="stop-color:#c3793a;stop-opacity:1"
          offset="1"
          id="stop3848" />
     </linearGradient>
     <linearGradient
        id="linearGradient2817">
       <stop
-         style="stop-color:#293b47;stop-opacity:1;"
+         style="stop-color:#16283c;stop-opacity:1;"
          offset="0"
          id="stop2819" />
       <stop
-         style="stop-color:#f4f7f8;stop-opacity:0.48453608;"
+         style="stop-color:#f8fafc;stop-opacity:0.48453608;"
          offset="1"
          id="stop2821" />
     </linearGradient>
     <linearGradient
        id="linearGradient2584">
       <stop
-         style="stop-color:#293b47;stop-opacity:1;"
+         style="stop-color:#16283c;stop-opacity:1;"
          offset="0"
          id="stop2586" />
       <stop
-         style="stop-color:#f4f7f8;stop-opacity:0;"
+         style="stop-color:#f8fafc;stop-opacity:0;"
          offset="1"
          id="stop2588" />
     </linearGradient>
@@ -52,42 +52,42 @@
       <stop
          id="stop2699"
          offset="0"
-         style="stop-color:#bdc4c8" />
+         style="stop-color:#c2c8ce" />
       <stop
          id="stop2701"
          offset="1"
-         style="stop-color:#6d7a82" />
+         style="stop-color:#5c6978" />
     </linearGradient>
     <linearGradient
        id="linearGradient2679">
       <stop
          id="stop2681"
          offset="0"
-         style="stop-color:#eef1f2;stop-opacity:1" />
+         style="stop-color:#f8fafc;stop-opacity:1" />
       <stop
          id="stop2683"
          offset="1"
-         style="stop-color:#cbd1d4;stop-opacity:1" />
+         style="stop-color:#d3d8dd;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        id="linearGradient3081">
       <stop
-         style="stop-color:#f4f7f8;stop-opacity:1;"
+         style="stop-color:#f8fafc;stop-opacity:1;"
          offset="0"
          id="stop3083" />
       <stop
-         style="stop-color:#f4f7f8;stop-opacity:0;"
+         style="stop-color:#f8fafc;stop-opacity:0;"
          offset="1"
          id="stop3085" />
     </linearGradient>
     <linearGradient
        id="linearGradient8662">
       <stop
-         style="stop-color:#293b47;stop-opacity:1;"
+         style="stop-color:#16283c;stop-opacity:1;"
          offset="0"
          id="stop8664" />
       <stop
-         style="stop-color:#293b47;stop-opacity:0;"
+         style="stop-color:#16283c;stop-opacity:0;"
          offset="1"
          id="stop8666" />
     </linearGradient>
@@ -462,14 +462,14 @@
      style="display:inline"
      transform="translate(0,16)">
     <rect
-       style="fill:#b08464;fill-opacity:1;stroke:#704c37;stroke-width:1.99972;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:6;stroke-opacity:1"
+       style="fill:#c3793a;fill-opacity:1;stroke:#7a2a02;stroke-width:1.99972;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:6;stroke-opacity:1"
        id="rect3056"
        width="52.000275"
        height="52.000275"
        x="5.9998636"
        y="-10.000137" />
     <path
-       style="font-variation-settings:normal;opacity:1;vector-effect:none;fill:url(#linearGradient3850);fill-opacity:1;stroke:#b08464;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:6;stroke-opacity:1;-inkscape-stroke:none;stop-color:#293b47;stop-opacity:1"
+       style="font-variation-settings:normal;opacity:1;vector-effect:none;fill:url(#linearGradient3850);fill-opacity:1;stroke:#c3793a;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:6;stroke-opacity:1;-inkscape-stroke:none;stop-color:#16283c;stop-opacity:1"
        id="rect1"
        width="52.000275"
        height="52.000275"

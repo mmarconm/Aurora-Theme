@@ -26,10 +26,10 @@
      cx="26.321037"
      cy="49.855183"
      id="circle4755-7"
-     style="fill:none;stroke:#9b7356;stroke-width:2"
+     style="fill:none;stroke:#ab6029;stroke-width:2"
      r="3.2321463" />
   <g
-     style="stroke:#f4f7f8;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:miter"
+     style="stroke:#f8fafc;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:miter"
      id="crosshair">
     <path
        id="path9"
@@ -39,34 +39,34 @@
      cx="48.326199"
      cy="51.118778"
      id="circle1"
-     style="fill:none;stroke:#9b7356;stroke-width:2"
+     style="fill:none;stroke:#ab6029;stroke-width:2"
      r="3.2321463" />
   <path
-     style="display:inline;fill:none;fill-opacity:1;stroke:#9b7356;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+     style="display:inline;fill:none;fill-opacity:1;stroke:#ab6029;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
      d="M 16.242794,61 H 61.415261 L 58.045798,38.275159 H 19.612255 Z"
      id="path2" />
   <path
      id="path3023-9"
      d="m 26.114586,24.674045 v 7.685937 l 22.005161,1.263597 v -7.685937 z"
-     style="display:inline;fill:none;fill-opacity:1;stroke:#9b7356;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1" />
+     style="display:inline;fill:none;fill-opacity:1;stroke:#ab6029;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1" />
   <path
      id="path3025-4"
      d="m 48.119747,33.623579 5.961348,-6.317987 v -7.685937 l -5.961348,6.317987 z"
-     style="display:inline;fill:none;fill-opacity:1;stroke:#9b7356;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1" />
+     style="display:inline;fill:none;fill-opacity:1;stroke:#ab6029;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1" />
   <path
      d="m 26.321038,49.855186 22.005161,1.263597"
-     style="display:inline;fill:none;fill-opacity:1;stroke:#9b7356;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1"
+     style="display:inline;fill:none;fill-opacity:1;stroke:#ab6029;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1"
      id="path1" />
   <path
      id="path3027-8"
      d="m 26.114586,24.674045 7.646078,-6.317988 20.320431,1.263598 -5.961348,6.317987 z"
-     style="display:inline;fill:none;stroke:#9b7356;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1" />
+     style="display:inline;fill:none;stroke:#ab6029;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1" />
   <path
-     style="fill:#9b7356;stroke-width:1;stroke-linejoin:round"
+     style="fill:#ab6029;stroke-width:1;stroke-linejoin:round"
      d="m 36.117187,35.623573 v 5.303172 h 2 v -5.303172 z"
      id="path18" />
   <path
      id="path19"
-     style="fill:#9b7356;fill-rule:evenodd"
+     style="fill:#ab6029;fill-rule:evenodd"
      d="M 33.884766 42.365234 L 37.117188 47.958984 L 40.349609 42.365234 L 33.884766 42.365234 z " />
 </svg>

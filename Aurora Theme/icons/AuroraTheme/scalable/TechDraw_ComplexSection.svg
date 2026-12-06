@@ -29,22 +29,22 @@
     <path
        id="path2157"
        d="M 15,7 52.000514,18.97395 21,28 52.000514,40.545676 15,57"
-       style="fill:none;stroke:#3c665f;stroke-width:8;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:1.6;stroke-opacity:1" />
+       style="fill:none;stroke:#194d37;stroke-width:8;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:1.6;stroke-opacity:1" />
     <path
-       style="display:inline;fill:#738893;stroke:#3c665f;stroke-width:2;stroke-linejoin:round;stroke-dasharray:none"
+       style="display:inline;fill:#5e83a3;stroke:#194d37;stroke-width:2;stroke-linejoin:round;stroke-dasharray:none"
        d="M 20.640235,2.9999895 8.9999276,3.7093986 15.103669,13.646417 Z"
        id="path2" />
     <path
-       style="display:inline;fill:#738893;stroke:#3c665f;stroke-width:2;stroke-linejoin:round;stroke-dasharray:none"
+       style="display:inline;fill:#5e83a3;stroke:#194d37;stroke-width:2;stroke-linejoin:round;stroke-dasharray:none"
        d="M 20.640235,61.000011 8.9999276,60.290623 15.103669,50.353898 Z"
        id="path3" />
     <path
        id="path4"
        d="M 15,7 52.000514,18.97395 21,28 52.000514,40.545676 15,57"
-       style="fill:none;stroke:#738893;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:1.6;stroke-opacity:1" />
+       style="fill:none;stroke:#5e83a3;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:1.6;stroke-opacity:1" />
     <path
        id="path5"
        d="M 16,6 53.000514,17.97395 22,27 53.000514,39.545676 16,56"
-       style="fill:none;stroke:#8295a0;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:1.6;stroke-opacity:1" />
+       style="fill:none;stroke:#7095b4;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:1.6;stroke-opacity:1" />
   </g>
 </svg>

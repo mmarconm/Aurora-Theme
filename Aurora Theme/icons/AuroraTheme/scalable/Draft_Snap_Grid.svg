@@ -17,11 +17,11 @@
       <stop
          id="stop3899"
          offset="0"
-         style="stop-color:#5d727e;stop-opacity:1" />
+         style="stop-color:#43688a;stop-opacity:1" />
       <stop
          id="stop3901"
          offset="1"
-         style="stop-color:#8295a0;stop-opacity:1" />
+         style="stop-color:#7095b4;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        gradientUnits="userSpaceOnUse"
@@ -38,22 +38,22 @@
        transform="matrix(0.1621282,0,0,0.1621282,6.3605986,-66.108806)"
        id="g4289">
       <g
-         style="stroke:#3c665f"
+         style="stroke:#194d37"
          id="g3861">
         <path
-           style="fill:none;stroke:#3c665f;stroke-width:49.3437;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+           style="fill:none;stroke:#194d37;stroke-width:49.3437;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
            d="M -2.2241592,524.94758 H 318.50968"
            id="path2999" />
         <path
-           style="fill:none;stroke:#3c665f;stroke-width:49.3437;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+           style="fill:none;stroke:#194d37;stroke-width:49.3437;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
            d="M -2.2241602,685.31449 H 318.50968"
            id="path2999-1" />
         <path
-           style="fill:none;stroke:#3c665f;stroke-width:49.3437;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+           style="fill:none;stroke:#194d37;stroke-width:49.3437;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
            d="M 77.959303,765.49795 V 444.76411"
            id="path2999-7" />
         <path
-           style="fill:none;stroke:#3c665f;stroke-width:49.3437;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+           style="fill:none;stroke:#194d37;stroke-width:49.3437;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
            d="M 238.32622,765.49795 V 444.76411"
            id="path2999-4" />
       </g>
@@ -79,23 +79,23 @@
            id="path2999-4-5" />
       </g>
       <g
-         style="fill:none;stroke:#8295a0;stroke-width:12.33591652"
+         style="fill:none;stroke:#7095b4;stroke-width:12.33591652"
          transform="translate(-6.1679587,-6.1679699)"
          id="g3855-5">
         <path
-           style="fill:none;stroke:#8295a0;stroke-width:12.3359;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+           style="fill:none;stroke:#7095b4;stroke-width:12.3359;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
            d="M 3.9437988,524.94759 H 324.67764"
            id="path2999-8-1" />
         <path
-           style="fill:none;stroke:#8295a0;stroke-width:12.3359;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+           style="fill:none;stroke:#7095b4;stroke-width:12.3359;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
            d="M 3.9437988,685.31451 H 324.67764"
            id="path2999-1-2-7" />
         <path
-           style="fill:none;stroke:#8295a0;stroke-width:12.3359;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+           style="fill:none;stroke:#7095b4;stroke-width:12.3359;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
            d="M 77.959303,771.66593 V 450.93209"
            id="path2999-7-4-1" />
         <path
-           style="fill:none;stroke:#8295a0;stroke-width:12.3359;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+           style="fill:none;stroke:#7095b4;stroke-width:12.3359;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
            d="M 238.32622,771.66593 V 450.93209"
            id="path2999-4-5-1" />
       </g>

@@ -33,31 +33,31 @@
     <linearGradient
        id="linearGradient3800">
       <stop
-         style="stop-color:#798d98;stop-opacity:1;"
+         style="stop-color:#658aaa;stop-opacity:1;"
          offset="0"
          id="stop3802" />
       <stop
          id="stop3818"
          offset="0.15384617"
-         style="stop-color:#6f838e;stop-opacity:1;" />
+         style="stop-color:#587d9e;stop-opacity:1;" />
       <stop
          id="stop3816"
          offset="0.30769232"
-         style="stop-color:#6b9a8b;stop-opacity:1;" />
+         style="stop-color:#5f9c6c;stop-opacity:1;" />
       <stop
          id="stop3814"
          offset="0.5"
-         style="stop-color:#699889;stop-opacity:1;" />
+         style="stop-color:#5c996a;stop-opacity:1;" />
       <stop
          id="stop3812"
          offset="0.65384614"
-         style="stop-color:#549196;stop-opacity:1;" />
+         style="stop-color:#3b9997;stop-opacity:1;" />
       <stop
          id="stop3808"
          offset="0.88461536"
-         style="stop-color:#539095;stop-opacity:1;" />
+         style="stop-color:#3a9795;stop-opacity:1;" />
       <stop
-         style="stop-color:#a87d5f;stop-opacity:1;"
+         style="stop-color:#b96f33;stop-opacity:1;"
          offset="1"
          id="stop3804" />
     </linearGradient>
@@ -146,13 +146,13 @@
        transform="matrix(1,0,0,1.0717579,13.427026,6.2507586)"
        style="stroke-width:1.93188667">
       <path
-         style="fill:#9b7356;fill-opacity:1;stroke:#704c37;stroke-width:1.93188667;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
+         style="fill:#ab6029;fill-opacity:1;stroke:#7a2a02;stroke-width:1.93188667;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
          d="m 19.572974,49.217497 4,-29.857489 16,-3.732186 z"
          id="path4460"
          inkscape:connector-curvature="0"
          sodipodi:nodetypes="cccc" />
       <path
-         style="fill:none;stroke:#b08464;stroke-width:2;stroke-linecap:round;stroke-linejoin:miter;stroke-opacity:1"
+         style="fill:none;stroke:#c3793a;stroke-width:2;stroke-linecap:round;stroke-linejoin:miter;stroke-opacity:1"
          d="M 24,56 42,24"
          id="path3788"
          inkscape:connector-curvature="0"
@@ -163,57 +163,57 @@
          inkscape:connector-curvature="0"
          id="path4452"
          d="m 19.572974,-3.0331087 20,18.6609317 -16,3.732185 z"
-         style="fill:#67a6a9;fill-opacity:1;stroke:#255d68;stroke-width:1.93188667;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" />
+         style="fill:#51b5ae;fill-opacity:1;stroke:#03545e;stroke-width:1.93188667;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" />
       <path
-         style="fill:none;stroke:#b08464;stroke-width:1.93188667;stroke-linecap:round;stroke-linejoin:miter;stroke-opacity:1"
+         style="fill:none;stroke:#c3793a;stroke-width:1.93188667;stroke-linecap:round;stroke-linejoin:miter;stroke-opacity:1"
          d="m 23.572974,21.226101 14,-3.732186"
          id="path3788-4"
          inkscape:connector-curvature="0"
          sodipodi:nodetypes="cc" />
       <path
-         style="fill:none;stroke:#b08464;stroke-width:1.93188667;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         style="fill:none;stroke:#c3793a;stroke-width:1.93188667;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
          d="M 25.572974,19.360008 22.408646,43.039711"
          id="path3024"
          inkscape:connector-curvature="0"
          sodipodi:nodetypes="cc" />
       <path
-         style="fill:none;stroke:#704c37;stroke-width:1.93188667;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
+         style="fill:none;stroke:#7a2a02;stroke-width:1.93188667;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
          d="m 19.572974,49.217498 4,-29.85749 16,-3.732186 z"
          id="path4460-1"
          inkscape:connector-curvature="0"
          sodipodi:nodetypes="cccc" />
     </g>
     <path
-       style="fill:#6e838e;fill-opacity:1;stroke:#384e5c;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
+       style="fill:#587d9e;fill-opacity:1;stroke:#173c61;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
        d="M 33,59 13,19 37,27 z"
        id="path4460-3"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cccc" />
     <path
-       style="fill:none;stroke:#8fa3ad;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       style="fill:none;stroke:#80a5c3;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        d="m 15,21 22,8"
        id="path3801-1"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
     <path
-       style="fill:none;stroke:#8fa3ad;stroke-width:2;stroke-linecap:round;stroke-linejoin:miter;stroke-opacity:1"
+       style="fill:none;stroke:#80a5c3;stroke-width:2;stroke-linecap:round;stroke-linejoin:miter;stroke-opacity:1"
        d="M 33,55 15,19"
        id="path3801"
        inkscape:connector-curvature="0" />
     <path
-       style="fill:none;stroke:#8fa3ad;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       style="fill:none;stroke:#80a5c3;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        d="M 35,27 31.449977,54.950207"
        id="path3004"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cc" />
     <path
-       style="fill:none;stroke:#384e5c;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
+       style="fill:none;stroke:#173c61;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
        d="M 33,59 13,19 37,27 z"
        id="path4460-3-7"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cccc" />
     <path
-       style="fill:#6c9b8c;fill-opacity:1;stroke:#3c665f;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
+       style="fill:#609e6d;fill-opacity:1;stroke:#194d37;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
        d="M 13,19.000001 33,2.9999999 37,27 z"
        id="path3029"
        inkscape:connector-curvature="0"

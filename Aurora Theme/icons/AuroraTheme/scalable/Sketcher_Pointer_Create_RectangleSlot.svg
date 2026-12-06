@@ -31,7 +31,7 @@
   <defs
      id="defs16" />
   <g
-     style="fill:none;stroke:#9b7356;stroke-width:2"
+     style="fill:none;stroke:#ab6029;stroke-width:2"
      id="g6"
      transform="translate(0,2)">
     <circle
@@ -44,13 +44,13 @@
        cx="55"
        cy="21.862944"
        id="circle4-1"
-       style="fill:none;stroke:#9b7356;stroke-width:2"
+       style="fill:none;stroke:#ab6029;stroke-width:2"
        r="4" />
     <circle
        cx="55"
        cy="54.862953"
        id="circle4-1-5"
-       style="fill:none;stroke:#9b7356;stroke-width:2"
+       style="fill:none;stroke:#ab6029;stroke-width:2"
        r="4" />
     <path
        id="path1-8"
@@ -59,7 +59,7 @@
        sodipodi:nodetypes="ccccc" />
   </g>
   <g
-     style="stroke:#f4f7f8;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:miter"
+     style="stroke:#f8fafc;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:miter"
      id="g10">
     <path
        d="m 16,3 v 9 m 0,8 v 9 M 3,16 h 9 m 8,0 h 9"

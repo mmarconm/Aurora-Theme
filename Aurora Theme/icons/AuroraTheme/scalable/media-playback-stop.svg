@@ -29,33 +29,33 @@
        inkscape:collect="always"
        id="linearGradient3844">
       <stop
-         style="stop-color:#548075;stop-opacity:1"
+         style="stop-color:#3c7552;stop-opacity:1"
          offset="0"
          id="stop3846" />
       <stop
-         style="stop-color:#6c9b8c;stop-opacity:1"
+         style="stop-color:#609e6d;stop-opacity:1"
          offset="1"
          id="stop3848" />
     </linearGradient>
     <linearGradient
        id="linearGradient2817">
       <stop
-         style="stop-color:#293b47;stop-opacity:1;"
+         style="stop-color:#16283c;stop-opacity:1;"
          offset="0"
          id="stop2819" />
       <stop
-         style="stop-color:#f4f7f8;stop-opacity:0.48453608;"
+         style="stop-color:#f8fafc;stop-opacity:0.48453608;"
          offset="1"
          id="stop2821" />
     </linearGradient>
     <linearGradient
        id="linearGradient2584">
       <stop
-         style="stop-color:#293b47;stop-opacity:1;"
+         style="stop-color:#16283c;stop-opacity:1;"
          offset="0"
          id="stop2586" />
       <stop
-         style="stop-color:#f4f7f8;stop-opacity:0;"
+         style="stop-color:#f8fafc;stop-opacity:0;"
          offset="1"
          id="stop2588" />
     </linearGradient>
@@ -64,11 +64,11 @@
       <stop
          id="stop2699"
          offset="0"
-         style="stop-color:#bdc4c8" />
+         style="stop-color:#c2c8ce" />
       <stop
          id="stop2701"
          offset="1"
-         style="stop-color:#6d7a82" />
+         style="stop-color:#5c6978" />
     </linearGradient>
     <linearGradient
        id="linearGradient2679"
@@ -76,21 +76,21 @@
       <stop
          id="stop2681"
          offset="0"
-         style="stop-color:#eef1f2;stop-opacity:1" />
+         style="stop-color:#f8fafc;stop-opacity:1" />
       <stop
          id="stop2683"
          offset="1"
-         style="stop-color:#cbd1d4;stop-opacity:1" />
+         style="stop-color:#d3d8dd;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
        id="linearGradient3081">
       <stop
-         style="stop-color:#f4f7f8;stop-opacity:1;"
+         style="stop-color:#f8fafc;stop-opacity:1;"
          offset="0"
          id="stop3083" />
       <stop
-         style="stop-color:#f4f7f8;stop-opacity:0;"
+         style="stop-color:#f8fafc;stop-opacity:0;"
          offset="1"
          id="stop3085" />
     </linearGradient>
@@ -98,11 +98,11 @@
        inkscape:collect="always"
        id="linearGradient8662">
       <stop
-         style="stop-color:#293b47;stop-opacity:1;"
+         style="stop-color:#16283c;stop-opacity:1;"
          offset="0"
          id="stop8664" />
       <stop
-         style="stop-color:#293b47;stop-opacity:0;"
+         style="stop-color:#16283c;stop-opacity:0;"
          offset="1"
          id="stop8666" />
     </linearGradient>
@@ -474,11 +474,11 @@
      inkscape:grid-bbox="true"
      inkscape:document-units="px"
      inkscape:grid-points="true"
-     fill="#63a1a5"
+     fill="#4cafa9"
      showguides="false"
      inkscape:guide-bbox="true"
      guidetolerance="1px"
-     stroke="#8fa3ad"
+     stroke="#80a5c3"
      inkscape:window-width="1600"
      inkscape:window-height="837"
      inkscape:window-x="0"
@@ -632,7 +632,7 @@
      inkscape:r_cy="true"
      transform="translate(0,16)">
     <rect
-       style="fill:#6c9b8c;fill-opacity:1;stroke:#3c665f;stroke-width:2;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:6.00000035999999959"
+       style="fill:#609e6d;fill-opacity:1;stroke:#194d37;stroke-width:2;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:6.00000035999999959"
        id="rect3056"
        width="58"
        height="58"
@@ -640,7 +640,7 @@
        y="3"
        transform="translate(0,-16)" />
     <rect
-       style="fill:url(#linearGradient3850);fill-opacity:1;stroke:#6c9b8c;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:6.00000035999999959;display:inline"
+       style="fill:url(#linearGradient3850);fill-opacity:1;stroke:#609e6d;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:6.00000035999999959;display:inline"
        id="rect3056-3"
        width="54"
        height="54"

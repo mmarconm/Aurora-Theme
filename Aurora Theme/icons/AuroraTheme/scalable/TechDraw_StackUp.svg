@@ -29,18 +29,18 @@
      style="display:inline"
      transform="matrix(1,0,0,-1,0,63.99995)">
     <path
-       style="display:inline;fill:#8295a0;stroke:#3c665f;stroke-width:2;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       style="display:inline;fill:#7095b4;stroke:#194d37;stroke-width:2;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        id="path3"
        d="m 57.999892,29 h -16 l 8,10 z" />
     <g
        id="g15"
        transform="translate(0,-10)">
       <path
-         style="fill:none;stroke:#3c665f;stroke-width:8;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none"
+         style="fill:none;stroke:#194d37;stroke-width:8;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none"
          d="M 9,55 H 55.000469"
          id="path2" />
       <path
-         style="fill:none;stroke:#8295a0;stroke-width:4;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none"
+         style="fill:none;stroke:#7095b4;stroke-width:4;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none"
          d="M 9,55 H 55.000469"
          id="path4" />
     </g>
@@ -50,44 +50,44 @@
          id="g11"
          transform="translate(0,15)">
         <path
-           style="fill:none;stroke:#3c665f;stroke-width:5.99995;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none"
+           style="fill:none;stroke:#194d37;stroke-width:5.99995;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none"
            d="M 7.999975,40.999975 H 38.000067"
            id="path8" />
         <path
-           style="fill:none;stroke:#8295a0;stroke-width:2;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none"
+           style="fill:none;stroke:#7095b4;stroke-width:2;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none"
            d="M 7.999975,40.999975 H 38.000067"
            id="path11" />
       </g>
       <g
          id="g12">
         <path
-           style="fill:none;stroke:#3c665f;stroke-width:5.99995;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none"
+           style="fill:none;stroke:#194d37;stroke-width:5.99995;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none"
            d="M 7.999975,29.999975 H 38.000067"
            id="path6" />
         <path
-           style="fill:none;stroke:#8295a0;stroke-width:2;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none"
+           style="fill:none;stroke:#7095b4;stroke-width:2;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none"
            d="M 7.999975,29.999975 H 38.000067"
            id="path10" />
       </g>
       <g
          id="g13">
         <path
-           style="fill:none;stroke:#3c665f;stroke-width:5.99995;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none"
+           style="fill:none;stroke:#194d37;stroke-width:5.99995;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none"
            d="M 7.999975,18.999975 H 48"
            id="path5" />
         <path
-           style="fill:none;stroke:#8295a0;stroke-width:2;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none"
+           style="fill:none;stroke:#7095b4;stroke-width:2;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none"
            d="M 7.999975,18.999975 H 48"
            id="path9" />
       </g>
       <g
          id="g14">
         <path
-           style="fill:none;stroke:#3c665f;stroke-width:5.99995;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none"
+           style="fill:none;stroke:#194d37;stroke-width:5.99995;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none"
            d="M 7.999975,7.999975 H 38.000067"
            id="path1" />
         <path
-           style="fill:none;stroke:#8295a0;stroke-width:2;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none"
+           style="fill:none;stroke:#7095b4;stroke-width:2;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none"
            d="M 7.999975,7.999975 H 38.000067"
            id="path7" />
       </g>

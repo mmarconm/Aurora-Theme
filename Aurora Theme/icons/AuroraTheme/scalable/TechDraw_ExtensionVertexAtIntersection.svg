@@ -27,11 +27,11 @@
     <linearGradient
        id="linearGradient3836-9-3">
       <stop
-         style="stop-color:#5f7480;stop-opacity:1"
+         style="stop-color:#466b8d;stop-opacity:1"
          offset="0"
          id="stop3838-8-5" />
       <stop
-         style="stop-color:#6e838e;stop-opacity:1"
+         style="stop-color:#587d9e;stop-opacity:1"
          offset="1"
          id="stop3840-1-6" />
     </linearGradient>
@@ -54,15 +54,15 @@
     <g
        id="g3">
       <path
-         style="fill:#3c665f;stroke:#6d7a82;stroke-width:1.58753;stroke-linecap:square;stroke-dasharray:none;stroke-dashoffset:1;paint-order:fill markers stroke"
+         style="fill:#194d37;stroke:#5c6978;stroke-width:1.58753;stroke-linecap:square;stroke-dasharray:none;stroke-dashoffset:1;paint-order:fill markers stroke"
          d="M 2.4454487,303.02121 14.487884,290.97877"
          id="path1" />
       <path
-         style="fill:#3c665f;stroke:#6d7a82;stroke-width:1.58753;stroke-linecap:square;stroke-dasharray:none;stroke-dashoffset:1;paint-order:fill markers stroke"
+         style="fill:#194d37;stroke:#5c6978;stroke-width:1.58753;stroke-linecap:square;stroke-dasharray:none;stroke-dashoffset:1;paint-order:fill markers stroke"
          d="m 7.0292824,290.84614 3.7430386,12.30678"
          id="path2" />
       <path
-         style="fill:none;stroke:#6d7a82;stroke-width:1.58753;stroke-linecap:square;stroke-dasharray:none;stroke-dashoffset:1;paint-order:fill markers stroke"
+         style="fill:none;stroke:#5c6978;stroke-width:1.58753;stroke-linecap:square;stroke-dasharray:none;stroke-dashoffset:1;paint-order:fill markers stroke"
          d="m 2.4396753,299.81298 c 0,0 1.6411749,-4.3344 6.9542244,-2.79382 5.3130493,1.54059 4.5834993,5.97772 4.5834993,5.97772"
          id="path3" />
     </g>
@@ -71,15 +71,15 @@
        style="stroke-width:1.00002"
        transform="translate(0)">
       <path
-         style="fill:#3c665f;stroke:#d1d7d9;stroke-width:0.52917684;stroke-linecap:square;stroke-dasharray:none;stroke-dashoffset:1;paint-order:fill markers stroke"
+         style="fill:#194d37;stroke:#dbdfe4;stroke-width:0.52917684;stroke-linecap:square;stroke-dasharray:none;stroke-dashoffset:1;paint-order:fill markers stroke"
          d="M 2.4454487,303.02121 14.487884,290.97877"
          id="path4" />
       <path
-         style="fill:#3c665f;stroke:#d1d7d9;stroke-width:0.52917684;stroke-linecap:square;stroke-dasharray:none;stroke-dashoffset:1;paint-order:fill markers stroke"
+         style="fill:#194d37;stroke:#dbdfe4;stroke-width:0.52917684;stroke-linecap:square;stroke-dasharray:none;stroke-dashoffset:1;paint-order:fill markers stroke"
          d="m 7.0292824,290.84614 3.7430386,12.30678"
          id="path5" />
       <path
-         style="fill:none;stroke:#d1d7d9;stroke-width:0.52917684;stroke-linecap:square;stroke-dasharray:none;stroke-dashoffset:1;paint-order:fill markers stroke"
+         style="fill:none;stroke:#dbdfe4;stroke-width:0.52917684;stroke-linecap:square;stroke-dasharray:none;stroke-dashoffset:1;paint-order:fill markers stroke"
          d="m 2.4396753,299.81298 c 0,0 1.6411749,-4.3344 6.9542244,-2.79382 5.3130493,1.54059 4.5834993,5.97772 4.5834993,5.97772"
          id="path6" />
     </g>
@@ -88,11 +88,11 @@
        transform="matrix(0.23008827,0,0,0.23009706,1.670695,289.52624)"
        style="display:inline;stroke-width:1.14992">
       <path
-         style="fill:#8fa3ad;fill-opacity:1;stroke:#384e5c;stroke-width:2.29984;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         style="fill:#80a5c3;fill-opacity:1;stroke:#173c61;stroke-width:2.29984;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          id="path4250"
          d="M 23.263097,24.518251 A 11.502815,11.502299 0.0048887 1 1 40.736898,39.48171 11.502815,11.502299 0.0048887 1 1 23.263097,24.518251 Z" />
       <path
-         style="font-variation-settings:normal;opacity:1;vector-effect:none;fill:url(#linearGradient3922);fill-opacity:1;stroke:#8fa3ad;stroke-width:2.29984;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;stop-color:#293b47;stop-opacity:1"
+         style="font-variation-settings:normal;opacity:1;vector-effect:none;fill:url(#linearGradient3922);fill-opacity:1;stroke:#80a5c3;stroke-width:2.29984;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;stop-color:#16283c;stop-opacity:1"
          id="path1-0"
          d="m 32.175781,22.794922 c 2.057708,0.0371 4.120381,0.761913 5.8125,2.210937 3.85283,3.29932 4.30235,9.127829 1,12.980469 -3.297926,3.85424 -9.123393,4.307423 -12.976562,1.007813 -3.85283,-3.29932 -4.30235,-9.127829 -1,-12.980469 1.862092,-2.1762 4.518208,-3.266456 7.164062,-3.21875 z" />
     </g>

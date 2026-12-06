@@ -11,15 +11,15 @@
   </rdf:RDF>
  </metadata>
  <g id="layer1" transform="translate(0 -988.36)">
-  <rect id="rect4140" style="color:#000000" fill-rule="evenodd" ry="10" height="56" width="56" y="992.36" x="4" fill="#e6eaec"/>
-  <g id="layer1-7" fill="#8fa3ad" transform="translate(-1.2837e-7 -.000018607)">
-   <g id="g4281" fill="#8fa3ad" transform="matrix(0.5 0 0 0.5 20.237 506.39)">
-    <ellipse id="path3059" rx="5.7143" ry="5.625" transform="matrix(2.625 0 0 2.6667 -17.723 791.04)" cy="88.839" cx="15.714" fill="#8fa3ad"/>
+  <rect id="rect4140" style="color:#000000" fill-rule="evenodd" ry="10" height="56" width="56" y="992.36" x="4" fill="#f6f8fa"/>
+  <g id="layer1-7" fill="#80a5c3" transform="translate(-1.2837e-7 -.000018607)">
+   <g id="g4281" fill="#80a5c3" transform="matrix(0.5 0 0 0.5 20.237 506.39)">
+    <ellipse id="path3059" rx="5.7143" ry="5.625" transform="matrix(2.625 0 0 2.6667 -17.723 791.04)" cy="88.839" cx="15.714" fill="#80a5c3"/>
    </g>
   </g>
-  <g id="g4138" transform="matrix(.56104 0 0 -.55886 14.047 1590.6)" stroke="#e6eaec" stroke-width="2.8574" fill="#8fa3ad">
-   <g id="g4140" transform="matrix(0.5 0 0 0.5 20.237 506.39)" stroke="#e6eaec" stroke-width="5.7148" fill="#8fa3ad">
-    <ellipse id="ellipse4142" rx="5.7143" transform="matrix(2.625 0 0 2.6667 -17.723 791.04)" stroke="#e6eaec" ry="5.625" cy="88.839" cx="15.714" stroke-width="2.16" fill="#8fa3ad"/>
+  <g id="g4138" transform="matrix(.56104 0 0 -.55886 14.047 1590.6)" stroke="#f6f8fa" stroke-width="2.8574" fill="#80a5c3">
+   <g id="g4140" transform="matrix(0.5 0 0 0.5 20.237 506.39)" stroke="#f6f8fa" stroke-width="5.7148" fill="#80a5c3">
+    <ellipse id="ellipse4142" rx="5.7143" transform="matrix(2.625 0 0 2.6667 -17.723 791.04)" stroke="#f6f8fa" ry="5.625" cy="88.839" cx="15.714" stroke-width="2.16" fill="#80a5c3"/>
    </g>
   </g>
  </g>

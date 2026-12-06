@@ -17,20 +17,20 @@
       <stop
          id="stop4071"
          offset="0"
-         style="stop-color:#67a6a9;stop-opacity:1" />
+         style="stop-color:#51b5ae;stop-opacity:1" />
       <stop
          id="stop4073"
          offset="1"
-         style="stop-color:#48848a;stop-opacity:1" />
+         style="stop-color:#2d8788;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        id="linearGradient3960">
       <stop
-         style="stop-color:#48848a;stop-opacity:1"
+         style="stop-color:#2d8788;stop-opacity:1"
          offset="0"
          id="stop3962" />
       <stop
-         style="stop-color:#67a6a9;stop-opacity:1"
+         style="stop-color:#51b5ae;stop-opacity:1"
          offset="1"
          id="stop3964" />
     </linearGradient>
@@ -39,64 +39,64 @@
       <stop
          id="stop3886"
          offset="0"
-         style="stop-color:#48848a;stop-opacity:1" />
+         style="stop-color:#2d8788;stop-opacity:1" />
       <stop
          id="stop3888"
          offset="1"
-         style="stop-color:#67a6a9;stop-opacity:1" />
+         style="stop-color:#51b5ae;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        id="linearGradient3842">
       <stop
          id="stop3844"
          offset="0"
-         style="stop-color:#48848a;stop-opacity:1" />
+         style="stop-color:#2d8788;stop-opacity:1" />
       <stop
          id="stop3846"
          offset="1"
-         style="stop-color:#518e93;stop-opacity:1" />
+         style="stop-color:#379593;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        id="linearGradient3834">
       <stop
          id="stop3836"
          offset="0"
-         style="stop-color:#48848a;stop-opacity:1" />
+         style="stop-color:#2d8788;stop-opacity:1" />
       <stop
          id="stop3838"
          offset="1"
-         style="stop-color:#67a6a9;stop-opacity:1" />
+         style="stop-color:#51b5ae;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        id="linearGradient3826">
       <stop
          id="stop3828"
          offset="0"
-         style="stop-color:#518e93;stop-opacity:1" />
+         style="stop-color:#379593;stop-opacity:1" />
       <stop
          id="stop3830"
          offset="1"
-         style="stop-color:#48848a;stop-opacity:1" />
+         style="stop-color:#2d8788;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        id="linearGradient3808">
       <stop
          id="stop3810"
          offset="0"
-         style="stop-color:#518d93;stop-opacity:1;" />
+         style="stop-color:#379493;stop-opacity:1;" />
       <stop
          id="stop3812"
          offset="1"
-         style="stop-color:#538f95;stop-opacity:1;" />
+         style="stop-color:#399795;stop-opacity:1;" />
     </linearGradient>
     <linearGradient
        id="linearGradient3377">
       <stop
-         style="stop-color:#67a6a9;stop-opacity:1"
+         style="stop-color:#51b5ae;stop-opacity:1"
          offset="0"
          id="stop3379" />
       <stop
-         style="stop-color:#48848a;stop-opacity:1"
+         style="stop-color:#2d8788;stop-opacity:1"
          offset="1"
          id="stop3381" />
     </linearGradient>
@@ -123,11 +123,11 @@
     <linearGradient
        id="linearGradient3377-7">
       <stop
-         style="stop-color:#5f9da1;stop-opacity:1;"
+         style="stop-color:#48a9a4;stop-opacity:1;"
          offset="0"
          id="stop3379-4" />
       <stop
-         style="stop-color:#569298;stop-opacity:1;"
+         style="stop-color:#3d9b99;stop-opacity:1;"
          offset="1"
          id="stop3381-0" />
     </linearGradient>
@@ -143,11 +143,11 @@
     <linearGradient
        id="linearGradient3377-2">
       <stop
-         style="stop-color:#5f9da1;stop-opacity:1;"
+         style="stop-color:#48a9a4;stop-opacity:1;"
          offset="0"
          id="stop3379-45" />
       <stop
-         style="stop-color:#569298;stop-opacity:1;"
+         style="stop-color:#3d9b99;stop-opacity:1;"
          offset="1"
          id="stop3381-5" />
     </linearGradient>
@@ -173,11 +173,11 @@
     <linearGradient
        id="linearGradient3377-27">
       <stop
-         style="stop-color:#5f9da1;stop-opacity:1;"
+         style="stop-color:#48a9a4;stop-opacity:1;"
          offset="0"
          id="stop3379-6" />
       <stop
-         style="stop-color:#569298;stop-opacity:1;"
+         style="stop-color:#3d9b99;stop-opacity:1;"
          offset="1"
          id="stop3381-1" />
     </linearGradient>
@@ -202,11 +202,11 @@
     <linearGradient
        id="linearGradient3377-6">
       <stop
-         style="stop-color:#5f9da1;stop-opacity:1;"
+         style="stop-color:#48a9a4;stop-opacity:1;"
          offset="0"
          id="stop3379-7" />
       <stop
-         style="stop-color:#569298;stop-opacity:1;"
+         style="stop-color:#3d9b99;stop-opacity:1;"
          offset="1"
          id="stop3381-53" />
     </linearGradient>
@@ -254,11 +254,11 @@
       <stop
          id="stop3828-9"
          offset="0"
-         style="stop-color:#518e93;stop-opacity:1" />
+         style="stop-color:#379593;stop-opacity:1" />
       <stop
          id="stop3830-1"
          offset="1"
-         style="stop-color:#48848a;stop-opacity:1" />
+         style="stop-color:#2d8788;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        spreadMethod="reflect"
@@ -283,11 +283,11 @@
       <stop
          id="stop3886-9"
          offset="0"
-         style="stop-color:#48848a;stop-opacity:1" />
+         style="stop-color:#2d8788;stop-opacity:1" />
       <stop
          id="stop3888-3"
          offset="1"
-         style="stop-color:#67a6a9;stop-opacity:1" />
+         style="stop-color:#51b5ae;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        xlink:href="#linearGradient3960"
@@ -313,11 +313,11 @@
       <stop
          id="stop3836-2"
          offset="0"
-         style="stop-color:#48848a;stop-opacity:1" />
+         style="stop-color:#2d8788;stop-opacity:1" />
       <stop
          id="stop3838-6"
          offset="1"
-         style="stop-color:#67a6a9;stop-opacity:1" />
+         style="stop-color:#51b5ae;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        xlink:href="#linearGradient3960-7"
@@ -332,11 +332,11 @@
     <linearGradient
        id="linearGradient3960-7">
       <stop
-         style="stop-color:#48848a;stop-opacity:1"
+         style="stop-color:#2d8788;stop-opacity:1"
          offset="0"
          id="stop3962-9" />
       <stop
-         style="stop-color:#67a6a9;stop-opacity:1"
+         style="stop-color:#51b5ae;stop-opacity:1"
          offset="1"
          id="stop3964-2" />
     </linearGradient>
@@ -365,11 +365,11 @@
       <stop
          id="stop3844-5"
          offset="0"
-         style="stop-color:#48848a;stop-opacity:1" />
+         style="stop-color:#2d8788;stop-opacity:1" />
       <stop
          id="stop3846-9"
          offset="1"
-         style="stop-color:#518e93;stop-opacity:1" />
+         style="stop-color:#379593;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        spreadMethod="reflect"
@@ -393,11 +393,11 @@
     <linearGradient
        id="linearGradient2269-0">
       <stop
-         style="stop-color:#293b47;stop-opacity:1;"
+         style="stop-color:#16283c;stop-opacity:1;"
          id="stop2271-4"
          offset="0" />
       <stop
-         style="stop-color:#293b47;stop-opacity:0;"
+         style="stop-color:#16283c;stop-opacity:0;"
          id="stop2273-87"
          offset="1" />
     </linearGradient>
@@ -460,24 +460,24 @@
        transform="translate(-0.8153068,-67.540042)"
        id="g3564">
       <path
-         style="fill:url(#radialGradient3692);fill-opacity:1;fill-rule:evenodd;stroke:#265e69;stroke-width:1.37573910000000010;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+         style="fill:url(#radialGradient3692);fill-opacity:1;fill-rule:evenodd;stroke:#05565f;stroke-width:1.37573910000000010;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
          id="path3696"
          d="m 71.785715,34.571426 a 18.571428,18.571428 0 1 1 -37.142856,0 18.571428,18.571428 0 1 1 37.142856,0 z"
          transform="matrix(1.4537651,0,0,1.4537628,-44.545755,47.281337)" />
       <path
-         style="fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#67a6a9;stroke-width:1.48571420000000010;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+         style="fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#51b5ae;stroke-width:1.48571420000000010;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
          id="path3696-5"
          d="m 71.785715,34.571426 a 18.571428,18.571428 0 1 1 -37.142856,0 18.571428,18.571428 0 1 1 37.142856,0 z"
          transform="matrix(1.3461538,0,0,1.3461539,-38.819309,51.001581)" />
     </g>
     <path
-       style="color:#000000;fill:url(#linearGradient4075);stroke:#265e69;stroke-width:1.79201257000000003;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;fill-opacity:1.0"
+       style="color:#000000;fill:url(#linearGradient4075);stroke:#05565f;stroke-width:1.79201257000000003;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;fill-opacity:1.0"
        d="m 11.574714,47.876578 c 4.841899,5.547019 10.53529,8.541003 12.695713,6.670124 2.160426,-1.870879 -0.02479,-7.902858 -4.866693,-13.449879 -4.8419,-5.547018 -10.509309,-8.51124 -12.669735,-6.640359 -2.160423,1.870877 -0.0012,7.873094 4.840715,13.420114 z"
        id="path3800-1" />
     <path
        id="path3758"
        d="m 32.019412,2.8960063 c -7.23616,0 -13.123407,2.2894937 -13.123407,5.1093543 0,2.8198614 5.887247,5.1093554 13.123407,5.1093554 7.236159,0 13.08458,-2.289494 13.08458,-5.1093554 0,-2.8198606 -5.848421,-5.1093543 -13.08458,-5.1093543 z"
-       style="color:#000000;fill:url(#linearGradient3824);fill-opacity:1;fill-rule:evenodd;stroke:#265e69;stroke-width:1.79201280999999990;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+       style="color:#000000;fill:url(#linearGradient3824);fill-opacity:1;fill-rule:evenodd;stroke:#05565f;stroke-width:1.79201280999999990;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
     <path
        id="path3848"
        d="m 32.859401,9.9942376 -4.952493,-1.0219431 -4.873883,2.2011085 6.603325,1.414998 2.908607,0.393055 6.524714,-0.707499 1.965275,-1.021943 -2.594163,-2.1224975 z"
@@ -485,25 +485,25 @@
     <path
        id="path3804"
        d="m 44.248159,40.762384 c -5.176792,5.481192 -7.702037,11.609687 -5.624823,13.665404 2.077214,2.055718 7.97551,-0.734634 13.152303,-6.21582 5.176796,-5.481192 7.674265,-11.580275 5.597049,-13.635995 -2.077216,-2.055717 -7.947734,0.705223 -13.124529,6.186411 z"
-       style="color:#000000;fill:url(#linearGradient3840);fill-opacity:1;fill-rule:evenodd;stroke:#265e69;stroke-width:1.79201281;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+       style="color:#000000;fill:url(#linearGradient3840);fill-opacity:1;fill-rule:evenodd;stroke:#05565f;stroke-width:1.79201281;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
     <path
        id="path3816"
        d="m 22.876876,11.218371 c 1.556251,-1.8642167 5.626557,-3.1408527 9.928236,-1.162011 4.844018,-2.1387547 7.538964,0.201582 8.461115,1.678581"
-       style="color:#000000;fill:none;stroke:#265e69;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+       style="color:#000000;fill:none;stroke:#05565f;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
     <path
        id="path3838"
        d="M 32.971953,9.6663518 32.952301,13.42476"
-       style="color:#000000;fill:url(#radialGradient3692-5);fill-opacity:1;fill-rule:evenodd;stroke:#265e69;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+       style="color:#000000;fill:url(#radialGradient3692-5);fill-opacity:1;fill-rule:evenodd;stroke:#05565f;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
     <path
        id="path3848-6"
        d="m 16.382707,42.241832 2.455483,4.420651 4.886672,1.512101 -3.273558,-5.181578 -1.599123,-2.461157 -4.791885,-4.484449 -2.056461,-0.82319 0.08307,3.350787 z"
        style="fill:url(#linearGradient3907);fill-opacity:1;stroke:none" />
     <path
-       style="color:#000000;fill:none;stroke:#265e69;stroke-width:1.79201281;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       style="color:#000000;fill:none;stroke:#05565f;stroke-width:1.79201281;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
        d="m 23.897135,48.418401 c -2.427392,0.07062 -6.116658,-1.672506 -7.486677,-6.204973 -4.812409,-2.208956 -5.056963,-5.420666 -4.56242,-7.090191"
        id="path3858" />
     <path
-       style="color:#000000;fill:none;stroke:#265e69;stroke-width:1.79201280999999990;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       style="color:#000000;fill:none;stroke:#05565f;stroke-width:1.79201280999999990;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
        d="m 16.203277,42.567762 2.740376,-2.426316"
        id="path3860" />
     <path
@@ -511,24 +511,24 @@
        d="m 47.574725,41.817731 4.368669,-2.546818 1.410224,-4.91704 -5.112431,3.38053 -2.427393,1.649922 -4.383901,4.884042 -0.780276,2.073124 3.348336,-0.152685 z"
        style="fill:url(#linearGradient3981);fill-opacity:1;stroke:none" />
     <path
-       style="color:#000000;fill:none;stroke:#265e69;stroke-width:1.79201281;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       style="color:#000000;fill:none;stroke:#05565f;stroke-width:1.79201281;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
        d="m 53.422935,34.663278 c 0.04831,2.427936 -1.645327,5.982768 -6.190196,7.311085 -2.25308,4.791907 -5.113172,5.010191 -6.778083,4.500333"
        id="path3866" />
     <path
-       style="color:#000000;fill:none;stroke:#265e69;stroke-width:1.79201280999999990;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       style="color:#000000;fill:none;stroke:#05565f;stroke-width:1.79201280999999990;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
        d="M 47.585155,42.184794 45.184113,39.422246"
        id="path3868" />
     <path
        id="path3758-2"
        d="m 32.019412,2.8960064 c -7.23616,0 -13.123407,2.2894937 -13.123407,5.1093543 0,2.8198613 5.887247,5.1093553 13.123407,5.1093553 7.236159,0 13.08458,-2.289494 13.08458,-5.1093553 0,-2.8198606 -5.848421,-5.1093543 -13.08458,-5.1093543 z"
-       style="color:#000000;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#265e69;stroke-width:1.79201280999999990;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+       style="color:#000000;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#05565f;stroke-width:1.79201280999999990;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
     <path
-       style="color:#000000;fill:none;stroke:#265e69;stroke-width:1.79201257;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+       style="color:#000000;fill:none;stroke:#05565f;stroke-width:1.79201257;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
        d="m 11.574714,47.876578 c 4.841899,5.547019 10.53529,8.541003 12.695713,6.670124 2.160426,-1.870879 -0.02479,-7.902858 -4.866693,-13.449879 -4.8419,-5.547018 -10.509309,-8.51124 -12.669735,-6.640359 -2.160423,1.870877 -0.0012,7.873094 4.840715,13.420114 z"
        id="path3800-1-2" />
     <path
        id="path3804-2"
        d="m 44.248159,40.762384 c -5.176792,5.481192 -7.702037,11.609687 -5.624823,13.665404 2.077214,2.055718 7.97551,-0.734634 13.152303,-6.21582 5.176796,-5.481192 7.674265,-11.580275 5.597049,-13.635995 -2.077216,-2.055717 -7.947734,0.705223 -13.124529,6.186411 z"
-       style="color:#000000;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#265e69;stroke-width:1.79201280999999990;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+       style="color:#000000;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#05565f;stroke-width:1.79201280999999990;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
   </g>
 </svg>

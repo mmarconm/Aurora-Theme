@@ -26,11 +26,11 @@
     <linearGradient
        id="linearGradient3866">
       <stop
-         style="stop-color:#d1d7d9;stop-opacity:1"
+         style="stop-color:#dbdfe4;stop-opacity:1"
          offset="0"
          id="stop3868" />
       <stop
-         style="stop-color:#f4f7f8;stop-opacity:1"
+         style="stop-color:#f8fafc;stop-opacity:1"
          offset="1"
          id="stop3870" />
     </linearGradient>
@@ -54,11 +54,11 @@
     <linearGradient
        id="linearGradient3891">
       <stop
-         style="stop-color:#91694e;stop-opacity:1"
+         style="stop-color:#9f531f;stop-opacity:1"
          offset="0"
          id="stop3893" />
       <stop
-         style="stop-color:#b08464;stop-opacity:1"
+         style="stop-color:#c3793a;stop-opacity:1"
          offset="1"
          id="stop3895" />
     </linearGradient>
@@ -79,7 +79,7 @@
      style="display:inline"
      transform="translate(0,16)">
     <rect
-       style="fill:#d1d7d9;fill-opacity:1;stroke:#51606a;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       style="fill:#dbdfe4;fill-opacity:1;stroke:#394859;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="rect2987"
        width="45.999996"
        height="58.000004"
@@ -87,7 +87,7 @@
        y="3"
        transform="rotate(-90)" />
     <rect
-       style="fill:url(#linearGradient3781);fill-opacity:1;stroke:#f4f7f8;stroke-width:2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       style="fill:url(#linearGradient3781);fill-opacity:1;stroke:#f8fafc;stroke-width:2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="rect2987-1"
        width="41.999996"
        height="54.000004"
@@ -97,16 +97,16 @@
     <g
        transform="matrix(0.83467743,0,0,0.8346775,-83.185485,-99.185496)"
        id="g3879"
-       style="fill:none;stroke:#704c37;stroke-width:9.58454">
+       style="fill:none;stroke:#7a2a02;stroke-width:9.58454">
       <circle
-         style="fill:none;stroke:#704c37;stroke-width:55.1111"
+         style="fill:none;stroke:#7a2a02;stroke-width:55.1111"
          transform="matrix(0.17391304,0,0,0.17391304,114,114)"
          id="circle3869"
          r="124"
          cy="138"
          cx="138" />
       <line
-         style="fill:none;stroke:#704c37;stroke-width:9.58454"
+         style="fill:none;stroke:#7a2a02;stroke-width:9.58454"
          id="line3871"
          y2="154.17392"
          x2="154.17392"
@@ -118,14 +118,14 @@
        id="g3879-5"
        style="display:inline;fill:none;stroke:url(#linearGradient3897);stroke-width:4.79227">
       <circle
-         style="display:inline;fill:none;stroke:#b08464;stroke-width:27.5556"
+         style="display:inline;fill:none;stroke:#c3793a;stroke-width:27.5556"
          transform="matrix(0.17391304,0,0,0.17391304,114,114)"
          id="circle3869-3"
          r="124"
          cy="138"
          cx="138" />
       <line
-         style="display:inline;fill:none;stroke:#b08464;stroke-width:4.79227"
+         style="display:inline;fill:none;stroke:#c3793a;stroke-width:4.79227"
          id="line3871-5"
          y2="154.17392"
          x2="154.17392"

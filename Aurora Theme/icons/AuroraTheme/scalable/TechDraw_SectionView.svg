@@ -34,23 +34,23 @@
       <path
          d="M 16,-7 H 52 V 39 H 15"
          id="path3041-5"
-         style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:none;stroke:#3c665f;stroke-width:8;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:17.32;stroke-opacity:1;marker:none;enable-background:accumulate" />
+         style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:none;stroke:#194d37;stroke-width:8;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:17.32;stroke-opacity:1;marker:none;enable-background:accumulate" />
       <path
-         style="fill:#738893;stroke:#3c665f;stroke-width:2;stroke-linejoin:round;stroke-dasharray:none"
+         style="fill:#5e83a3;stroke:#194d37;stroke-width:2;stroke-linejoin:round;stroke-dasharray:none"
          d="m 18.999906,-13.000077 -10.0000003,6.0000004 10.0000003,6 z"
          id="path2" />
       <path
-         style="fill:#738893;stroke:#3c665f;stroke-width:2;stroke-linejoin:round;stroke-dasharray:none"
+         style="fill:#5e83a3;stroke:#194d37;stroke-width:2;stroke-linejoin:round;stroke-dasharray:none"
          d="m 18.999906,32.999923 -10.0000003,6.000001 10.0000003,6 z"
          id="path5" />
       <path
          d="M 16,-7 H 52 V 39 H 15"
          id="path6"
-         style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:none;stroke:#738893;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:17.32;stroke-opacity:1;marker:none;enable-background:accumulate" />
+         style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:none;stroke:#5e83a3;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:17.32;stroke-opacity:1;marker:none;enable-background:accumulate" />
       <path
          d="M 17,-8 H 53 V 38 H 16"
          id="path7"
-         style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:none;stroke:#8295a0;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:17.32;stroke-opacity:1;marker:none;enable-background:accumulate" />
+         style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:none;stroke:#7095b4;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:17.32;stroke-opacity:1;marker:none;enable-background:accumulate" />
     </g>
   </g>
 </svg>

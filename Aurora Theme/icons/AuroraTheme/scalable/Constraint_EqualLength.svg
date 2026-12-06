@@ -57,11 +57,11 @@
     <linearGradient
        id="linearGradient3602">
       <stop
-         style="stop-color:#a97e60;stop-opacity:1"
+         style="stop-color:#bb7134;stop-opacity:1"
          offset="0"
          id="stop3604" />
       <stop
-         style="stop-color:#569298;stop-opacity:1"
+         style="stop-color:#3d9b99;stop-opacity:1"
          offset="1"
          id="stop3606" />
     </linearGradient>
@@ -76,11 +76,11 @@
     <linearGradient
        id="linearGradient3602-7">
       <stop
-         style="stop-color:#9a7154;stop-opacity:1"
+         style="stop-color:#a95d27;stop-opacity:1"
          offset="0"
          id="stop3604-1" />
       <stop
-         style="stop-color:#569298;stop-opacity:1"
+         style="stop-color:#3d9b99;stop-opacity:1"
          offset="1"
          id="stop3606-3" />
     </linearGradient>
@@ -95,11 +95,11 @@
     <linearGradient
        id="linearGradient3602-5">
       <stop
-         style="stop-color:#9a7154;stop-opacity:1"
+         style="stop-color:#a95d27;stop-opacity:1"
          offset="0"
          id="stop3604-9" />
       <stop
-         style="stop-color:#569298;stop-opacity:1"
+         style="stop-color:#3d9b99;stop-opacity:1"
          offset="1"
          id="stop3606-9" />
     </linearGradient>
@@ -122,11 +122,11 @@
     <linearGradient
        id="linearGradient3602-58">
       <stop
-         style="stop-color:#9a7154;stop-opacity:1"
+         style="stop-color:#a95d27;stop-opacity:1"
          offset="0"
          id="stop3604-2" />
       <stop
-         style="stop-color:#569298;stop-opacity:1"
+         style="stop-color:#3d9b99;stop-opacity:1"
          offset="1"
          id="stop3606-2" />
     </linearGradient>
@@ -177,7 +177,7 @@
   <g
      id="layer1">
     <rect
-       style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:#9b7356;fill-opacity:1;fill-rule:nonzero;stroke:#704c37;stroke-width:2;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate"
+       style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:#ab6029;fill-opacity:1;fill-rule:nonzero;stroke:#7a2a02;stroke-width:2;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate"
        id="rect8223"
        width="30"
        height="6"
@@ -186,7 +186,7 @@
        rx="0"
        ry="0" />
     <rect
-       style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:#9b7356;fill-opacity:1;fill-rule:nonzero;stroke:#704c37;stroke-width:2;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate"
+       style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:#ab6029;fill-opacity:1;fill-rule:nonzero;stroke:#7a2a02;stroke-width:2;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate"
        id="rect8223-5"
        width="30"
        height="6"
@@ -195,11 +195,11 @@
        rx="0"
        ry="0" />
     <path
-       style="fill:none;stroke:#b08464;stroke-width:2;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:100;stroke-dasharray:none;stroke-dashoffset:8.71;stroke-opacity:1"
+       style="fill:none;stroke:#c3793a;stroke-width:2;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:100;stroke-dasharray:none;stroke-dashoffset:8.71;stroke-opacity:1"
        d="m 18.995119,37 c 26.014318,0 26.014318,0 26.014318,0"
        id="path1" />
     <path
-       style="fill:none;stroke:#b08464;stroke-width:2;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:100;stroke-dasharray:none;stroke-dashoffset:8.71;stroke-opacity:1"
+       style="fill:none;stroke:#c3793a;stroke-width:2;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:100;stroke-dasharray:none;stroke-dashoffset:8.71;stroke-opacity:1"
        d="M 18.995408,24 H 45.004593"
        id="path2" />
   </g>

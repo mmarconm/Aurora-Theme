@@ -16,11 +16,11 @@
     <linearGradient
        id="linearGradient888">
       <stop
-         style="stop-color:#75828a;stop-opacity:1;"
+         style="stop-color:#677381;stop-opacity:1;"
          offset="0"
          id="stop884" />
       <stop
-         style="stop-color:#e8ecee;stop-opacity:1;"
+         style="stop-color:#f8fafc;stop-opacity:1;"
          offset="1"
          id="stop886" />
     </linearGradient>
@@ -74,19 +74,19 @@
     </rdf:RDF>
   </metadata>
   <path
-     style="color:#000000;overflow:visible;fill:#f4f7f8;fill-opacity:0.932327;stroke:#51606a;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#293b47"
+     style="color:#000000;overflow:visible;fill:#f8fafc;fill-opacity:0.932327;stroke:#394859;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#16283c"
      d="m 14.75,2.25 -12.5,12.5 h 12.5 z"
      id="path840-0" />
   <path
-     style="color:#000000;overflow:visible;fill:url(#linearGradient848);fill-opacity:1;stroke:#51606a;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#293b47"
+     style="color:#000000;overflow:visible;fill:url(#linearGradient848);fill-opacity:1;stroke:#394859;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#16283c"
      d="M 1.25,13.75 13.75,1.25 H 1.25 Z"
      id="rect833-2" />
   <path
      id="path1-3"
-     style="color:#000000;overflow:visible;fill:none;fill-opacity:1;stroke:#8f99a0;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#293b47"
+     style="color:#000000;overflow:visible;fill:none;fill-opacity:1;stroke:#88919c;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#16283c"
      d="M 1.75,12.5 12.5,1.75 H 1.75 Z" />
   <path
      id="path1-7-7"
-     style="color:#000000;overflow:visible;fill:none;fill-opacity:0.932327;stroke:#c2c9cc;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#293b47"
+     style="color:#000000;overflow:visible;fill:none;fill-opacity:0.932327;stroke:#c8ced3;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#16283c"
      d="M 3.5,14.25 H 14.25 V 3.5 Z" />
 </svg>

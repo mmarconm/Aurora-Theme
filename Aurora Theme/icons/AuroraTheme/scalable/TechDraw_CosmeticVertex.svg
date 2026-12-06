@@ -17,11 +17,11 @@
     <linearGradient
        id="linearGradient5062">
       <stop
-         style="stop-color:#8fa3ad;stop-opacity:1"
+         style="stop-color:#80a5c3;stop-opacity:1"
          offset="0"
          id="stop5058" />
       <stop
-         style="stop-color:#5f7480;stop-opacity:1"
+         style="stop-color:#466b8d;stop-opacity:1"
          offset="1"
          id="stop5060" />
     </linearGradient>
@@ -30,32 +30,32 @@
       <stop
          id="stop5008"
          offset="0"
-         style="stop-color:#48848a;stop-opacity:1;" />
+         style="stop-color:#2d8788;stop-opacity:1;" />
       <stop
          id="stop5010"
          offset="1"
-         style="stop-color:#67a6a9;stop-opacity:1;" />
+         style="stop-color:#51b5ae;stop-opacity:1;" />
     </linearGradient>
     <linearGradient
        id="linearGradient7597">
       <stop
          id="stop7599"
-         style="stop-color:#2b4250;stop-opacity:1"
+         style="stop-color:#12375c;stop-opacity:1"
          offset="0" />
       <stop
          id="stop7601"
-         style="stop-color:#2b4250;stop-opacity:0"
+         style="stop-color:#12375c;stop-opacity:0"
          offset="1" />
     </linearGradient>
     <linearGradient
        id="linearGradient3893">
       <stop
          id="stop3895"
-         style="stop-color:#f4f7f8;stop-opacity:1"
+         style="stop-color:#f8fafc;stop-opacity:1"
          offset="0" />
       <stop
          id="stop3897"
-         style="stop-color:#f4f7f8;stop-opacity:0"
+         style="stop-color:#f8fafc;stop-opacity:0"
          offset="1" />
     </linearGradient>
     <linearGradient
@@ -69,11 +69,11 @@
     <linearGradient
        id="linearGradient3836-0-3">
       <stop
-         style="stop-color:#48848a;stop-opacity:1;"
+         style="stop-color:#2d8788;stop-opacity:1;"
          offset="0"
          id="stop3838-2" />
       <stop
-         style="stop-color:#67a6a9;stop-opacity:1;"
+         style="stop-color:#51b5ae;stop-opacity:1;"
          offset="1"
          id="stop3840-5" />
     </linearGradient>
@@ -107,11 +107,11 @@
     <linearGradient
        id="linearGradient3836-9-3">
       <stop
-         style="stop-color:#5f7480;stop-opacity:1"
+         style="stop-color:#466b8d;stop-opacity:1"
          offset="0"
          id="stop3838-8-5" />
       <stop
-         style="stop-color:#6e838e;stop-opacity:1"
+         style="stop-color:#587d9e;stop-opacity:1"
          offset="1"
          id="stop3840-1-6" />
     </linearGradient>
@@ -135,11 +135,11 @@
        transform="matrix(0.86962493,0,0,0.86962474,4.1720044,4.1720253)"
        style="stroke-width:1.14992">
       <path
-         style="fill:#8fa3ad;fill-opacity:1;stroke:#384e5c;stroke-width:2.29984;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         style="fill:#80a5c3;fill-opacity:1;stroke:#173c61;stroke-width:2.29984;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          id="path4250"
          d="M 23.263097,24.518251 A 11.502815,11.502299 0.0048887 1 1 40.736898,39.48171 11.502815,11.502299 0.0048887 1 1 23.263097,24.518251 Z" />
       <path
-         style="fill:url(#linearGradient3922);fill-opacity:1;stroke:#8fa3ad;stroke-width:2.29984;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;font-variation-settings:normal;opacity:1;vector-effect:none;stroke-linecap:butt;stroke-linejoin:miter;stroke-dashoffset:0;-inkscape-stroke:none;stop-color:#293b47;stop-opacity:1"
+         style="fill:url(#linearGradient3922);fill-opacity:1;stroke:#80a5c3;stroke-width:2.29984;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;font-variation-settings:normal;opacity:1;vector-effect:none;stroke-linecap:butt;stroke-linejoin:miter;stroke-dashoffset:0;-inkscape-stroke:none;stop-color:#16283c;stop-opacity:1"
          id="path1"
          d="m 32.175781,22.794922 c 2.057708,0.0371 4.120381,0.761913 5.8125,2.210937 3.85283,3.29932 4.30235,9.127829 1,12.980469 -3.297926,3.85424 -9.123393,4.307423 -12.976562,1.007813 -3.85283,-3.29932 -4.30235,-9.127829 -1,-12.980469 1.862092,-2.1762 4.518208,-3.266456 7.164062,-3.21875 z" />
     </g>

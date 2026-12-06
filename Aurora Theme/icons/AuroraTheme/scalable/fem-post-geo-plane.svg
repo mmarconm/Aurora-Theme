@@ -2,17 +2,17 @@
 <svg width="64px" height="64px" id="svg2860" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <defs id="defs2862">
     <linearGradient id="linearGradient4387">
-      <stop style="stop-color:#6e838e;stop-opacity:1" offset="0" id="stop4389" />
-      <stop style="stop-color:#8fa3ad;stop-opacity:1" offset="1" id="stop4391" />
+      <stop style="stop-color:#587d9e;stop-opacity:1" offset="0" id="stop4389" />
+      <stop style="stop-color:#80a5c3;stop-opacity:1" offset="1" id="stop4391" />
     </linearGradient>
     <linearGradient id="linearGradient3377">
-      <stop id="stop3379" offset="0" style="stop-color:#5f9da1;stop-opacity:1" />
-      <stop id="stop3381" offset="1" style="stop-color:#569298;stop-opacity:1" />
+      <stop id="stop3379" offset="0" style="stop-color:#48a9a4;stop-opacity:1" />
+      <stop id="stop3381" offset="1" style="stop-color:#3d9b99;stop-opacity:1" />
     </linearGradient>
     <radialGradient xlink:href="#linearGradient3377-3" id="radialGradient3692-5" cx="45.883327" cy="28.869568" fx="45.883327" fy="28.869568" r="19.467436" gradientUnits="userSpaceOnUse" gradientTransform="translate(-0.23443224,0.23443198)" />
     <linearGradient id="linearGradient3377-3">
-      <stop id="stop3379-8" offset="0" style="stop-color:#5f9da1;stop-opacity:1" />
-      <stop id="stop3381-3" offset="1" style="stop-color:#569298;stop-opacity:1" />
+      <stop id="stop3379-8" offset="0" style="stop-color:#48a9a4;stop-opacity:1" />
+      <stop id="stop3381-3" offset="1" style="stop-color:#3d9b99;stop-opacity:1" />
     </linearGradient>
     <linearGradient xlink:href="#linearGradient4387" id="linearGradient3767" x1="34" y1="55" x2="33" y2="7" gradientUnits="userSpaceOnUse" />
   </defs>
@@ -50,7 +50,7 @@
     </rdf:RDF>
   </metadata>
   <g id="layer1">
-    <path id="rect3522" d="M 31,3 3,45 33,61 61,17 z" style="fill:url(#linearGradient3767);fill-opacity:1;fill-rule:evenodd;stroke:#3b525f;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
-    <path style="fill:none;stroke:#8fa3ad;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 31.7,5.5 5.9,44.3 32.3,58.4 58.1,17.8 z" id="path2997" />
+    <path id="rect3522" d="M 31,3 3,45 33,61 61,17 z" style="fill:url(#linearGradient3767);fill-opacity:1;fill-rule:evenodd;stroke:#1b4064;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+    <path style="fill:none;stroke:#80a5c3;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 31.7,5.5 5.9,44.3 32.3,58.4 58.1,17.8 z" id="path2997" />
   </g>
 </svg>

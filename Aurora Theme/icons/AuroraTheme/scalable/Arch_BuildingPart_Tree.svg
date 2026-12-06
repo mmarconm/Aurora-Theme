@@ -24,20 +24,20 @@
       <stop
          id="stop3073"
          offset="0"
-         style="stop-color:#48848a;stop-opacity:1" />
+         style="stop-color:#2d8788;stop-opacity:1" />
       <stop
          id="stop3075"
          offset="1"
-         style="stop-color:#67a6a9;stop-opacity:1" />
+         style="stop-color:#51b5ae;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        id="linearGradient3633">
       <stop
-         style="stop-color:#68a7aa;stop-opacity:1;"
+         style="stop-color:#52b6af;stop-opacity:1;"
          offset="0"
          id="stop3635" />
       <stop
-         style="stop-color:#569298;stop-opacity:1;"
+         style="stop-color:#3d9b99;stop-opacity:1;"
          offset="1"
          id="stop3637" />
     </linearGradient>
@@ -221,7 +221,7 @@
          width="1"
          y="-0.5"
          x="0"
-         style="fill:#293b47;stroke:none" />
+         style="fill:#16283c;stroke:none" />
     </pattern>
     <inkscape:perspective
        id="perspective5224-9"
@@ -256,7 +256,7 @@
          width="1"
          y="-0.5"
          x="0"
-         style="fill:#293b47;stroke:none" />
+         style="fill:#16283c;stroke:none" />
     </pattern>
     <pattern
        patternTransform="matrix(0.66513382,-1.0631299,2.4167603,2.4482973,-49.762569,2.9546807)"
@@ -289,7 +289,7 @@
          width="1"
          y="-0.5"
          x="0"
-         style="fill:#293b47;stroke:none" />
+         style="fill:#16283c;stroke:none" />
     </pattern>
     <pattern
        patternTransform="matrix(0.42844886,-0.62155849,1.5567667,1.431396,27.948414,13.306456)"
@@ -317,7 +317,7 @@
          width="1"
          y="-0.5"
          x="0"
-         style="fill:#293b47;stroke:none" />
+         style="fill:#16283c;stroke:none" />
     </pattern>
     <inkscape:perspective
        id="perspective5361"
@@ -353,11 +353,11 @@
        inkscape:collect="always"
        id="linearGradient3866">
       <stop
-         style="stop-color:#d1d7d9;stop-opacity:1"
+         style="stop-color:#dbdfe4;stop-opacity:1"
          offset="0"
          id="stop3868" />
       <stop
-         style="stop-color:#f4f7f8;stop-opacity:1"
+         style="stop-color:#f8fafc;stop-opacity:1"
          offset="1"
          id="stop3870" />
     </linearGradient>
@@ -450,13 +450,13 @@
     <g
        id="g3067"
        transform="matrix(1.4966666,0,0,1.6153846,-9.7066615,-19.846149)"
-       style="fill:#f4f7f8;font-variant-east_asian:normal;opacity:1;vector-effect:none;fill-opacity:1;stroke:#265e69;stroke-width:1.70151215;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none">
+       style="fill:#f8fafc;font-variant-east_asian:normal;opacity:1;vector-effect:none;fill-opacity:1;stroke:#05565f;stroke-width:1.70151215;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none">
       <path
          sodipodi:nodetypes="ccccccccccccccccccccccccccccccccccccc"
          inkscape:connector-curvature="0"
          id="rect5347"
          d="m 7.9109119,18.476189 v 4 22 h 2 2.0000001 l 13.28285,-10e-7 V 39.523807 H 13.167036 v -7.428572 h 9.35412 v -3.714286 h -9.35412 l -10e-7,-3.714285 h 4.00891 v -6.190476 z m 18.6191531,-1e-6 v 6.190476 h 5.345212 v 7.428571 h 4.008909 v -7.428571 h 5.345212 v 14.857143 h -5.126544 v -2.476191 h -4.227577 v 2.476191 l -1.336304,0 v 4.95238 l 1.918001,2e-6 h 3 8.453938 2 2 v -26 z"
-         style="color:#000000;display:inline;overflow:visible;visibility:visible;vector-effect:none;fill:#f4f7f8;fill-opacity:1;fill-rule:nonzero;stroke:#265e69;stroke-width:1.70151215;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate" />
+         style="color:#000000;display:inline;overflow:visible;visibility:visible;vector-effect:none;fill:#f8fafc;fill-opacity:1;fill-rule:nonzero;stroke:#05565f;stroke-width:1.70151215;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate" />
     </g>
   </g>
 </svg>

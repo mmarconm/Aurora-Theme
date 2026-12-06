@@ -19,31 +19,31 @@
       <stop
          id="stop3038"
          offset="0"
-         style="stop-color:#48848a;stop-opacity:1" />
+         style="stop-color:#2d8788;stop-opacity:1" />
       <stop
          id="stop3040"
          offset="1"
-         style="stop-color:#67a6a9;stop-opacity:1" />
+         style="stop-color:#51b5ae;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        id="linearGradient6349">
       <stop
-         style="stop-color:#293b47;stop-opacity:1;"
+         style="stop-color:#16283c;stop-opacity:1;"
          offset="0"
          id="stop6351" />
       <stop
-         style="stop-color:#293b47;stop-opacity:0;"
+         style="stop-color:#16283c;stop-opacity:0;"
          offset="1"
          id="stop6353" />
     </linearGradient>
     <linearGradient
        id="linearGradient3377">
       <stop
-         style="stop-color:#5d737f;stop-opacity:1;"
+         style="stop-color:#44698b;stop-opacity:1;"
          offset="0"
          id="stop3379" />
       <stop
-         style="stop-color:#7a8e9a;stop-opacity:1;"
+         style="stop-color:#668baa;stop-opacity:1;"
          offset="1"
          id="stop3381" />
     </linearGradient>
@@ -77,11 +77,11 @@
     <linearGradient
        id="linearGradient3893">
       <stop
-         style="stop-color:#d1d7d9;stop-opacity:1"
+         style="stop-color:#dbdfe4;stop-opacity:1"
          offset="0"
          id="stop3895" />
       <stop
-         style="stop-color:#f4f7f8;stop-opacity:1"
+         style="stop-color:#f8fafc;stop-opacity:1"
          offset="1"
          id="stop3897" />
     </linearGradient>
@@ -181,19 +181,19 @@
        transform="translate(50.675539,33.702155)"
        id="g1245">
       <path
-         style="display:inline;fill:none;stroke:#bdc4c8;stroke-width:2.15705;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
+         style="display:inline;fill:none;stroke:#c2c8ce;stroke-width:2.15705;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
          d="M -43,8 -2.512907,22.276442"
          id="path3039-7-0-4" />
       <path
-         style="display:inline;opacity:1;fill:none;stroke:#959fa5;stroke-width:2.15705;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
+         style="display:inline;opacity:1;fill:none;stroke:#9099a3;stroke-width:2.15705;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
          d="M -43.717323,10.034284 -3.2302303,24.310726"
          id="path2" />
       <path
-         style="display:inline;fill:none;stroke:#bdc4c8;stroke-width:2.15705;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
+         style="display:inline;fill:none;stroke:#c2c8ce;stroke-width:2.15705;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
          d="m -42,6 22.741893,-32.286786"
          id="path3039-7-4-9-8" />
       <path
-         style="display:inline;fill:none;stroke:#959fa5;stroke-width:2.15705;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
+         style="display:inline;fill:none;stroke:#9099a3;stroke-width:2.15705;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
          d="M -40.236505,7.2421555 -17.494612,-25.04463"
          id="path1" />
     </g>
@@ -203,12 +203,12 @@
       <ellipse
          cy="44.699944"
          cx="11.409315"
-         style="fill:#67a6a9;fill-opacity:1;stroke:#265e69;stroke-width:2.15688;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         style="fill:#51b5ae;fill-opacity:1;stroke:#05565f;stroke-width:2.15688;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
          id="path3037"
          rx="8.2980194"
          ry="8.9701748" />
       <path
-         style="font-variation-settings:normal;opacity:1;vector-effect:none;fill:url(#linearGradient3919);fill-opacity:1;stroke:#67a6a9;stroke-width:2.15705;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;stop-color:#293b47;stop-opacity:1"
+         style="font-variation-settings:normal;opacity:1;vector-effect:none;fill:url(#linearGradient3919);fill-opacity:1;stroke:#51b5ae;stroke-width:2.15705;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;stop-color:#16283c;stop-opacity:1"
          id="ellipse7"
          d="m 11.410156,37.886719 c 3.283751,0 6.140625,2.970185 6.140625,6.8125 0,3.842314 -2.857506,6.814453 -6.140625,6.814453 -3.2831188,0 -6.1425779,-2.972723 -6.1425779,-6.814453 0,-3.84173 2.8588271,-6.8125 6.1425779,-6.8125 z" />
     </g>
@@ -219,12 +219,12 @@
          cy="44.150116"
          cx="10.56421"
          id="path1021"
-         style="fill:#67a6a9;fill-opacity:1;stroke:#265e69;stroke-width:2.15688;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         style="fill:#51b5ae;fill-opacity:1;stroke:#05565f;stroke-width:2.15688;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
          rx="8.2980194"
          ry="8.9701748" />
       <path
          id="ellipse8"
-         style="font-variation-settings:normal;opacity:1;vector-effect:none;fill:url(#linearGradient1039);fill-opacity:1;stroke:#67a6a9;stroke-width:2.15705;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;stop-color:#293b47;stop-opacity:1"
+         style="font-variation-settings:normal;opacity:1;vector-effect:none;fill:url(#linearGradient1039);fill-opacity:1;stroke:#51b5ae;stroke-width:2.15705;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;stop-color:#16283c;stop-opacity:1"
          d="m 10.564453,37.335937 c 3.283119,0 6.140625,2.972139 6.140625,6.814454 0,3.842314 -2.857506,6.814453 -6.140625,6.814453 -3.2831189,0 -6.142578,-2.972723 -6.142578,-6.814453 0,-3.84173 2.8594591,-6.814454 6.142578,-6.814454 z" />
     </g>
     <g
@@ -234,47 +234,47 @@
       <ellipse
          cy="45.014675"
          cx="10.766109"
-         style="fill:#67a6a9;fill-opacity:1;stroke:#265e69;stroke-width:2.15688;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         style="fill:#51b5ae;fill-opacity:1;stroke:#05565f;stroke-width:2.15688;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
          id="path1027"
          rx="8.2980194"
          ry="8.9701748" />
       <path
-         style="font-variation-settings:normal;opacity:1;vector-effect:none;fill:url(#linearGradient1035);fill-opacity:1;stroke:#67a6a9;stroke-width:2.15705;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;stop-color:#293b47;stop-opacity:1"
+         style="font-variation-settings:normal;opacity:1;vector-effect:none;fill:url(#linearGradient1035);fill-opacity:1;stroke:#51b5ae;stroke-width:2.15705;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;stop-color:#16283c;stop-opacity:1"
          id="ellipse9"
          d="m 10.765625,38.201172 c 3.283119,0 6.142578,2.972723 6.142578,6.814453 0,3.84173 -2.858827,6.8125 -6.142578,6.8125 -3.2837511,0 -6.140625,-2.970185 -6.140625,-6.8125 0,-3.842315 2.857506,-6.814453 6.140625,-6.814453 z" />
     </g>
     <g
        id="g3024-7"
        transform="matrix(1.1146129,0,0,1.1098604,-55.876482,-15.791192)"
-       style="stroke:#265e69">
+       style="stroke:#05565f">
       <path
          id="path3770-1-3"
          d="m 84.507061,34.690068 2.04692,-3.436585 C 92,34 97,43 91.825155,50.852457 l -3.607584,-1.727811 1.993741,12.042631 10.632798,-5.995289 -3.607579,-1.727812 C 105,46 98,30 89.624358,26.098604 l 2.046919,-3.436586 -12.173573,0.896727 z"
-         style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:medium;line-height:normal;font-family:sans-serif;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;baseline-shift:baseline;text-anchor:start;display:inline;overflow:visible;visibility:visible;fill:#518e93;fill-opacity:1;fill-rule:nonzero;stroke:#265e69;stroke-width:1.93938;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;enable-background:accumulate" />
+         style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:medium;line-height:normal;font-family:sans-serif;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;baseline-shift:baseline;text-anchor:start;display:inline;overflow:visible;visibility:visible;fill:#379593;fill-opacity:1;fill-rule:nonzero;stroke:#05565f;stroke-width:1.93938;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;enable-background:accumulate" />
       <path
          id="path3864"
          d="m 82.42256,26.464811 3.10796,6.506965"
-         style="fill:none;stroke:#67a6a9;stroke-width:1.93938;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+         style="fill:none;stroke:#51b5ae;stroke-width:1.93938;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
       <path
          id="path3864-4"
          d="M 91.042415,55.771462 90.021363,49.988551"
-         style="fill:none;stroke:#67a6a9;stroke-width:3.87877;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" />
+         style="fill:none;stroke:#51b5ae;stroke-width:3.87877;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" />
       <path
          id="path3866"
          d="M 80.704267,25.441352 C 98.582594,33.832987 97.513308,48 91.936325,53.148856"
-         style="fill:none;stroke:#67a6a9;stroke-width:1.93938;stroke-linecap:round;stroke-linejoin:miter;stroke-opacity:1" />
+         style="fill:none;stroke:#51b5ae;stroke-width:1.93938;stroke-linecap:round;stroke-linejoin:miter;stroke-opacity:1" />
       <path
          id="path3868"
          d="M 86.55398,31.253483 85,28"
-         style="fill:none;stroke:#67a6a9;stroke-width:1.93938;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+         style="fill:none;stroke:#51b5ae;stroke-width:1.93938;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
       <path
          id="path3868-8"
          d="M 94.57349,49.227829 90.166916,58.93721"
-         style="fill:none;stroke:#67a6a9;stroke-width:1.93938;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+         style="fill:none;stroke:#51b5ae;stroke-width:1.93938;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
       <path
          id="path3770-9"
          d="m 84.507061,34.690068 2.04692,-3.436585 C 92,34 97,43 91.825155,50.852457 l -3.607584,-1.727811 1.993741,12.042631 10.632798,-5.995289 -3.607579,-1.727812 C 105,46 98,30 89.624358,26.098604 l 2.046919,-3.436586 -12.173573,0.896727 z"
-         style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:medium;line-height:normal;font-family:sans-serif;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;baseline-shift:baseline;text-anchor:start;display:inline;overflow:visible;visibility:visible;fill:none;stroke:#265e69;stroke-width:1.93938;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;enable-background:accumulate" />
+         style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:medium;line-height:normal;font-family:sans-serif;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;baseline-shift:baseline;text-anchor:start;display:inline;overflow:visible;visibility:visible;fill:none;stroke:#05565f;stroke-width:1.93938;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;enable-background:accumulate" />
     </g>
   </g>
 </svg>

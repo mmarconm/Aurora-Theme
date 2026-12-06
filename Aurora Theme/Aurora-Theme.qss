@@ -2973,3 +2973,21 @@ QPushButton#newFileButton { background: #fafbfd; border: 1px solid #dbe2e8; bord
 QPushButton#newFileButton:hover { background: #eef5f8; border-color: #a5bbc7; }
 QPushButton#newFileButton:focus { border-color: #287590; }
 QComboBox[validationState="error"], QLineEdit[validationState="error"] { border-color: #aa483b; }
+
+/* Define native toolbar groups without consuming another row of the viewport. */
+QMainWindow > QToolBar:horizontal {
+    border-right: 1px solid #aebdcb;
+}
+QMainWindow > QToolBar:vertical {
+    border-bottom: 1px solid #aebdcb;
+}
+QToolBar::separator:horizontal {
+    background-color: #99abba;
+    width: 1px;
+    margin: 5px 3px;
+}
+QToolBar::separator:vertical {
+    background-color: #99abba;
+    height: 1px;
+    margin: 3px 5px;
+}

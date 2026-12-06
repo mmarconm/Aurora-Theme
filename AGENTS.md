@@ -16,7 +16,12 @@ Aurora Theme is Marcelo Marcon’s FreeCAD UI theme. The target installation is 
 - Fedora screenshots from December 5, 2026 show the graphite viewport, compact panels and many themed toolbar icons across Part Design, Part, Sketcher, Draft, Points, Assembly and Spreadsheet. They also show legacy-colored workbench tabs and the additive/subtractive primitive buttons. Screenshots alone do not identify every command or its enabled state.
 - Version 1.1.1 updates the workbench activation actions and the displayed WbTabBar icons, and handles child actions and the selected toolbar icon of split buttons. FreeCAD 1.1.4 source references: src/Gui/Action.cpp, src/Gui/WorkbenchSelector.cpp and src/Mod/PartDesign/Gui/CommandPrimitive.cpp.
 
+- Version 1.2.0 increases color separation across the SVG catalog. Graphite outlines, blue faces, teal, amber and green details use a wider lightness range for the 24 px toolbar. Toolbar boundaries are visible in both orientations. Part gets additional separators inside Solids, Part Tools and Boolean Tools. Part Design already separates additive, subtractive and Boolean features.
+
 ## Verification and next steps
+
+Marcelo is handling the Fedora tests for 1.2.0. Start with EngineBlock in Part at 24 px and compare icon recognition, group boundaries and the overflow menu to the previous screenshot. Check a second workbench and return to Part to confirm stable separators. The December 5 evening screenshot shows updated workbench tab icons. Enabled-state checks and a full inventory of remaining mismatches are still pending.
+
 
 1. On Fedora, restart with the updated checkout. Compare the seven workbench tabs, including Sketcher, Draft and Assembly. In Part Design, choose a different additive and subtractive primitive and verify that the main button follows the most recent choice.
 2. Exercise Sketcher in sketch edit mode, Points with a point cloud, Assembly with an active assembly, and Spreadsheet with an open sheet and selected cells. The original screenshots showed EngineBlock and several disabled commands. Record tooltip, command ID, enabled state and workbench for any remaining mismatches.

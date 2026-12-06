@@ -32,7 +32,7 @@
      id="defs14" />
   <g
      id="symbol"
-     style="fill:none;stroke:#9b7356;stroke-width:2"
+     style="fill:none;stroke:#ab6029;stroke-width:2"
      transform="rotate(-20 41 45)">
     <ellipse
        cx="39.120613"
@@ -51,20 +51,20 @@
        cx="39.120613"
        cy="34.31596"
        id="circle4-5"
-       style="fill:none;stroke:#9b7356;stroke-width:2"
+       style="fill:none;stroke:#ab6029;stroke-width:2"
        rx="4.0014977"
        ry="4.0015597" />
     <ellipse
        cx="59.120613"
        cy="44.31596"
        id="circle4-5-8"
-       style="fill:none;stroke:#9b7356;stroke-width:2"
+       style="fill:none;stroke:#ab6029;stroke-width:2"
        rx="4.0014977"
        ry="4.0015597" />
   </g>
   <g
      id="crosshair"
-     style="stroke:#f4f7f8;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:miter">
+     style="stroke:#f8fafc;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:miter">
     <path
        d="m16,3v9m0,8v9m-13-13h9m8,0h9"
        id="path7" />

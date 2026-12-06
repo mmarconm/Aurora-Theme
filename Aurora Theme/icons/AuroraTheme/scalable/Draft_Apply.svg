@@ -17,22 +17,22 @@
       <stop
          id="stop3897"
          offset="0"
-         style="stop-color:#8fa3ad;stop-opacity:1;" />
+         style="stop-color:#80a5c3;stop-opacity:1;" />
       <stop
          id="stop3899"
          offset="1"
-         style="stop-color:#5f7480;stop-opacity:1;" />
+         style="stop-color:#466b8d;stop-opacity:1;" />
     </linearGradient>
     <linearGradient
        id="linearGradient3354">
       <stop
          id="stop3356"
          offset="0"
-         style="stop-color:#738893;stop-opacity:1;" />
+         style="stop-color:#5e83a3;stop-opacity:1;" />
       <stop
          id="stop3358"
          offset="1"
-         style="stop-color:#9db0b9;stop-opacity:1;" />
+         style="stop-color:#90b5d2;stop-opacity:1;" />
     </linearGradient>
     <linearGradient
        y2="1162.2943"
@@ -57,11 +57,11 @@
       <stop
          id="stop3356-0"
          offset="0"
-         style="stop-color:#738893;stop-opacity:1;" />
+         style="stop-color:#5e83a3;stop-opacity:1;" />
       <stop
          id="stop3358-6"
          offset="1"
-         style="stop-color:#9db0b9;stop-opacity:1;" />
+         style="stop-color:#90b5d2;stop-opacity:1;" />
     </linearGradient>
     <linearGradient
        gradientUnits="userSpaceOnUse"
@@ -80,71 +80,71 @@
        height="58"
        width="28"
        id="rect2364"
-       style="fill:#e6eaec;fill-opacity:1;fill-rule:evenodd;stroke:#293b47;stroke-width:2.08138323000000014;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+       style="fill:#f6f8fa;fill-opacity:1;fill-rule:evenodd;stroke:#16283c;stroke-width:2.08138323000000014;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
     <rect
        y="49"
        x="7"
        height="8.0000019"
        width="20"
        id="rect3341"
-       style="fill:none;stroke:#3c665f;stroke-width:2;stroke-linejoin:round;stroke-opacity:1;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+       style="fill:none;stroke:#194d37;stroke-width:2;stroke-linejoin:round;stroke-opacity:1;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
     <rect
        y="51"
        x="9"
        height="3.9999986"
        width="16"
        id="rect3341-3"
-       style="fill:#639183;stroke:#6c9b8c;stroke-width:2;stroke-opacity:1;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+       style="fill:#528e63;stroke:#609e6d;stroke-width:2;stroke-opacity:1;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
     <rect
        y="35"
        x="7"
        height="8.0000019"
        width="20"
        id="rect3341-9"
-       style="fill:none;stroke:#384e5c;stroke-width:2;stroke-linejoin:round;stroke-opacity:1;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+       style="fill:none;stroke:#173c61;stroke-width:2;stroke-linejoin:round;stroke-opacity:1;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
     <rect
        y="37"
        x="9"
        height="3.9999986"
        width="16"
        id="rect3341-3-1"
-       style="fill:#6e838e;stroke:#8fa3ad;stroke-width:2;stroke-opacity:1;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+       style="fill:#587d9e;stroke:#80a5c3;stroke-width:2;stroke-opacity:1;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
     <rect
        y="21"
        x="7"
        height="8.0000019"
        width="20"
        id="rect3341-2"
-       style="fill:none;stroke:#265e69;stroke-width:2;stroke-linejoin:round;stroke-opacity:1;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+       style="fill:none;stroke:#05565f;stroke-width:2;stroke-linejoin:round;stroke-opacity:1;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
     <rect
        y="23"
        x="9"
        height="3.9999986"
        width="16"
        id="rect3341-3-7"
-       style="fill:#518e93;stroke:#67a6a9;stroke-width:2;stroke-opacity:1;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+       style="fill:#379593;stroke:#51b5ae;stroke-width:2;stroke-opacity:1;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
     <rect
        y="7"
        x="7"
        height="8.0000019"
        width="20"
        id="rect3341-0"
-       style="fill:none;stroke:#704c37;stroke-width:2;stroke-linejoin:round;stroke-opacity:1;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+       style="fill:none;stroke:#7a2a02;stroke-width:2;stroke-linejoin:round;stroke-opacity:1;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
     <rect
        y="9"
        x="9"
        height="3.9999986"
        width="16"
        id="rect3341-3-9"
-       style="fill:#9b7356;stroke:#b08464;stroke-width:2;stroke-opacity:1;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+       style="fill:#ab6029;stroke:#c3793a;stroke-width:2;stroke-opacity:1;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
     <path
        id="path3343"
        d="m 43,15 0,10 -22,0 0,14 22,0 0,10 18,-17 z"
-       style="fill:url(#linearGradient3909);fill-opacity:1;fill-rule:evenodd;stroke:#384e5c;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" />
+       style="fill:url(#linearGradient3909);fill-opacity:1;fill-rule:evenodd;stroke:#173c61;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" />
     <path
        id="path3343-2"
        d="M 45.006611,19.642998 45,27 l -22,0 0,10 22,0 -0.0066,7.357002 L 58,32 z"
-       style="fill:none;stroke:#8fa3ad;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" />
+       style="fill:none;stroke:#80a5c3;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" />
   </g>
   <metadata
      id="metadata3231">

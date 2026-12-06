@@ -10,8 +10,8 @@
   </rdf:RDF>
  </metadata>
  <g transform="translate(0 -988.36)" fill-rule="evenodd">
-  <path d="m38 1050.4-12-12 12-12 12 12z" fill="#ccd2d5"/>
-  <path d="m20 1032.4-12-12 12-12 12 12z" fill="#cdd3d6" fill-opacity=".82353"/>
-  <path d="m38 1014.4-12-12 12-12 12 12z" fill="#cdd3d6" fill-opacity=".58824"/>
+  <path d="m38 1050.4-12-12 12-12 12 12z" fill="#d5dadf"/>
+  <path d="m20 1032.4-12-12 12-12 12 12z" fill="#d6dbdf" fill-opacity=".82353"/>
+  <path d="m38 1014.4-12-12 12-12 12 12z" fill="#d6dbdf" fill-opacity=".58824"/>
  </g>
 </svg>

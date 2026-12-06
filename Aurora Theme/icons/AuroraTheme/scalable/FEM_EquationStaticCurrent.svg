@@ -76,33 +76,33 @@
       <stop
          id="stop1148"
          offset="0"
-         style="stop-color:#5f7480;stop-opacity:1;" />
+         style="stop-color:#466b8d;stop-opacity:1;" />
       <stop
          id="stop1146"
          offset="1"
-         style="stop-color:#b08464;stop-opacity:1;" />
+         style="stop-color:#c3793a;stop-opacity:1;" />
     </linearGradient>
     <linearGradient
        id="linearGradient1144">
       <stop
          id="stop1140"
          offset="0"
-         style="stop-color:#5f7480;stop-opacity:1;" />
+         style="stop-color:#466b8d;stop-opacity:1;" />
       <stop
          id="stop1142"
          offset="1"
-         style="stop-color:#8599a3;stop-opacity:1;" />
+         style="stop-color:#7499b7;stop-opacity:1;" />
     </linearGradient>
     <linearGradient
        id="linearGradient4090">
       <stop
          id="stop4092"
          offset="0"
-         style="stop-color:#518e93;stop-opacity:1" />
+         style="stop-color:#379593;stop-opacity:1" />
       <stop
          id="stop4094"
          offset="1"
-         style="stop-color:#67a6a9;stop-opacity:1" />
+         style="stop-color:#51b5ae;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        gradientUnits="userSpaceOnUse"
@@ -114,11 +114,11 @@
       <stop
          id="stop92"
          offset="0.0000000"
-         style="stop-color:#f4f7f8;stop-opacity:1" />
+         style="stop-color:#f8fafc;stop-opacity:1" />
       <stop
          id="stop93"
          offset="1.0000000"
-         style="stop-color:#f4f7f8;stop-opacity:0.137566" />
+         style="stop-color:#f8fafc;stop-opacity:0.137566" />
     </linearGradient>
     <radialGradient
        gradientUnits="userSpaceOnUse"
@@ -131,11 +131,11 @@
       <stop
          id="stop89"
          offset="0.0000000"
-         style="stop-color:#f4f7f8;stop-opacity:1" />
+         style="stop-color:#f8fafc;stop-opacity:1" />
       <stop
          id="stop90"
          offset="1.0000000"
-         style="stop-color:#afb7bc;stop-opacity:1" />
+         style="stop-color:#b0b7bf;stop-opacity:1" />
     </radialGradient>
     <linearGradient
        gradientUnits="userSpaceOnUse"
@@ -147,11 +147,11 @@
       <stop
          id="stop95"
          offset="0.0000000"
-         style="stop-color:#616f78;stop-opacity:1" />
+         style="stop-color:#4d5b6b;stop-opacity:1" />
       <stop
          id="stop96"
          offset="1.0000000"
-         style="stop-color:#c3cace;stop-opacity:1" />
+         style="stop-color:#cacfd5;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        gradientUnits="userSpaceOnUse"
@@ -163,11 +163,11 @@
       <stop
          id="stop86"
          offset="0.0000000"
-         style="stop-color:#8d989e;stop-opacity:1" />
+         style="stop-color:#85909b;stop-opacity:1" />
       <stop
          id="stop87"
          offset="1.0000000"
-         style="stop-color:#dfe4e6;stop-opacity:1" />
+         style="stop-color:#eef0f3;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        gradientUnits="userSpaceOnUse"
@@ -179,11 +179,11 @@
       <stop
          id="stop83"
          offset="0.0000000"
-         style="stop-color:#758189;stop-opacity:1" />
+         style="stop-color:#667280;stop-opacity:1" />
       <stop
          id="stop84"
          offset="1.0000000"
-         style="stop-color:#dfe4e6;stop-opacity:1" />
+         style="stop-color:#eef0f3;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        gradientUnits="userSpaceOnUse"
@@ -195,11 +195,11 @@
       <stop
          id="stop80"
          offset="0.0000000"
-         style="stop-color:#f4f7f8;stop-opacity:1" />
+         style="stop-color:#f8fafc;stop-opacity:1" />
       <stop
          id="stop81"
          offset="1.0000000"
-         style="stop-color:#c1c8cc;stop-opacity:1" />
+         style="stop-color:#c7cdd3;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        gradientUnits="userSpaceOnUse"
@@ -211,11 +211,11 @@
       <stop
          id="stop77"
          offset="0.0000000"
-         style="stop-color:#7d8991;stop-opacity:1" />
+         style="stop-color:#717d8a;stop-opacity:1" />
       <stop
          id="stop78"
          offset="1.0000000"
-         style="stop-color:#e0e5e7;stop-opacity:1" />
+         style="stop-color:#eff1f4;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        gradientUnits="userSpaceOnUse"
@@ -227,11 +227,11 @@
       <stop
          id="stop74"
          offset="0.0000000"
-         style="stop-color:#758189;stop-opacity:1" />
+         style="stop-color:#667280;stop-opacity:1" />
       <stop
          id="stop75"
          offset="1.0000000"
-         style="stop-color:#e4e8ea;stop-opacity:1" />
+         style="stop-color:#f4f6f8;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        gradientUnits="userSpaceOnUse"
@@ -243,11 +243,11 @@
       <stop
          id="stop71"
          offset="0.0000000"
-         style="stop-color:#717d85;stop-opacity:1" />
+         style="stop-color:#616e7c;stop-opacity:1" />
       <stop
          id="stop72"
          offset="1.0000000"
-         style="stop-color:#c7ced1;stop-opacity:1" />
+         style="stop-color:#cfd4d9;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        gradientUnits="userSpaceOnUse"
@@ -259,11 +259,11 @@
       <stop
          id="stop68"
          offset="0.0000000"
-         style="stop-color:#7a868e;stop-opacity:1" />
+         style="stop-color:#6d7986;stop-opacity:1" />
       <stop
          id="stop69"
          offset="1.0000000"
-         style="stop-color:#d5dadd;stop-opacity:1" />
+         style="stop-color:#e0e4e8;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        gradientUnits="userSpaceOnUse"
@@ -275,11 +275,11 @@
       <stop
          id="stop65"
          offset="0.0000000"
-         style="stop-color:#f4f7f8;stop-opacity:1" />
+         style="stop-color:#f8fafc;stop-opacity:1" />
       <stop
          id="stop66"
          offset="1.0000000"
-         style="stop-color:#bec5c9;stop-opacity:1" />
+         style="stop-color:#c3c9cf;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        gradientUnits="userSpaceOnUse"
@@ -291,11 +291,11 @@
       <stop
          id="stop62"
          offset="0.0000000"
-         style="stop-color:#748088;stop-opacity:1" />
+         style="stop-color:#65727f;stop-opacity:1" />
       <stop
          id="stop63"
          offset="1.0000000"
-         style="stop-color:#e6eaec;stop-opacity:1" />
+         style="stop-color:#f6f8fa;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        gradientUnits="userSpaceOnUse"
@@ -307,11 +307,11 @@
       <stop
          id="stop59"
          offset="0.0000000"
-         style="stop-color:#78848c;stop-opacity:1" />
+         style="stop-color:#6a7684;stop-opacity:1" />
       <stop
          id="stop60"
          offset="1.0000000"
-         style="stop-color:#d3d9dc;stop-opacity:1" />
+         style="stop-color:#dee2e6;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        gradientUnits="userSpaceOnUse"
@@ -323,11 +323,11 @@
       <stop
          id="stop56"
          offset="0.0000000"
-         style="stop-color:#7b878e;stop-opacity:1" />
+         style="stop-color:#6e7a87;stop-opacity:1" />
       <stop
          id="stop57"
          offset="1.0000000"
-         style="stop-color:#d1d7d9;stop-opacity:1" />
+         style="stop-color:#dbdfe4;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        gradientUnits="userSpaceOnUse"
@@ -339,11 +339,11 @@
       <stop
          id="stop53"
          offset="0.0000000"
-         style="stop-color:#7a868e;stop-opacity:1" />
+         style="stop-color:#6d7986;stop-opacity:1" />
       <stop
          id="stop54"
          offset="1.0000000"
-         style="stop-color:#d8dde0;stop-opacity:1" />
+         style="stop-color:#e4e8eb;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        gradientUnits="userSpaceOnUse"
@@ -355,11 +355,11 @@
       <stop
          id="stop50"
          offset="0.0000000"
-         style="stop-color:#818c93;stop-opacity:1" />
+         style="stop-color:#75818d;stop-opacity:1" />
       <stop
          id="stop51"
          offset="1.0000000"
-         style="stop-color:#d5dadd;stop-opacity:1" />
+         style="stop-color:#e0e4e8;stop-opacity:1" />
     </linearGradient>
     <radialGradient
        gradientUnits="userSpaceOnUse"
@@ -372,11 +372,11 @@
       <stop
          id="stop47"
          offset="0.0000000"
-         style="stop-color:#f4f7f8;stop-opacity:1" />
+         style="stop-color:#f8fafc;stop-opacity:1" />
       <stop
          id="stop48"
          offset="1.0000000"
-         style="stop-color:#b0b8bd;stop-opacity:1" />
+         style="stop-color:#b2b9c0;stop-opacity:1" />
     </radialGradient>
     <linearGradient
        gradientUnits="userSpaceOnUse"
@@ -388,11 +388,11 @@
       <stop
          id="stop44"
          offset="0.0000000"
-         style="stop-color:#f4f7f8;stop-opacity:1" />
+         style="stop-color:#f8fafc;stop-opacity:1" />
       <stop
          id="stop45"
          offset="1.0000000"
-         style="stop-color:#a2abb1;stop-opacity:1" />
+         style="stop-color:#a0a8b1;stop-opacity:1" />
     </linearGradient>
     <radialGradient
        gradientUnits="userSpaceOnUse"
@@ -405,11 +405,11 @@
       <stop
          id="stop41"
          offset="0.0000000"
-         style="stop-color:#f4f7f8;stop-opacity:1" />
+         style="stop-color:#f8fafc;stop-opacity:1" />
       <stop
          id="stop42"
          offset="1.0000000"
-         style="stop-color:#e6eaec;stop-opacity:1" />
+         style="stop-color:#f6f8fa;stop-opacity:1" />
     </radialGradient>
     <radialGradient
        r="540.27899"
@@ -736,11 +736,11 @@
     <linearGradient
        id="linearGradient3377">
       <stop
-         style="stop-color:#5f9da1;stop-opacity:1"
+         style="stop-color:#48a9a4;stop-opacity:1"
          offset="0"
          id="stop3379" />
       <stop
-         style="stop-color:#569298;stop-opacity:1"
+         style="stop-color:#3d9b99;stop-opacity:1"
          offset="1"
          id="stop3381" />
     </linearGradient>
@@ -757,11 +757,11 @@
     <linearGradient
        id="linearGradient3029">
       <stop
-         style="stop-color:#5f9da1;stop-opacity:1"
+         style="stop-color:#48a9a4;stop-opacity:1"
          offset="0"
          id="stop3031" />
       <stop
-         style="stop-color:#569298;stop-opacity:1"
+         style="stop-color:#3d9b99;stop-opacity:1"
          offset="1"
          id="stop3033" />
     </linearGradient>
@@ -798,22 +798,22 @@
     <linearGradient
        id="linearGradient3377-2">
       <stop
-         style="stop-color:#5f9da1;stop-opacity:1"
+         style="stop-color:#48a9a4;stop-opacity:1"
          offset="0"
          id="stop3379-0" />
       <stop
-         style="stop-color:#569298;stop-opacity:1"
+         style="stop-color:#3d9b99;stop-opacity:1"
          offset="1"
          id="stop3381-8" />
     </linearGradient>
     <linearGradient
        id="linearGradient3191">
       <stop
-         style="stop-color:#5f9da1;stop-opacity:1"
+         style="stop-color:#48a9a4;stop-opacity:1"
          offset="0"
          id="stop3193" />
       <stop
-         style="stop-color:#569298;stop-opacity:1"
+         style="stop-color:#3d9b99;stop-opacity:1"
          offset="1"
          id="stop3195" />
     </linearGradient>
@@ -850,11 +850,11 @@
       <stop
          id="stop3861"
          offset="0"
-         style="stop-color:#518e93;stop-opacity:1" />
+         style="stop-color:#379593;stop-opacity:1" />
       <stop
          id="stop3863"
          offset="1"
-         style="stop-color:#67a6a9;stop-opacity:1" />
+         style="stop-color:#51b5ae;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        gradientTransform="matrix(0.28222223,0,0,0.28222223,18.92019,0.61533416)"
@@ -871,11 +871,11 @@
       <stop
          id="stop3853"
          offset="0"
-         style="stop-color:#48848a;stop-opacity:1" />
+         style="stop-color:#2d8788;stop-opacity:1" />
       <stop
          id="stop3855"
          offset="1"
-         style="stop-color:#67a6a9;stop-opacity:1" />
+         style="stop-color:#51b5ae;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        gradientUnits="userSpaceOnUse"
@@ -890,11 +890,11 @@
       <stop
          id="stop3861-7"
          offset="0"
-         style="stop-color:#518e93;stop-opacity:1" />
+         style="stop-color:#379593;stop-opacity:1" />
       <stop
          id="stop3863-5"
          offset="1"
-         style="stop-color:#67a6a9;stop-opacity:1" />
+         style="stop-color:#51b5ae;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        gradientUnits="userSpaceOnUse"
@@ -909,11 +909,11 @@
       <stop
          id="stop3861-1"
          offset="0"
-         style="stop-color:#518e93;stop-opacity:1" />
+         style="stop-color:#379593;stop-opacity:1" />
       <stop
          id="stop3863-2"
          offset="1"
-         style="stop-color:#67a6a9;stop-opacity:1" />
+         style="stop-color:#51b5ae;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        gradientTransform="matrix(0.28222223,0,0,0.28222223,7.3377772,8.4666666)"
@@ -930,11 +930,11 @@
       <stop
          id="stop3853-9"
          offset="0"
-         style="stop-color:#48848a;stop-opacity:1" />
+         style="stop-color:#2d8788;stop-opacity:1" />
       <stop
          id="stop3855-3"
          offset="1"
-         style="stop-color:#67a6a9;stop-opacity:1" />
+         style="stop-color:#51b5ae;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        gradientUnits="userSpaceOnUse"
@@ -967,11 +967,11 @@
       <stop
          id="stop3861-3"
          offset="0"
-         style="stop-color:#518e93;stop-opacity:1" />
+         style="stop-color:#379593;stop-opacity:1" />
       <stop
          id="stop3863-6"
          offset="1"
-         style="stop-color:#67a6a9;stop-opacity:1" />
+         style="stop-color:#51b5ae;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        gradientTransform="matrix(0.28222223,0,0,0.28222223,5.0799991,3.1044441)"
@@ -988,11 +988,11 @@
       <stop
          id="stop3853-93"
          offset="0"
-         style="stop-color:#48848a;stop-opacity:1" />
+         style="stop-color:#2d8788;stop-opacity:1" />
       <stop
          id="stop3855-1"
          offset="1"
-         style="stop-color:#67a6a9;stop-opacity:1" />
+         style="stop-color:#51b5ae;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        y2="13.820765"
@@ -1026,11 +1026,11 @@
       <stop
          id="stop3096"
          offset="0"
-         style="stop-color:#acb5ba;stop-opacity:1;" />
+         style="stop-color:#adb4bc;stop-opacity:1;" />
       <stop
          id="stop3098"
          offset="1"
-         style="stop-color:#f4f7f8;stop-opacity:1;" />
+         style="stop-color:#f8fafc;stop-opacity:1;" />
     </linearGradient>
   </defs>
   <g
@@ -1039,13 +1039,13 @@
      style="display:inline"
      inkscape:label="g4208">
     <path
-       style="display:inline;opacity:1;fill:url(#linearGradient4223);fill-opacity:1;stroke:#293b47;stroke-width:0.527382;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       style="display:inline;opacity:1;fill:url(#linearGradient4223);fill-opacity:1;stroke:#16283c;stroke-width:0.527382;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        d="M -6.2855296,8.9257673 -2.1538273,6.1404647 C 0.7713407,3.9682537 4.6042171,9.1392512 1.2356358,11.1842 l -4.4296191,2.777302 z"
        id="path3063-3-4"
        sodipodi:nodetypes="ccccc" />
     <path
        transform="matrix(0.21671885,0.05091208,-0.01095213,0.22989988,-11.210918,4.6034621)"
-       style="display:inline;fill:url(#linearGradient4225);fill-opacity:1;stroke:#65432f;stroke-width:2.5147;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1"
+       style="display:inline;fill:url(#linearGradient4225);fill-opacity:1;stroke:#772700;stroke-width:2.5147;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1"
        d="m 44,22 c 0,6.627417 -5.372583,12 -12,12 -6.627417,0 -12,-5.372583 -12,-12 0,-6.627417 5.372583,-12 12,-12 6.627417,0 12,5.372583 12,12 z"
        id="path3011-3-3" />
   </g>
@@ -1055,12 +1055,12 @@
     <path
        id="path3343"
        d="m -34.603187,38.669813 8.121641,7.171185 -10.625827,9.852744 c -5.90924,5.611358 2.451088,14.837031 8.828678,10.058069 l 10.82057,-10.790454 6.384518,6.861734 2.1949274,-24.693149 z"
-       style="fill:url(#linearGradient3092);fill-opacity:1;fill-rule:evenodd;stroke:#293b47;stroke-width:1.99976;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:url(#linearGradient3092);fill-opacity:1;fill-rule:evenodd;stroke:#16283c;stroke-width:1.99976;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        sodipodi:nodetypes="cccccccc" />
     <path
        id="path3343-2"
        d="m -29.543784,40.341316 5.577926,5.448125 -11.784543,11.358159 c -4.115745,3.657384 1.941308,11.177753 6.718367,6.725166 l 11.46696,-11.432227 4.919511,4.973108 L -11,39.251263 Z"
-       style="fill:none;stroke:#acb5ba;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:none;stroke:#adb4bc;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        sodipodi:nodetypes="cccccccc" />
   </g>
 </svg>

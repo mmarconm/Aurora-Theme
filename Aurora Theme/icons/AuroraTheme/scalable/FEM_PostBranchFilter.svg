@@ -17,11 +17,11 @@
     <linearGradient
        id="linearGradient3802">
       <stop
-         style="stop-color:#548075;stop-opacity:1"
+         style="stop-color:#3c7552;stop-opacity:1"
          offset="0"
          id="stop3804" />
       <stop
-         style="stop-color:#639183;stop-opacity:1"
+         style="stop-color:#528e63;stop-opacity:1"
          offset="1"
          id="stop3806" />
     </linearGradient>
@@ -73,19 +73,19 @@
      id="layer1"
      transform="translate(0,-988.36218)">
     <path
-       style="fill:none;stroke:#3c665f;stroke-width:14.3583;stroke-linejoin:bevel;stroke-dasharray:none"
+       style="fill:none;stroke:#194d37;stroke-width:14.3583;stroke-linejoin:bevel;stroke-dasharray:none"
        d="m 7.3446662,1052.2913 c -0.191309,-28.689 5.4919548,-27.8281 16.3618638,-30.5412 8.792494,-2.559 8.364413,-18.0247 8.364413,-18.0247 l -0.0367,-15.1045"
        id="path2" />
     <path
-       style="fill:none;stroke:#3c665f;stroke-width:14.3583;stroke-linejoin:bevel;stroke-dasharray:none"
+       style="fill:none;stroke:#194d37;stroke-width:14.3583;stroke-linejoin:bevel;stroke-dasharray:none"
        d="m 56.732958,1052.2676 c 0.19131,-28.6891 -5.491978,-27.8281 -16.361932,-30.5413 -8.79253,-2.559 -8.364448,-18.0247 -8.364448,-18.0247 l 0.0367,-15.10452"
        id="path2-5" />
     <path
-       style="fill:none;stroke:#6c9b8c;stroke-width:7.511;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:none;stroke:#609e6d;stroke-width:7.511;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1"
        d="m 56.806638,1052.2731 c 0.191309,-28.6892 -5.491977,-27.8281 -16.361932,-30.5414 -8.79253,-2.559 -8.364446,-18.0247 -8.364446,-18.0247 l 0.0367,-15.10445"
        id="path2-6-3" />
     <path
-       style="fill:none;stroke:#6c9b8c;stroke-width:7.511;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:none;stroke:#609e6d;stroke-width:7.511;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1"
        d="m 7.435987,1052.2558 c -0.1913091,-28.689 5.491954,-27.8281 16.361864,-30.5412 8.792494,-2.559 8.364413,-18.0247 8.364413,-18.0247 l -0.0367,-15.10449"
        id="path2-6" />
   </g>

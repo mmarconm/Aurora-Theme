@@ -44,15 +44,15 @@
     </rdf:RDF>
   </metadata>
   <path
-     style="color:#000000;fill:#293b47;fill-rule:evenodd;stroke-linecap:round;-inkscape-stroke:none;fill-opacity:1"
+     style="color:#000000;fill:#16283c;fill-rule:evenodd;stroke-linecap:round;-inkscape-stroke:none;fill-opacity:1"
      d="m 4.5117187,5 a 3,3 0 0 0 3,3 C 34.326069,8.0000001 56,29.673931 56,56.488281 a 3,3 0 0 0 3,3 3,3 0 0 0 3,-3 C 62,26.431294 37.568706,2.0000001 7.5117187,2 a 3,3 0 0 0 -3,3 z"
      id="path1" />
   <path
-     style="color:#000000;fill:#293b47;fill-rule:evenodd;stroke-linecap:round;-inkscape-stroke:none;fill-opacity:1"
+     style="color:#000000;fill:#16283c;fill-rule:evenodd;stroke-linecap:round;-inkscape-stroke:none;fill-opacity:1"
      d="M 32.908203,26.847656 3.4980469,56.259766 a 3,3 0 0 0 0,4.242187 3,3 0 0 0 4.2421875,0 L 37.152344,31.091797 a 3,3 0 0 0 0,-4.244141 3,3 0 0 0 -4.244141,0 z"
      id="path6" />
   <path
      id="path4"
-     style="color:#000000;fill:#293b47;fill-rule:evenodd;-inkscape-stroke:none;fill-opacity:1"
+     style="color:#000000;fill:#16283c;fill-rule:evenodd;-inkscape-stroke:none;fill-opacity:1"
      d="M 41.523438 22.476562 L 20.136719 28.195312 L 35.804688 43.863281 L 41.523438 22.476562 z " />
 </svg>

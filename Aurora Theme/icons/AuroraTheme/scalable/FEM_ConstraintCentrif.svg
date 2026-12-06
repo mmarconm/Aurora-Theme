@@ -21,11 +21,11 @@
        gradientUnits="userSpaceOnUse"
        spreadMethod="reflect">
       <stop
-         stop-color="#48848a"
+         stop-color="#2d8788"
          offset="0"
          id="stop1675" />
       <stop
-         stop-color="#67a6a9"
+         stop-color="#51b5ae"
          offset="1"
          id="stop1677" />
     </linearGradient>
@@ -38,11 +38,11 @@
        gradientTransform="translate(10.413 -18.142)"
        gradientUnits="userSpaceOnUse">
       <stop
-         stop-color="#518e93"
+         stop-color="#379593"
          offset="0"
          id="stop1680" />
       <stop
-         stop-color="#67a6a9"
+         stop-color="#51b5ae"
          offset="1"
          id="stop1682" />
     </linearGradient>
@@ -91,20 +91,20 @@
       <path
          d="m-69.198 25.198 16.221-10.644c11.343-4.6433 24.729 13.209 12.401 22.256l-15.696 9.8408z"
          color="#000000"
-         fill="#518e93"
-         stroke="#265e69"
+         fill="#379593"
+         stroke="#05565f"
          stroke-linejoin="round"
          id="path1689" />
       <path
          d="m-70.279 28.105 15.947-10.448c10.365-7.6968 23.946 10.626 12.01 17.872l-15.696 9.8408z"
          color="#000000"
          fill="url(#linearGradient3367)"
-         stroke="#67a6a9"
+         stroke="#51b5ae"
          stroke-linejoin="round"
          id="path1691" />
       <g
          fill="none"
-         stroke="#265e69"
+         stroke="#05565f"
          id="g1699">
         <path
            d="m-59.9 18.9c12-1 18.571 11 14.571 21"
@@ -129,15 +129,15 @@
       <path
          transform="translate(-17,-7)"
          d="m44 22c0 6.6274-5.3726 12-12 12s-12-5.3726-12-12 5.3726-12 12-12 12 5.3726 12 12z"
-         fill="#b08464"
-         stroke="#293b47"
+         fill="#c3793a"
+         stroke="#16283c"
          stroke-width="2.0956"
          id="path1703" />
       <path
          transform="matrix(.83333 0 0 .83333 -11.667 -3.3333)"
          d="m44 22c0 6.6274-5.3726 12-12 12s-12-5.3726-12-12 5.3726-12 12-12 12 5.3726 12 12z"
          fill="url(#linearGradient3369)"
-         stroke="#66a5a8"
+         stroke="#50b3ad"
          stroke-width="2.5147"
          id="path1705" />
     </g>
@@ -160,7 +160,7 @@
            id="path1711" />
       </g>
       <g
-         stroke="#293b47"
+         stroke="#16283c"
          stroke-width="2"
          id="g1723">
         <path
@@ -187,21 +187,21 @@
         <path
            d="m -47.212954,52.44643 c 0,0 -6.315046,4.35217 -12.548046,4.25917 -10.517,-0.157 -18.194,-6.7834 -21.485,-16.773 -2.5664,-7.7898 0.33383,-18.519 6.7154,-23.671 4.9087,-3.9629 9.4238,-4.8603 9.4238,-4.8603"
            fill="none"
-           stroke="#293b47"
+           stroke="#16283c"
            stroke-linecap="round"
            stroke-width="6.9997"
            id="path1729"
-           style="stroke:#714e38;stroke-opacity:1" />
+           style="stroke:#7b2c03;stroke-opacity:1" />
         <path
            d="m -47.212954,52.44643 c 0,0 -6.315046,4.35217 -12.548046,4.25917 -10.517,-0.157 -18.194,-6.7834 -21.485,-16.773 -2.5664,-7.7898 0.33383,-18.519 6.7154,-23.671 4.9087,-3.9629 9.4238,-4.8603 9.4238,-4.8603"
            fill="none"
-           stroke="#a97e60"
+           stroke="#bb7134"
            stroke-linecap="round"
            stroke-width="3.9987"
            id="path1731" />
         <path
            id="path1"
-           style="fill:#b08464;stroke:#714e38;stroke-width:2;stroke-linejoin:round"
+           style="fill:#c3793a;stroke:#7b2c03;stroke-width:2;stroke-linejoin:round"
            d="M -63.587346,18.182513 -65.725708,4.0540294 -48.221792,7.9881495 Z" />
       </g>
     </g>

@@ -23,7 +23,7 @@
       <path
          id="path4211"
          d="M 5.77,0.0 L -2.88,5.0 L -2.88,-5.0 L 5.77,0.0 z "
-         style="fill-rule:evenodd;stroke:#293b47;stroke-width:1.0pt"
+         style="fill-rule:evenodd;stroke:#16283c;stroke-width:1.0pt"
          transform="scale(0.2)" />
     </marker>
     <marker
@@ -35,17 +35,17 @@
       <path
          id="path4202"
          d="M 5.77,0.0 L -2.88,5.0 L -2.88,-5.0 L 5.77,0.0 z "
-         style="fill-rule:evenodd;stroke:#293b47;stroke-width:1.0pt"
+         style="fill-rule:evenodd;stroke:#16283c;stroke-width:1.0pt"
          transform="scale(-0.2)" />
     </marker>
     <linearGradient
        id="linearGradient3857">
       <stop
-         style="stop-color:#4a868c;stop-opacity:1"
+         style="stop-color:#2f8a8a;stop-opacity:1"
          offset="0"
          id="stop3859" />
       <stop
-         style="stop-color:#63a1a5;stop-opacity:1"
+         style="stop-color:#4cafa9;stop-opacity:1"
          offset="1"
          id="stop3861" />
     </linearGradient>
@@ -59,7 +59,7 @@
          d="m 5.77,0 -8.65,5 0,-10 8.65,5 z"
          transform="scale(0.4,0.4)"
          id="path3966"
-         style="fill-rule:evenodd;stroke:#293b47;stroke-width:1pt" />
+         style="fill-rule:evenodd;stroke:#16283c;stroke-width:1pt" />
     </marker>
     <marker
        refX="0"
@@ -71,7 +71,7 @@
          d="m 5.77,0 -8.65,5 0,-10 8.65,5 z"
          transform="scale(-0.4,-0.4)"
          id="path3957"
-         style="fill-rule:evenodd;stroke:#293b47;stroke-width:1pt" />
+         style="fill-rule:evenodd;stroke:#16283c;stroke-width:1pt" />
     </marker>
     <marker
        refX="0"
@@ -83,7 +83,7 @@
          d="m 5.77,0 -8.65,5 0,-10 8.65,5 z"
          transform="scale(0.8,0.8)"
          id="path3963"
-         style="fill-rule:evenodd;stroke:#293b47;stroke-width:1pt" />
+         style="fill-rule:evenodd;stroke:#16283c;stroke-width:1pt" />
     </marker>
     <marker
        refX="0"
@@ -95,7 +95,7 @@
          d="M 0,0 5,-5 -12.5,0 5,5 0,0 z"
          transform="matrix(-0.8,0,0,-0.8,-10,0)"
          id="path3824"
-         style="fill-rule:evenodd;stroke:#293b47;stroke-width:1pt" />
+         style="fill-rule:evenodd;stroke:#16283c;stroke-width:1pt" />
     </marker>
     <marker
        refX="0"
@@ -107,7 +107,7 @@
          d="m 5.77,0 -8.65,5 0,-10 8.65,5 z"
          transform="scale(-0.8,-0.8)"
          id="path3954"
-         style="fill-rule:evenodd;stroke:#293b47;stroke-width:1pt" />
+         style="fill-rule:evenodd;stroke:#16283c;stroke-width:1pt" />
     </marker>
     <marker
        refX="0"
@@ -131,7 +131,7 @@
          d="M 0,0 5,-5 -12.5,0 5,5 0,0 z"
          transform="matrix(0.8,0,0,0.8,10,0)"
          id="path3821"
-         style="fill-rule:evenodd;stroke:#293b47;stroke-width:1pt" />
+         style="fill-rule:evenodd;stroke:#16283c;stroke-width:1pt" />
     </marker>
     <linearGradient
        xlink:href="#linearGradient3857"
@@ -155,11 +155,11 @@
       <stop
          id="stop4031"
          offset="0"
-         style="stop-color:#5d727e;stop-opacity:1" />
+         style="stop-color:#43688a;stop-opacity:1" />
       <stop
          id="stop4033"
          offset="1"
-         style="stop-color:#738893;stop-opacity:1" />
+         style="stop-color:#5e83a3;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        xlink:href="#linearGradient3995"
@@ -173,11 +173,11 @@
     <linearGradient
        id="linearGradient3995">
       <stop
-         style="stop-color:#738893;stop-opacity:1"
+         style="stop-color:#5e83a3;stop-opacity:1"
          offset="0"
          id="stop3997" />
       <stop
-         style="stop-color:#8295a0;stop-opacity:1"
+         style="stop-color:#7095b4;stop-opacity:1"
          offset="1"
          id="stop3999" />
     </linearGradient>
@@ -223,20 +223,20 @@
     <path
        d="m 19.00004,1043.3622 3.3,0 m 9.899999,0 6.599999,10e-5 m 9.899999,0 3.3,0 h 0 m 0,0 v 0 m 0,0 v 0 l 0,-4.6 m 0,-13.8 v -9.2 m 0,-13.8001 v -4.59998 l -3.3,0 m -9.899999,0 -6.599999,10e-6 m -9.899999,0 -3.3,0"
        id="path3"
-       style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:none;stroke:#3c665f;stroke-width:8;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:21.92;stroke-opacity:1;marker:none;enable-background:accumulate"
+       style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:none;stroke:#194d37;stroke-width:8;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:21.92;stroke-opacity:1;marker:none;enable-background:accumulate"
        transform="translate(-2.0000001e-6)" />
     <path
-       style="fill:#8295a0;stroke:#3c665f;stroke-width:2;stroke-linejoin:round;stroke-dasharray:none"
+       style="fill:#7095b4;stroke:#194d37;stroke-width:2;stroke-linejoin:round;stroke-dasharray:none"
        d="m 19.822038,991.36215 v 12.00015 L 8.9999318,997.36228 Z"
        id="path3018-6" />
     <path
-       style="fill:#8295a0;stroke:#3c665f;stroke-width:2;stroke-linejoin:round;stroke-dasharray:none"
+       style="fill:#7095b4;stroke:#194d37;stroke-width:2;stroke-linejoin:round;stroke-dasharray:none"
        d="m 21.000038,1037.3621 v 12.0002 l -10.822278,-6.0001 z"
        id="path3018-1-2" />
     <path
        d="m 19.00004,1043.3622 3.3,0 m 9.899999,0 6.599999,10e-5 m 9.899999,0 3.3,0 h 0 m 0,0 v 0 m 0,0 v 0 l 0,-4.6 m 0,-13.8 v -9.2 m 0,-13.8001 v -4.59998 l -3.3,0 m -9.899999,0 -6.599999,10e-6 m -9.899999,0 -3.3,0"
        id="path4"
-       style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:none;stroke:#8295a0;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:21.92;stroke-opacity:1;marker:none;enable-background:accumulate"
+       style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:none;stroke:#7095b4;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:21.92;stroke-opacity:1;marker:none;enable-background:accumulate"
        transform="translate(-2.0000001e-6)" />
   </g>
 </svg>

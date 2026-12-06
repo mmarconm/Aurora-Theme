@@ -18,22 +18,22 @@
     <linearGradient
        id="linearGradient864">
       <stop
-         style="stop-color:#51606a;stop-opacity:1"
+         style="stop-color:#394859;stop-opacity:1"
          offset="0"
          id="stop860" />
       <stop
-         style="stop-color:#bdc4c8;stop-opacity:1"
+         style="stop-color:#c2c8ce;stop-opacity:1"
          offset="1"
          id="stop862" />
     </linearGradient>
     <linearGradient
        id="linearGradient3811">
       <stop
-         style="stop-color:#6c9b8c;stop-opacity:1;"
+         style="stop-color:#609e6d;stop-opacity:1;"
          offset="0"
          id="stop3813" />
       <stop
-         style="stop-color:#548075;stop-opacity:1;"
+         style="stop-color:#3c7552;stop-opacity:1;"
          offset="1"
          id="stop3815" />
     </linearGradient>
@@ -43,11 +43,11 @@
       <stop
          id="stop3807"
          offset="0"
-         style="stop-color:#6c9b8c;stop-opacity:1;" />
+         style="stop-color:#609e6d;stop-opacity:1;" />
       <stop
          id="stop3809"
          offset="1"
-         style="stop-color:#548075;stop-opacity:1;" />
+         style="stop-color:#3c7552;stop-opacity:1;" />
     </linearGradient>
     <linearGradient
        id="linearGradient3377"
@@ -55,11 +55,11 @@
       <stop
          id="stop3379"
          offset="0"
-         style="stop-color:#5f9da1;stop-opacity:1;" />
+         style="stop-color:#48a9a4;stop-opacity:1;" />
       <stop
          id="stop3381"
          offset="1"
-         style="stop-color:#569298;stop-opacity:1;" />
+         style="stop-color:#3d9b99;stop-opacity:1;" />
     </linearGradient>
     <linearGradient
        xlink:href="#linearGradient4391"
@@ -73,11 +73,11 @@
        id="linearGradient4391"
        osb:paint="gradient">
       <stop
-         style="stop-color:#689688;stop-opacity:1;"
+         style="stop-color:#5a9768;stop-opacity:1;"
          offset="0"
          id="stop4393" />
       <stop
-         style="stop-color:#4f7b71;stop-opacity:1;"
+         style="stop-color:#366d4d;stop-opacity:1;"
          offset="1"
          id="stop4395" />
     </linearGradient>
@@ -104,11 +104,11 @@
       <stop
          offset="0"
          id="stop2271"
-         style="stop-color:#293b47;stop-opacity:1;" />
+         style="stop-color:#16283c;stop-opacity:1;" />
       <stop
          offset="1"
          id="stop2273"
-         style="stop-color:#293b47;stop-opacity:0;" />
+         style="stop-color:#16283c;stop-opacity:0;" />
     </linearGradient>
     <radialGradient
        r="18.0625"
@@ -181,7 +181,7 @@
       <path
          id="path876"
          d="M 32,5 6.547169,49.820065 57,50 Z"
-         style="fill:none;stroke:#959fa5;stroke-width:4;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+         style="fill:none;stroke:#9099a3;stroke-width:4;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
       <ellipse
          ry="5.875"
          rx="18.0625"
@@ -197,11 +197,11 @@
       <path
          id="path872"
          d="M 6.547169,49.820065 32,43 V 5 Z"
-         style="fill:#e6eaec;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1" />
+         style="fill:#f6f8fa;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1" />
       <path
          id="path874"
          d="M 32,43 57,50 32,5 Z"
-         style="fill:#293b47;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1" />
+         style="fill:#16283c;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1" />
     </g>
   </g>
 </svg>

@@ -68,11 +68,11 @@
     <linearGradient
        id="linearGradient3602">
       <stop
-         style="stop-color:#a97e60;stop-opacity:1"
+         style="stop-color:#bb7134;stop-opacity:1"
          offset="0"
          id="stop3604" />
       <stop
-         style="stop-color:#569298;stop-opacity:1"
+         style="stop-color:#3d9b99;stop-opacity:1"
          offset="1"
          id="stop3606" />
     </linearGradient>
@@ -87,11 +87,11 @@
     <linearGradient
        id="linearGradient3602-7">
       <stop
-         style="stop-color:#9a7154;stop-opacity:1"
+         style="stop-color:#a95d27;stop-opacity:1"
          offset="0"
          id="stop3604-1" />
       <stop
-         style="stop-color:#569298;stop-opacity:1"
+         style="stop-color:#3d9b99;stop-opacity:1"
          offset="1"
          id="stop3606-3" />
     </linearGradient>
@@ -106,11 +106,11 @@
     <linearGradient
        id="linearGradient3602-5">
       <stop
-         style="stop-color:#9a7154;stop-opacity:1"
+         style="stop-color:#a95d27;stop-opacity:1"
          offset="0"
          id="stop3604-9" />
       <stop
-         style="stop-color:#569298;stop-opacity:1"
+         style="stop-color:#3d9b99;stop-opacity:1"
          offset="1"
          id="stop3606-9" />
     </linearGradient>
@@ -133,11 +133,11 @@
     <linearGradient
        id="linearGradient3602-58">
       <stop
-         style="stop-color:#9a7154;stop-opacity:1"
+         style="stop-color:#a95d27;stop-opacity:1"
          offset="0"
          id="stop3604-2" />
       <stop
-         style="stop-color:#569298;stop-opacity:1"
+         style="stop-color:#3d9b99;stop-opacity:1"
          offset="1"
          id="stop3606-2" />
     </linearGradient>
@@ -186,7 +186,7 @@
     </rdf:RDF>
   </metadata>
   <rect
-     style="fill:#704c37;fill-opacity:1;stroke:#6e838e;stroke-width:0;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:100;stroke-dasharray:none;stroke-dashoffset:3.45"
+     style="fill:#7a2a02;fill-opacity:1;stroke:#587d9e;stroke-width:0;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:100;stroke-dasharray:none;stroke-dashoffset:3.45"
      id="rect2"
      width="48"
      height="7.999999"
@@ -196,7 +196,7 @@
      ry="1.9999999"
      transform="rotate(90)" />
   <rect
-     style="fill:#9b7356;fill-opacity:1;stroke:#6e838e;stroke-width:0;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:100;stroke-dasharray:none;stroke-dashoffset:3.45"
+     style="fill:#ab6029;fill-opacity:1;stroke:#587d9e;stroke-width:0;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:100;stroke-dasharray:none;stroke-dashoffset:3.45"
      id="rect2-6"
      width="44"
      height="4"
@@ -207,6 +207,6 @@
      transform="rotate(90)" />
   <path
      d="m 34.003075,10.99692 c 0,-0.553999 -0.446,-0.9999999 -1,-0.9999999 h -1 V 53.99692 h 1 c 0.554,0 1,-0.446001 1,-1 z"
-     style="fill:#b08464;stroke:#6e838e;stroke-width:0;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:100;stroke-dashoffset:3.45"
+     style="fill:#c3793a;stroke:#587d9e;stroke-width:0;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:100;stroke-dashoffset:3.45"
      id="path3" />
 </svg>

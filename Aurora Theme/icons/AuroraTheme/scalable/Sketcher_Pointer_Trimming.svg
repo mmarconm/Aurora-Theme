@@ -32,7 +32,7 @@
      id="defs16" />
   <g
      id="symbol"
-     style="fill:none;stroke:#9b7356;stroke-width:2">
+     style="fill:none;stroke:#ab6029;stroke-width:2">
     <circle
        id="circle6"
        cy="40.971458"
@@ -40,24 +40,24 @@
        style="stroke-width:2"
        r="4" />
     <path
-       style="fill:none;stroke:#9b7356;stroke-width:2;stroke-dasharray:none"
+       style="fill:none;stroke:#ab6029;stroke-width:2;stroke-dasharray:none"
        d="M 30.803782,58.854389 46.050537,25.73644"
        id="path1"
        sodipodi:nodetypes="cc" />
     <path
-       style="fill:none;stroke:#9b7356;stroke-width:2;stroke-dasharray:none"
+       style="fill:none;stroke:#ab6029;stroke-width:2;stroke-dasharray:none"
        d="M 39.036678,40.971459 57.088949,59.988908"
        id="path1-7"
        sodipodi:nodetypes="cc" />
     <path
-       style="fill:none;stroke:#9b7356;stroke-width:2;stroke-dasharray:2, 2;stroke-dashoffset:0"
+       style="fill:none;stroke:#ab6029;stroke-width:2;stroke-dasharray:2, 2;stroke-dashoffset:0"
        d="M 35.739389,37.497878 22.847876,23.91711"
        id="path1-7-7"
        sodipodi:nodetypes="cc" />
   </g>
   <g
      id="crosshair"
-     style="stroke:#f4f7f8;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:miter">
+     style="stroke:#f8fafc;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:miter">
     <path
        d="m16,3v9m0,8v9m-13-13h9m8,0h9"
        id="path9" />

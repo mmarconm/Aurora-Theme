@@ -19,22 +19,22 @@
     <linearGradient
        id="linearGradient3">
       <stop
-         style="stop-color:#8fa3ad;stop-opacity:1;"
+         style="stop-color:#80a5c3;stop-opacity:1;"
          offset="0"
          id="stop4" />
       <stop
-         style="stop-color:#6e838e;stop-opacity:1;"
+         style="stop-color:#587d9e;stop-opacity:1;"
          offset="1"
          id="stop3" />
     </linearGradient>
     <linearGradient
        id="linearGradient1">
       <stop
-         style="stop-color:#6e838e;stop-opacity:1;"
+         style="stop-color:#587d9e;stop-opacity:1;"
          offset="0"
          id="stop2" />
       <stop
-         style="stop-color:#5f7480;stop-opacity:1;"
+         style="stop-color:#466b8d;stop-opacity:1;"
          offset="1"
          id="stop1" />
     </linearGradient>
@@ -113,47 +113,47 @@
      id="layer1">
     <path
        id="rect1-3-7-1"
-       style="fill:#8fa2ac;stroke:#704c37;stroke-width:6;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+       style="fill:#80a5c3;stroke:#7a2a02;stroke-width:6;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
        d="M 47.00067,14.000078 57,15.666068" />
     <path
        id="rect1-3-2"
-       style="fill:none;stroke:#704c37;stroke-width:6;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+       style="fill:none;stroke:#7a2a02;stroke-width:6;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
        d="M 47,40.999667 57,37.666333 V 15.666367 l -10.000667,3.333555" />
     <path
        id="rect1-3-7-1-9"
-       style="fill:#8fa2ac;stroke:#8fa3ad;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+       style="fill:#80a5c3;stroke:#80a5c3;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
        d="M 47,14.000078 57,15.66689" />
     <path
        id="rect1-3-2-3"
-       style="fill:none;stroke:#8fa3ad;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+       style="fill:none;stroke:#80a5c3;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
        d="M 47,40.999667 57,37.666333 V 15.666589 l -10,3.333333" />
     <path
        id="rect1-2"
-       style="fill:#9b7356;fill-opacity:1;stroke:#704c37;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
+       style="fill:#ab6029;fill-opacity:1;stroke:#7a2a02;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
        d="m 11,51.99968 36,6 V 12.000318 L 11,6.00032 v 10.999003 l 6,-2 24,4 v 26.000339 l -12,4 -18,-3.000001 z" />
     <path
        id="rect1-2-7"
-       style="fill:none;fill-opacity:1;stroke:#b08464;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1;stroke-dasharray:none;paint-order:stroke fill markers"
+       style="fill:none;fill-opacity:1;stroke:#c3793a;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1;stroke-dasharray:none;paint-order:stroke fill markers"
        d="m 13,46.332661 v 3.973659 l 32,5.332032 V 13.69368 L 13,8.3616479 v 7.9710081" />
     <path
        id="rect1"
-       style="fill:url(#linearGradient4);stroke:#293b47;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
+       style="fill:url(#linearGradient4);stroke:#16283c;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
        d="m 5,18.999323 24,4 v 26.000339 l -24,-4 z" />
     <path
        id="rect1-3"
-       style="fill:url(#linearGradient2);stroke:#293b47;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
+       style="fill:url(#linearGradient2);stroke:#16283c;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
        d="m 41,18.999323 -12,4 v 26.000339 l 12,-4 z" />
     <path
        id="rect1-3-7"
-       style="fill:#8fa3ad;fill-opacity:1;stroke:#293b47;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
+       style="fill:#80a5c3;fill-opacity:1;stroke:#16283c;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
        d="m 5,18.999323 12,-4 24,4 -12,4 z" />
     <path
        id="path1"
-       style="fill:none;stroke:#8fa3ad;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+       style="fill:none;stroke:#80a5c3;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
        d="m 7,43.306303 20,3.332031 V 24.692682 L 7,21.360651 Z" />
     <path
        id="path1-0"
-       style="fill:none;stroke:#6e838e;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+       style="fill:none;stroke:#587d9e;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
        d="m 31,24.440729 v 21.785495 l 8,-2.667968 V 21.772761 Z" />
   </g>
 </svg>

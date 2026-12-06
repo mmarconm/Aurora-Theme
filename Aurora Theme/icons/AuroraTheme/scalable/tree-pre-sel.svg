@@ -28,7 +28,7 @@
       <path
          id="path3835"
          d="M 0.0,0.0 L 5.0,-5.0 L -12.5,0.0 L 5.0,5.0 L 0.0,0.0 z "
-         style="fill-rule:evenodd;stroke:#293b47;stroke-width:1.0pt;"
+         style="fill-rule:evenodd;stroke:#16283c;stroke-width:1.0pt;"
          transform="scale(0.4) rotate(180) translate(10,0)" />
     </marker>
     <marker
@@ -41,7 +41,7 @@
       <path
          id="path3832"
          d="M 0.0,0.0 L 5.0,-5.0 L -12.5,0.0 L 5.0,5.0 L 0.0,0.0 z "
-         style="fill-rule:evenodd;stroke:#293b47;stroke-width:1.0pt"
+         style="fill-rule:evenodd;stroke:#16283c;stroke-width:1.0pt"
          transform="scale(0.4) translate(10,0)" />
     </marker>
     <marker
@@ -54,7 +54,7 @@
       <path
          id="path3826"
          d="M 0.0,0.0 L 5.0,-5.0 L -12.5,0.0 L 5.0,5.0 L 0.0,0.0 z "
-         style="fill-rule:evenodd;stroke:#293b47;stroke-width:1.0pt"
+         style="fill-rule:evenodd;stroke:#16283c;stroke-width:1.0pt"
          transform="scale(0.8) translate(12.5,0)" />
     </marker>
     <inkscape:perspective
@@ -82,22 +82,22 @@
        id="linearGradient3144-6">
       <stop
          id="stop3146-9"
-         style="stop-color:#f4f7f8;stop-opacity:1"
+         style="stop-color:#f8fafc;stop-opacity:1"
          offset="0" />
       <stop
          id="stop3148-2"
-         style="stop-color:#f4f7f8;stop-opacity:0"
+         style="stop-color:#f8fafc;stop-opacity:0"
          offset="1" />
     </linearGradient>
     <linearGradient
        id="linearGradient3701">
       <stop
          id="stop3703"
-         style="stop-color:#f4f7f8;stop-opacity:1"
+         style="stop-color:#f8fafc;stop-opacity:1"
          offset="0" />
       <stop
          id="stop3705"
-         style="stop-color:#f4f7f8;stop-opacity:0"
+         style="stop-color:#f8fafc;stop-opacity:0"
          offset="1" />
     </linearGradient>
     <radialGradient
@@ -115,11 +115,11 @@
        id="linearGradient3708">
       <stop
          id="stop3710"
-         style="stop-color:#f4f7f8;stop-opacity:1"
+         style="stop-color:#f8fafc;stop-opacity:1"
          offset="0" />
       <stop
          id="stop3712"
-         style="stop-color:#f4f7f8;stop-opacity:0"
+         style="stop-color:#f8fafc;stop-opacity:0"
          offset="1" />
     </linearGradient>
     <inkscape:perspective
@@ -134,33 +134,33 @@
       <stop
          id="stop3866-5-7"
          offset="0"
-         style="stop-color:#697d89;stop-opacity:1;" />
+         style="stop-color:#517697;stop-opacity:1;" />
       <stop
          id="stop3868-7-6"
          offset="1"
-         style="stop-color:#8b9ea8;stop-opacity:1;" />
+         style="stop-color:#7a9fbe;stop-opacity:1;" />
     </linearGradient>
     <linearGradient
        id="linearGradient3377">
       <stop
          id="stop3379"
          offset="0"
-         style="stop-color:#569298;stop-opacity:1;" />
+         style="stop-color:#3d9b99;stop-opacity:1;" />
       <stop
          id="stop3381"
          offset="1"
-         style="stop-color:#5f9da1;stop-opacity:1;" />
+         style="stop-color:#48a9a4;stop-opacity:1;" />
     </linearGradient>
     <linearGradient
        id="linearGradient3864-0">
       <stop
          id="stop3866-5"
          offset="0"
-         style="stop-color:#697d89;stop-opacity:1;" />
+         style="stop-color:#517697;stop-opacity:1;" />
       <stop
          id="stop3868-7"
          offset="1"
-         style="stop-color:#8b9ea8;stop-opacity:1;" />
+         style="stop-color:#7a9fbe;stop-opacity:1;" />
     </linearGradient>
     <inkscape:perspective
        id="perspective3902"
@@ -172,15 +172,15 @@
     <linearGradient
        id="linearGradient5048">
       <stop
-         style="stop-color:#293b47;stop-opacity:0;"
+         style="stop-color:#16283c;stop-opacity:0;"
          offset="0"
          id="stop5050" />
       <stop
          id="stop5056"
          offset="0.5"
-         style="stop-color:#293b47;stop-opacity:1;" />
+         style="stop-color:#16283c;stop-opacity:1;" />
       <stop
-         style="stop-color:#293b47;stop-opacity:0;"
+         style="stop-color:#16283c;stop-opacity:0;"
          offset="1"
          id="stop5052" />
     </linearGradient>
@@ -189,11 +189,11 @@
       <stop
          id="stop3843-1-3"
          offset="0"
-         style="stop-color:#697d89;stop-opacity:1;" />
+         style="stop-color:#517697;stop-opacity:1;" />
       <stop
          id="stop3845-0-8"
          offset="1"
-         style="stop-color:#8b9ea8;stop-opacity:1;" />
+         style="stop-color:#7a9fbe;stop-opacity:1;" />
     </linearGradient>
     <radialGradient
        gradientUnits="userSpaceOnUse"
@@ -205,11 +205,11 @@
        id="aigrd2">
       <stop
          id="stop15566"
-         style="stop-color:#e8ecee"
+         style="stop-color:#f8fafc"
          offset="0" />
       <stop
          id="stop15568"
-         style="stop-color:#a4adb2;stop-opacity:1.0000000;"
+         style="stop-color:#a2aab3;stop-opacity:1.0000000;"
          offset="1.0000000" />
     </radialGradient>
     <radialGradient
@@ -222,21 +222,21 @@
        id="aigrd3">
       <stop
          id="stop15573"
-         style="stop-color:#e8ecee"
+         style="stop-color:#f8fafc"
          offset="0" />
       <stop
          id="stop15575"
-         style="stop-color:#a4adb2;stop-opacity:1.0000000;"
+         style="stop-color:#a2aab3;stop-opacity:1.0000000;"
          offset="1.0000000" />
     </radialGradient>
     <linearGradient
        id="linearGradient15662">
       <stop
-         style="stop-color:#f4f7f8;stop-opacity:1.0000000;"
+         style="stop-color:#f8fafc;stop-opacity:1.0000000;"
          offset="0.0000000"
          id="stop15664" />
       <stop
-         style="stop-color:#eef2f3;stop-opacity:1.0000000;"
+         style="stop-color:#f8fafc;stop-opacity:1.0000000;"
          offset="1.0000000"
          id="stop15666" />
     </linearGradient>
@@ -254,11 +254,11 @@
     <linearGradient
        id="linearGradient259">
       <stop
-         style="stop-color:#f0f3f5;stop-opacity:1.0000000;"
+         style="stop-color:#f8fafc;stop-opacity:1.0000000;"
          offset="0.0000000"
          id="stop260" />
       <stop
-         style="stop-color:#bec5c9;stop-opacity:1.0000000;"
+         style="stop-color:#c3c9cf;stop-opacity:1.0000000;"
          offset="1.0000000"
          id="stop261" />
     </linearGradient>
@@ -276,11 +276,11 @@
     <linearGradient
        id="linearGradient269">
       <stop
-         style="stop-color:#abb3b8;stop-opacity:1.0000000;"
+         style="stop-color:#abb2ba;stop-opacity:1.0000000;"
          offset="0.0000000"
          id="stop270" />
       <stop
-         style="stop-color:#66737c;stop-opacity:1.0000000;"
+         style="stop-color:#536170;stop-opacity:1.0000000;"
          offset="1.0000000"
          id="stop271" />
     </linearGradient>
@@ -294,11 +294,11 @@
     <linearGradient
        id="linearGradient4095">
       <stop
-         style="stop-color:#7a8e9a;stop-opacity:1;"
+         style="stop-color:#668baa;stop-opacity:1;"
          offset="0"
          id="stop4097" />
       <stop
-         style="stop-color:#b5c7d0;stop-opacity:1;"
+         style="stop-color:#add2ed;stop-opacity:1;"
          offset="1"
          id="stop4099" />
     </linearGradient>
@@ -329,11 +329,11 @@
     <linearGradient
        id="linearGradient4247">
       <stop
-         style="stop-color:#4f7b71;stop-opacity:1;"
+         style="stop-color:#366d4d;stop-opacity:1;"
          offset="0"
          id="stop4249" />
       <stop
-         style="stop-color:#689688;stop-opacity:1;"
+         style="stop-color:#5a9768;stop-opacity:1;"
          offset="1"
          id="stop4251" />
     </linearGradient>
@@ -365,7 +365,7 @@
          inkscape:connector-curvature="0"
          id="path3832-1"
          d="M 0,0 5,-5 -12.5,0 5,5 0,0 z"
-         style="fill-rule:evenodd;stroke:#293b47;stroke-width:1pt"
+         style="fill-rule:evenodd;stroke:#16283c;stroke-width:1pt"
          transform="matrix(0.4,0,0,0.4,4,0)" />
     </marker>
     <marker
@@ -379,17 +379,17 @@
          inkscape:connector-curvature="0"
          id="path3835-7"
          d="M 0,0 5,-5 -12.5,0 5,5 0,0 z"
-         style="fill-rule:evenodd;stroke:#293b47;stroke-width:1pt"
+         style="fill-rule:evenodd;stroke:#16283c;stroke-width:1pt"
          transform="matrix(-0.4,0,0,-0.4,-4,0)" />
     </marker>
     <linearGradient
        id="linearGradient3895-5">
       <stop
-         style="stop-color:#8fa3ad;stop-opacity:1;"
+         style="stop-color:#80a5c3;stop-opacity:1;"
          offset="0"
          id="stop3897-6" />
       <stop
-         style="stop-color:#5f7480;stop-opacity:1;"
+         style="stop-color:#466b8d;stop-opacity:1;"
          offset="1"
          id="stop3899-2" />
     </linearGradient>
@@ -398,11 +398,11 @@
       <stop
          id="stop3096-6-7"
          offset="0"
-         style="stop-color:#548075;stop-opacity:1" />
+         style="stop-color:#3c7552;stop-opacity:1" />
       <stop
          id="stop3098-0-4"
          offset="1"
-         style="stop-color:#6c9b8c;stop-opacity:1" />
+         style="stop-color:#609e6d;stop-opacity:1" />
     </linearGradient>
     <radialGradient
        inkscape:collect="always"
@@ -421,11 +421,11 @@
       <stop
          id="stop8664"
          offset="0"
-         style="stop-color:#293b47;stop-opacity:1;" />
+         style="stop-color:#16283c;stop-opacity:1;" />
       <stop
          id="stop8666"
          offset="1"
-         style="stop-color:#293b47;stop-opacity:0;" />
+         style="stop-color:#16283c;stop-opacity:0;" />
     </linearGradient>
     <radialGradient
        inkscape:collect="always"
@@ -442,11 +442,11 @@
        inkscape:collect="always"
        id="linearGradient3857">
       <stop
-         style="stop-color:#8295a0;stop-opacity:1"
+         style="stop-color:#7095b4;stop-opacity:1"
          offset="0"
          id="stop3859" />
       <stop
-         style="stop-color:#5d727e;stop-opacity:1"
+         style="stop-color:#43688a;stop-opacity:1"
          offset="1"
          id="stop3861" />
     </linearGradient>
@@ -464,11 +464,11 @@
        inkscape:collect="always"
        id="linearGradient3863">
       <stop
-         style="stop-color:#8295a0;stop-opacity:1"
+         style="stop-color:#7095b4;stop-opacity:1"
          offset="0"
          id="stop3865" />
       <stop
-         style="stop-color:#738893;stop-opacity:1"
+         style="stop-color:#5e83a3;stop-opacity:1"
          offset="1"
          id="stop3867" />
     </linearGradient>
@@ -498,11 +498,11 @@
        inkscape:collect="always"
        id="linearGradient3801-6">
       <stop
-         style="stop-color:#5f7480;stop-opacity:1"
+         style="stop-color:#466b8d;stop-opacity:1"
          offset="0"
          id="stop3803-7" />
       <stop
-         style="stop-color:#8fa3ad;stop-opacity:1"
+         style="stop-color:#80a5c3;stop-opacity:1"
          offset="1"
          id="stop3805-5" />
     </linearGradient>
@@ -520,11 +520,11 @@
        inkscape:collect="always"
        id="linearGradient3767-3">
       <stop
-         style="stop-color:#518e93;stop-opacity:1"
+         style="stop-color:#379593;stop-opacity:1"
          offset="0"
          id="stop3769-5" />
       <stop
-         style="stop-color:#67a6a9;stop-opacity:1"
+         style="stop-color:#51b5ae;stop-opacity:1"
          offset="1"
          id="stop3771-6" />
     </linearGradient>
@@ -542,11 +542,11 @@
        inkscape:collect="always"
        id="linearGradient3777-9">
       <stop
-         style="stop-color:#48848a;stop-opacity:1"
+         style="stop-color:#2d8788;stop-opacity:1"
          offset="0"
          id="stop3779-1" />
       <stop
-         style="stop-color:#518e93;stop-opacity:1"
+         style="stop-color:#379593;stop-opacity:1"
          offset="1"
          id="stop3781-2" />
     </linearGradient>
@@ -639,19 +639,19 @@
          inkscape:connector-curvature="0"
          id="path2994-3-3"
          d="m 25.000001,24.86206 c 0,2.28532 -4.924867,4.13794 -11,4.13794 C 7.924868,29 3,27.14738 3,24.86206 l -1e-6,-17.7241305 22.000001,0 z"
-         style="fill:#8fa3ad;stroke:#384e5c;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4.5;stroke-dashoffset:20.39999962;stroke-opacity:1" />
+         style="fill:#80a5c3;stroke:#173c61;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4.5;stroke-dashoffset:20.39999962;stroke-opacity:1" />
       <path
          sodipodi:nodetypes="sscccs"
          inkscape:connector-curvature="0"
          id="path2994-3-6-5"
          d="m 23,24 c 0,2.07756 -5.999802,3.01587 -9,3.01587 -3,0 -9,-0.93831 -9,-3.01587 l -1e-6,-15.6551715 18.000001,0 z"
-         style="fill:url(#linearGradient3807-3);fill-opacity:1;stroke:#8fa3ad;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4.5;stroke-dashoffset:20.39999962;stroke-opacity:1" />
+         style="fill:url(#linearGradient3807-3);fill-opacity:1;stroke:#80a5c3;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4.5;stroke-dashoffset:20.39999962;stroke-opacity:1" />
       <path
          sodipodi:nodetypes="csc"
          inkscape:connector-curvature="0"
          id="path2994-3-6-9-6"
          d="M 23,11.000001 C 21,13 17,13.351648 14,13.351648 11,13.351648 7,13 5,11.000001"
-         style="fill:none;stroke:#8fa3ad;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4.5;stroke-dashoffset:20.39999962;stroke-opacity:1" />
+         style="fill:none;stroke:#80a5c3;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4.5;stroke-dashoffset:20.39999962;stroke-opacity:1" />
       <ellipse
          ry="7"
          rx="21"
@@ -659,19 +659,19 @@
          cx="-35"
          transform="matrix(0.52380955,0,0,0.59113297,32.333335,-7.640393)"
          id="path2994-2"
-         style="fill:#8fa3ad;stroke:#384e5c;stroke-width:3.59418702;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4.5;stroke-dasharray:none;stroke-dashoffset:20.39999962;stroke-opacity:1" />
+         style="fill:#80a5c3;stroke:#173c61;stroke-width:3.59418702;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4.5;stroke-dasharray:none;stroke-dashoffset:20.39999962;stroke-opacity:1" />
     </g>
     <g
        id="g4585"
        transform="matrix(1.287505,0,0,1.3117246,-89.648926,-64.023755)">
       <path
-         style="fill:#67a6a9;stroke:#265e69;stroke-width:1.53898434;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none"
+         style="fill:#51b5ae;stroke:#05565f;stroke-width:1.53898434;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none"
          d="m 75,65 18,4 16,-4 -16,-4 z"
          id="path2993-7"
          inkscape:connector-curvature="0"
          sodipodi:nodetypes="ccccc" />
       <path
-         style="fill:url(#linearGradient3783-2);fill-opacity:1;stroke:#265e69;stroke-width:1.53898434;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none"
+         style="fill:url(#linearGradient3783-2);fill-opacity:1;stroke:#05565f;stroke-width:1.53898434;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none"
          d="m 109,65 0,20 -16,6 0,-22 z"
          id="path2995-0"
          inkscape:connector-curvature="0"
@@ -681,15 +681,15 @@
          sodipodi:nodetypes="ccccc"
          id="path3825-9"
          d="m 75,65 18,4 0,22 -18,-4 z"
-         style="display:inline;overflow:visible;visibility:visible;fill:url(#linearGradient3773-5);fill-opacity:1;fill-rule:evenodd;stroke:#265e69;stroke-width:1.53898434;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate" />
+         style="display:inline;overflow:visible;visibility:visible;fill:url(#linearGradient3773-5);fill-opacity:1;fill-rule:evenodd;stroke:#05565f;stroke-width:1.53898434;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate" />
       <path
-         style="fill:none;stroke:#67a6a9;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         style="fill:none;stroke:#51b5ae;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
          d="m 77,67.42772 0.0087,17.919116 14.008671,3.268799 -0.0087,-17.933614 z"
          id="path3765-3"
          inkscape:connector-curvature="0"
          sodipodi:nodetypes="ccccc" />
       <path
-         style="fill:none;stroke:#518e93;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         style="fill:none;stroke:#379593;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
          d="m 95.01243,70.433833 -0.01226,17.535301 12.0011,-4.300993 3.6e-4,-15.867363 z"
          id="path3775-6"
          inkscape:connector-curvature="0"
@@ -703,19 +703,19 @@
          inkscape:connector-curvature="0"
          id="path2994-3-3-6"
          d="m 25.000001,24.86206 c 0,2.28532 -4.924867,4.13794 -11,4.13794 C 7.924868,29 3,27.14738 3,24.86206 l -1e-6,-17.7241305 22.000001,0 z"
-         style="fill:#8fa3ad;stroke:#384e5c;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4.5;stroke-dashoffset:20.39999962;stroke-opacity:1" />
+         style="fill:#80a5c3;stroke:#173c61;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4.5;stroke-dashoffset:20.39999962;stroke-opacity:1" />
       <path
          sodipodi:nodetypes="sscccs"
          inkscape:connector-curvature="0"
          id="path2994-3-6-5-1"
          d="m 23,24 c 0,2.07756 -5.999802,3.01587 -9,3.01587 -3,0 -9,-0.93831 -9,-3.01587 l -1e-6,-15.6551715 18.000001,0 z"
-         style="fill:url(#linearGradient4627);fill-opacity:1;stroke:#8fa3ad;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4.5;stroke-dashoffset:20.39999962;stroke-opacity:1" />
+         style="fill:url(#linearGradient4627);fill-opacity:1;stroke:#80a5c3;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4.5;stroke-dashoffset:20.39999962;stroke-opacity:1" />
       <path
          sodipodi:nodetypes="csc"
          inkscape:connector-curvature="0"
          id="path2994-3-6-9-6-8"
          d="M 23,11.000001 C 21,13 17,13.351648 14,13.351648 11,13.351648 7,13 5,11.000001"
-         style="fill:none;stroke:#8fa3ad;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4.5;stroke-dashoffset:20.39999962;stroke-opacity:1" />
+         style="fill:none;stroke:#80a5c3;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4.5;stroke-dashoffset:20.39999962;stroke-opacity:1" />
       <ellipse
          ry="7"
          rx="21"
@@ -723,7 +723,7 @@
          cx="-35"
          transform="matrix(0.52380955,0,0,0.59113297,32.333335,-7.640393)"
          id="path2994-2-7"
-         style="fill:#8fa3ad;stroke:#384e5c;stroke-width:3.59418702;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4.5;stroke-dasharray:none;stroke-dashoffset:20.39999962;stroke-opacity:1" />
+         style="fill:#80a5c3;stroke:#173c61;stroke-width:3.59418702;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4.5;stroke-dasharray:none;stroke-dashoffset:20.39999962;stroke-opacity:1" />
     </g>
     <g
        id="g4404"
@@ -736,23 +736,23 @@
          rx="21"
          ry="20.999998" />
       <path
-         style="fill:url(#linearGradient3869);fill-opacity:1;stroke:#3c665f;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dashoffset:2.03999996;stroke-opacity:1"
+         style="fill:url(#linearGradient3869);fill-opacity:1;stroke:#194d37;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dashoffset:2.03999996;stroke-opacity:1"
          d="M -32.626492,67.880379 -25.4536,60.707488 -3.9349265,82.22619 -11.107818,89.399058 Z"
          id="rect3057"
          inkscape:connector-curvature="0"
          sodipodi:nodetypes="ccccc" />
       <path
-         style="fill:none;stroke:#8295a0;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         style="fill:none;stroke:#7095b4;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
          d="M -6.0768775,82.909001 -24.009106,64.976782"
          id="path3865"
          inkscape:connector-curvature="0" />
       <path
          id="path3055"
          d="m -40.757812,31.576172 a 21,20.999998 0 0 0 -21,21 21,20.999998 0 0 0 21,21 21,20.999998 0 0 0 21,-21 21,20.999998 0 0 0 -21,-21 z m -0.01563,5.255859 a 16,16 0 0 1 16,16 16,16 0 0 1 -16,16 16,16 0 0 1 -16,-16 16,16 0 0 1 16,-16 z"
-         style="opacity:1;fill:url(#radialGradient3163);fill-opacity:1;stroke:#3c665f;stroke-width:1.99999988;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:2.03999996;stroke-opacity:1"
+         style="opacity:1;fill:url(#radialGradient3163);fill-opacity:1;stroke:#194d37;stroke-width:1.99999988;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:2.03999996;stroke-opacity:1"
          inkscape:connector-curvature="0" />
       <circle
-         style="fill:none;stroke:#8295a0;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:2.03999996;stroke-opacity:1"
+         style="fill:none;stroke:#7095b4;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:2.03999996;stroke-opacity:1"
          id="path3055-1"
          cx="-40.758453"
          cy="52.575539"

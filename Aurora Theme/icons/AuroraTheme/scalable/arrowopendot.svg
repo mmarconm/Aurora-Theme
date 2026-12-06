@@ -38,7 +38,7 @@
          x="2.8571429"
          y="19.642857"
          id="rect3803"
-         style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:#293b47;fill-opacity:1;fill-rule:nonzero;stroke:#293b47;stroke-width:0.282;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate" />
+         style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:#16283c;fill-opacity:1;fill-rule:nonzero;stroke:#16283c;stroke-width:0.282;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate" />
       <rect
          width="24.142857"
          height="8.7142859"
@@ -47,12 +47,12 @@
          x="2.8571429"
          y="19.642857"
          id="rect3805"
-         style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:#293b47;fill-opacity:1;fill-rule:nonzero;stroke:#293b47;stroke-width:0.282;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate" />
+         style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:#16283c;fill-opacity:1;fill-rule:nonzero;stroke:#16283c;stroke-width:0.282;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate" />
     </g>
     <path
        d="m -18.999999,35.857143 a 11.714286,11.428572 0 1 1 -23.428572,0 11.714286,11.428572 0 1 1 23.428572,0 z"
        transform="matrix(0.74568413,0,0,0.76432623,54.118369,-3.4065552)"
        id="path3771"
-       style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:#f4f7f8;fill-opacity:1;fill-rule:evenodd;stroke:#293b47;stroke-width:6;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:5.4;stroke-opacity:1;marker:none;enable-background:accumulate" />
+       style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:#f8fafc;fill-opacity:1;fill-rule:evenodd;stroke:#16283c;stroke-width:6;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:5.4;stroke-opacity:1;marker:none;enable-background:accumulate" />
   </g>
 </svg>

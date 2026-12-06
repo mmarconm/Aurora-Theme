@@ -45,7 +45,7 @@
   <defs
      id="defs12" />
   <g
-     style="fill:#9b7356;stroke:none;stroke-width:1.20001"
+     style="fill:#ab6029;stroke:none;stroke-width:1.20001"
      id="symbol"
      transform="matrix(0.83333333,0,0,0.83333333,3.3333334,3.3333334)">
     <circle
@@ -58,41 +58,41 @@
        cx="26"
        cy="56"
        id="circle4755"
-       style="fill:none;stroke:#9b7356;stroke-width:2"
+       style="fill:none;stroke:#ab6029;stroke-width:2"
        r="4"
        transform="matrix(1.2,0,0,1.2,-4.0000001,-4.0000001)" />
     <circle
        cx="56"
        cy="-27"
        id="circle4757"
-       style="fill:none;stroke:#9b7356;stroke-width:2"
+       style="fill:none;stroke:#ab6029;stroke-width:2"
        transform="matrix(1.2,0,0,-1.2,-4.0000001,-4.0000001)"
        r="4" />
     <path
-       style="fill:none;fill-rule:evenodd;stroke:#9b7356;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:none;fill-rule:evenodd;stroke:#ab6029;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        d="M 26,56 38.245154,44.163018"
        id="path4792"
        transform="matrix(1.2,0,0,1.2,-4.0000001,-4.0000001)" />
     <path
        id="path4794"
        d="M 43.754846,38.836982 56,27"
-       style="fill:none;fill-rule:evenodd;stroke:#9b7356;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:none;fill-rule:evenodd;stroke:#ab6029;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        transform="matrix(1.2,0,0,1.2,-4.0000001,-4.0000001)" />
     <path
        d="M 28.193812,28.193812 38.84457,38.84457"
        stroke-dasharray="3 2"
        id="path2"
-       style="fill:none;stroke:#9b7356;stroke-width:2;stroke-dasharray:2, 2;stroke-dashoffset:0"
+       style="fill:none;stroke:#ab6029;stroke-width:2;stroke-dasharray:2, 2;stroke-dashoffset:0"
        sodipodi:nodetypes="cc"
        transform="matrix(1.2,0,0,1.2,-4.0000001,-4.0000001)" />
     <path
        d="m 41.150758,36.150758 v 5 h -5 z"
        id="path4"
-       style="fill:#9b7356;fill-opacity:1;stroke:#9b7356;stroke-width:2"
+       style="fill:#ab6029;fill-opacity:1;stroke:#ab6029;stroke-width:2"
        transform="matrix(1.2,0,0,1.2,-4.0000001,-4.0000001)" />
   </g>
   <g
-     style="stroke:#f4f7f8;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:miter"
+     style="stroke:#f8fafc;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:miter"
      id="crosshair">
     <path
        id="path5"

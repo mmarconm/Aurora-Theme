@@ -37,11 +37,11 @@
       <stop
          id="stop3146"
          offset="0"
-         style="stop-color:#f4f7f8;stop-opacity:1;" />
+         style="stop-color:#f8fafc;stop-opacity:1;" />
       <stop
          id="stop3148"
          offset="1"
-         style="stop-color:#f4f7f8;stop-opacity:0;" />
+         style="stop-color:#f8fafc;stop-opacity:0;" />
     </linearGradient>
     <radialGradient
        r="34.345188"
@@ -137,11 +137,11 @@
       <stop
          id="stop3838"
          offset="0"
-         style="stop-color:#6e838e;stop-opacity:1;" />
+         style="stop-color:#587d9e;stop-opacity:1;" />
       <stop
          id="stop3840"
          offset="1"
-         style="stop-color:#8fa3ad;stop-opacity:1;" />
+         style="stop-color:#80a5c3;stop-opacity:1;" />
     </linearGradient>
   </defs>
   <g
@@ -149,11 +149,11 @@
     <g
        transform="matrix(2.0537159,0.03151362,-0.03151503,2.0536223,-245.35223,-484.91119)"
        id="g4312"
-       style="stroke:#6e838e;stroke-width:0.97375208">
+       style="stroke:#587d9e;stroke-width:0.97375208">
       <g
          id="g4248"
          transform="matrix(-0.1153544,-0.09575809,0.09575809,-0.1153544,98.667777,319.83687)"
-         style="stroke:#6e838e;stroke-width:6.49510956">
+         style="stroke:#587d9e;stroke-width:6.49510956">
         <g
            style="stroke-width:6.49510956"
            id="g3906"
@@ -161,11 +161,11 @@
           <path
              d="m 145.08885,535.18229 a 48.571431,48.571431 0 1 1 -97.142854,0 48.571431,48.571431 0 1 1 97.142854,0 z"
              id="path4250"
-             style="fill:#6e838e;fill-opacity:1;stroke:#384e5c;stroke-width:6.49510956;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" />
+             style="fill:#587d9e;fill-opacity:1;stroke:#173c61;stroke-width:6.49510956;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" />
           <path
              d="m 138.55997,535.14385 a 42.216398,42.21834 49.289969 1 1 -84.435028,0.002 42.216398,42.21834 49.289969 0 1 84.435028,-0.002 z"
              id="path4250-7"
-             style="fill:url(#linearGradient3922);fill-opacity:1;stroke:#8fa3ad;stroke-width:6.49510956;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" />
+             style="fill:url(#linearGradient3922);fill-opacity:1;stroke:#80a5c3;stroke-width:6.49510956;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" />
         </g>
       </g>
     </g>

@@ -60,6 +60,23 @@ def initialize_aurora_theme():
                     if icon is not None and icon.cacheKey() != current.cacheKey():
                         bar.setTabIcon(index, icon)
 
+    # The built-in Part bars contain several command families in a single row.
+    section_starts = {
+        "Solids": {"Part_Primitives"},
+        "Part Tools": {"Part_Mirror", "Part_Fillet", "Part_MakeFace", "Part_Section"},
+        "Boolean Tools": {"Part_CompJoinFeatures", "Part_CheckGeometry"},
+    }
+
+    def group_toolbar(toolbar):
+        starts = section_starts.get(toolbar.objectName())
+        if not starts:
+            return
+        previous = None
+        for action in toolbar.actions():
+            if action.objectName() in starts and previous and not previous.isSeparator():
+                toolbar.insertSeparator(action)
+            previous = action
+
     def update_command_icons():
         if not is_theme_active():
             return
@@ -86,6 +103,7 @@ def initialize_aurora_theme():
 
         # Split buttons have a separate parent action and remember the last tool.
         for toolbar in window.findChildren(QtWidgets.QToolBar):
+            group_toolbar(toolbar)
             for parent in toolbar.actions():
                 children = groups.get(parent.objectName())
                 if not children or parent.parent() is None:

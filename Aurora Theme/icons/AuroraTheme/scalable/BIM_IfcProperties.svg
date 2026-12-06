@@ -19,11 +19,11 @@
       <stop
          id="stop3817"
          offset="0"
-         style="stop-color:#d1d7d9;stop-opacity:1;" />
+         style="stop-color:#dbdfe4;stop-opacity:1;" />
       <stop
          id="stop3819"
          offset="1"
-         style="stop-color:#f4f7f8;stop-opacity:1" />
+         style="stop-color:#f8fafc;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        xlink:href="#linearGradient3815"
@@ -78,15 +78,15 @@
      id="layer1"
      style="display:inline">
     <path
-       style="display:inline;fill:url(#linearGradient3771);fill-opacity:1;stroke:#51606a;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1"
+       style="display:inline;fill:url(#linearGradient3771);fill-opacity:1;stroke:#394859;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1"
        d="m 11,3 v 58.00002 h 42 v -48 L 43,3 Z"
        id="path2991" />
     <path
-       style="display:inline;fill:none;stroke:#f4f7f8;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       style="display:inline;fill:none;stroke:#f8fafc;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        d="M 13,5 V 59.00002 H 51 V 13.81392 L 41.99741,5 Z"
        id="path3763" />
     <path
-       style="display:inline;fill:#51606a;fill-opacity:0.392157;stroke:#51606a;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1"
+       style="display:inline;fill:#394859;fill-opacity:0.392157;stroke:#394859;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1"
        d="M 43,3 V 13.00002 H 53 Z"
        id="path2993" />
   </g>
@@ -96,15 +96,15 @@
     <path
        d="M 38.479,37.783805 44.931045,34.095173 38.479,29.952781 v -4.347318 l 10.520996,7.40654 v 2.517639 L 38.479,42.101848 Z"
        id="text1-5"
-       style="font-weight:800;font-size:25.2764px;font-family:'Open Sans';-inkscape-font-specification:'Open Sans, Ultra-Bold';display:inline;fill:#738792;fill-opacity:1;fill-rule:evenodd;stroke:#5b707c;stroke-width:2;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;stroke-linecap:round;paint-order:normal"
+       style="font-weight:800;font-size:25.2764px;font-family:'Open Sans';-inkscape-font-specification:'Open Sans, Ultra-Bold';display:inline;fill:#5e82a3;fill-opacity:1;fill-rule:evenodd;stroke:#416688;stroke-width:2;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;stroke-linecap:round;paint-order:normal"
        aria-label="&lt;/&gt;" />
     <path
        d="M 25.520996,42.101847 15,35.529641 v -2.517639 l 10.520996,-7.40654 v 4.347318 l -6.452045,4.142392 6.452045,3.688632 z"
-       style="font-weight:800;font-size:25.2764px;font-family:'Open Sans';-inkscape-font-specification:'Open Sans, Ultra-Bold';display:inline;fill:#758a95;fill-opacity:1;fill-rule:evenodd;stroke:#5f7480;stroke-width:2;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;stroke-linecap:round;paint-order:normal"
+       style="font-weight:800;font-size:25.2764px;font-family:'Open Sans';-inkscape-font-specification:'Open Sans, Ultra-Bold';display:inline;fill:#6186a5;fill-opacity:1;fill-rule:evenodd;stroke:#466b8d;stroke-width:2;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;stroke-linecap:round;paint-order:normal"
        id="path1-9" />
     <path
        d="M 36.688138,23 31.016583,45.000059 H 27.415926 L 33.087481,23 Z"
-       style="font-weight:800;font-size:25.2764px;font-family:'Open Sans';-inkscape-font-specification:'Open Sans, Ultra-Bold';display:inline;fill:#ab8161;fill-opacity:1;fill-rule:evenodd;stroke:#987054;stroke-width:2;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;stroke-linecap:round;paint-order:normal"
+       style="font-weight:800;font-size:25.2764px;font-family:'Open Sans';-inkscape-font-specification:'Open Sans, Ultra-Bold';display:inline;fill:#be7437;fill-opacity:1;fill-rule:evenodd;stroke:#a85c26;stroke-width:2;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;stroke-linecap:round;paint-order:normal"
        id="path1-3" />
   </g>
 </svg>

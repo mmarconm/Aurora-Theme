@@ -21,42 +21,42 @@
       <stop
          id="stop1826"
          offset="0"
-         style="stop-color:#8fa3ad;stop-opacity:1" />
+         style="stop-color:#80a5c3;stop-opacity:1" />
       <stop
          id="stop1828"
          offset="1"
-         style="stop-color:#5f7480;stop-opacity:1" />
+         style="stop-color:#466b8d;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        id="linearGradient1802">
       <stop
          id="stop1798"
          offset="0"
-         style="stop-color:#8fa3ad;stop-opacity:1" />
+         style="stop-color:#80a5c3;stop-opacity:1" />
       <stop
          id="stop1800"
          offset="1"
-         style="stop-color:#5f7480;stop-opacity:1" />
+         style="stop-color:#466b8d;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        id="linearGradient1796">
       <stop
          id="stop1792"
          offset="0"
-         style="stop-color:#8fa3ad;stop-opacity:1" />
+         style="stop-color:#80a5c3;stop-opacity:1" />
       <stop
          id="stop1794"
          offset="1"
-         style="stop-color:#5f7480;stop-opacity:1" />
+         style="stop-color:#466b8d;stop-opacity:1" />
     </linearGradient>
     <linearGradient
        id="linearGradient1105">
       <stop
-         style="stop-color:#8fa3ad;stop-opacity:1"
+         style="stop-color:#80a5c3;stop-opacity:1"
          offset="0"
          id="stop1101" />
       <stop
-         style="stop-color:#5f7480;stop-opacity:1"
+         style="stop-color:#466b8d;stop-opacity:1"
          offset="1"
          id="stop1103" />
     </linearGradient>
@@ -65,22 +65,22 @@
       <stop
          id="stop4515"
          offset="0"
-         style="stop-color:#f4f7f8;stop-opacity:1;" />
+         style="stop-color:#f8fafc;stop-opacity:1;" />
       <stop
          id="stop4517"
          offset="1"
-         style="stop-color:#a3acb1;stop-opacity:1;" />
+         style="stop-color:#a1a9b2;stop-opacity:1;" />
     </linearGradient>
     <linearGradient
        id="linearGradient3681">
       <stop
-         style="stop-color:#59979b;stop-opacity:1;"
+         style="stop-color:#41a19d;stop-opacity:1;"
          offset="0"
          id="stop3697" />
       <stop
          id="stop3685"
          offset="1"
-         style="stop-color:#4c888e;stop-opacity:1;" />
+         style="stop-color:#318d8c;stop-opacity:1;" />
     </linearGradient>
     <inkscape:perspective
        id="perspective2824"
@@ -257,7 +257,7 @@
        id="Strips1_1-4"
        inkscape:stockid="Stripes 1:1">
       <rect
-         style="fill:#293b47;stroke:none"
+         style="fill:#16283c;stroke:none"
          x="0"
          y="-0.5"
          width="1"
@@ -292,7 +292,7 @@
        id="Strips1_1-6"
        inkscape:stockid="Stripes 1:1">
       <rect
-         style="fill:#293b47;stroke:none"
+         style="fill:#16283c;stroke:none"
          x="0"
          y="-0.5"
          width="1"
@@ -325,7 +325,7 @@
        id="Strips1_1-4-3"
        inkscape:stockid="Stripes 1:1">
       <rect
-         style="fill:#293b47;stroke:none"
+         style="fill:#16283c;stroke:none"
          x="0"
          y="-0.5"
          width="1"
@@ -353,7 +353,7 @@
        id="Strips1_1-9"
        inkscape:stockid="Stripes 1:1">
       <rect
-         style="fill:#293b47;stroke:none"
+         style="fill:#16283c;stroke:none"
          x="0"
          y="-0.5"
          width="1"
@@ -404,13 +404,13 @@
     <linearGradient
        id="linearGradient3681-3">
       <stop
-         style="stop-color:#59979b;stop-opacity:1;"
+         style="stop-color:#41a19d;stop-opacity:1;"
          offset="0"
          id="stop3697-3" />
       <stop
          id="stop3685-4"
          offset="1"
-         style="stop-color:#4c888e;stop-opacity:1;" />
+         style="stop-color:#318d8c;stop-opacity:1;" />
     </linearGradient>
     <linearGradient
        inkscape:collect="always"
@@ -427,11 +427,11 @@
       <stop
          id="stop4515-2"
          offset="0"
-         style="stop-color:#f4f7f8;stop-opacity:1;" />
+         style="stop-color:#f8fafc;stop-opacity:1;" />
       <stop
          id="stop4517-4"
          offset="1"
-         style="stop-color:#a3acb1;stop-opacity:1;" />
+         style="stop-color:#a1a9b2;stop-opacity:1;" />
     </linearGradient>
     <radialGradient
        inkscape:collect="always"
@@ -449,11 +449,11 @@
       <stop
          id="stop4515-8"
          offset="0"
-         style="stop-color:#f4f7f8;stop-opacity:1;" />
+         style="stop-color:#f8fafc;stop-opacity:1;" />
       <stop
          id="stop4517-6"
          offset="1"
-         style="stop-color:#a3acb1;stop-opacity:1;" />
+         style="stop-color:#a1a9b2;stop-opacity:1;" />
     </linearGradient>
     <radialGradient
        inkscape:collect="always"
@@ -471,11 +471,11 @@
       <stop
          id="stop4515-8-7"
          offset="0"
-         style="stop-color:#f4f7f8;stop-opacity:1;" />
+         style="stop-color:#f8fafc;stop-opacity:1;" />
       <stop
          id="stop4517-6-5"
          offset="1"
-         style="stop-color:#a3acb1;stop-opacity:1;" />
+         style="stop-color:#a1a9b2;stop-opacity:1;" />
     </linearGradient>
     <radialGradient
        inkscape:collect="always"
@@ -493,11 +493,11 @@
       <stop
          id="stop4515-8-6"
          offset="0"
-         style="stop-color:#f4f7f8;stop-opacity:1;" />
+         style="stop-color:#f8fafc;stop-opacity:1;" />
       <stop
          id="stop4517-6-6"
          offset="1"
-         style="stop-color:#a3acb1;stop-opacity:1;" />
+         style="stop-color:#a1a9b2;stop-opacity:1;" />
     </linearGradient>
     <radialGradient
        inkscape:collect="always"
@@ -523,11 +523,11 @@
     <linearGradient
        id="linearGradient4031">
       <stop
-         style="stop-color:#d1d7d9;stop-opacity:1"
+         style="stop-color:#dbdfe4;stop-opacity:1"
          offset="0"
          id="stop4033" />
       <stop
-         style="stop-color:#959fa5;stop-opacity:1"
+         style="stop-color:#9099a3;stop-opacity:1"
          offset="1"
          id="stop4035" />
     </linearGradient>
@@ -604,7 +604,7 @@
      inkscape:label="Layer 1"
      id="layer1">
     <rect
-       style="fill:#637783;fill-opacity:1;stroke:none;stroke-opacity:1"
+       style="fill:#4a6f90;fill-opacity:1;stroke:none;stroke-opacity:1"
        id="rect2127"
        width="60"
        height="60"
@@ -612,7 +612,7 @@
        y="2"
        ry="0" />
     <rect
-       style="fill:#637783;fill-opacity:0;stroke:none;stroke-opacity:1"
+       style="fill:#4a6f90;fill-opacity:0;stroke:none;stroke-opacity:1"
        id="rect2143"
        width="56"
        height="56"
@@ -620,7 +620,7 @@
        y="4" />
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:900;font-stretch:normal;font-size:58.82933426px;line-height:1.25;font-family:'Montserrat Alternates';-inkscape-font-specification:'Montserrat Alternates, Heavy';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:none;fill-opacity:1;stroke:#293b47;stroke-width:4.11590576;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       style="font-style:normal;font-variant:normal;font-weight:900;font-stretch:normal;font-size:58.82933426px;line-height:1.25;font-family:'Montserrat Alternates';-inkscape-font-specification:'Montserrat Alternates, Heavy';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:none;fill-opacity:1;stroke:#16283c;stroke-width:4.11590576;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        x="8.5308275"
        y="53.681446"
        id="text2147"
@@ -629,14 +629,14 @@
          id="tspan2145"
          x="8.5308275"
          y="53.681446"
-         style="font-style:normal;font-variant:normal;font-weight:900;font-stretch:normal;font-size:58.82933426px;font-family:'Montserrat Alternates';-inkscape-font-specification:'Montserrat Alternates, Heavy';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;fill:none;stroke:#293b47;stroke-width:4.11590576;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">C</tspan></text>
+         style="font-style:normal;font-variant:normal;font-weight:900;font-stretch:normal;font-size:58.82933426px;font-family:'Montserrat Alternates';-inkscape-font-specification:'Montserrat Alternates, Heavy';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;fill:none;stroke:#16283c;stroke-width:4.11590576;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">C</tspan></text>
     <path
-       style="fill:none;stroke:#689688;stroke-width:1.92485321;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:none;stroke:#5a9768;stroke-width:1.92485321;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        d="M 8,36 V 62"
        id="path2151"
        inkscape:connector-curvature="0" />
     <path
-       style="fill:#76a695;fill-opacity:1;stroke:#a97e60;stroke-width:1.93787384;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:#6eae78;fill-opacity:1;stroke:#bb7134;stroke-width:1.93787384;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        d="M 2,54.932284 H 30"
        id="path2153"
        inkscape:connector-curvature="0" />

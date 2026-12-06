@@ -27,11 +27,11 @@
     <linearGradient
        id="linearGradient3765">
       <stop
-         style="stop-color:#d1d7d9;stop-opacity:1;"
+         style="stop-color:#dbdfe4;stop-opacity:1;"
          offset="0"
          id="stop3767" />
       <stop
-         style="stop-color:#f4f7f8;stop-opacity:1"
+         style="stop-color:#f8fafc;stop-opacity:1"
          offset="1"
          id="stop3769" />
     </linearGradient>
@@ -72,21 +72,21 @@
        id="layer3-3"
        style="display:inline">
       <path
-         style="fill:url(#linearGradient3771);fill-opacity:1;stroke:#51606a;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1"
+         style="fill:url(#linearGradient3771);fill-opacity:1;stroke:#394859;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1"
          d="m 11,3 v 58.00002 h 42 v -48 L 43,3 Z"
          id="path2991" />
       <path
-         style="fill:none;stroke:#f4f7f8;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         style="fill:none;stroke:#f8fafc;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
          d="M 13,5 V 59.00002 H 51 V 13.81392 L 41.99741,5 Z"
          id="path3763" />
       <path
-         style="fill:#51606a;fill-opacity:0.392157;stroke:#51606a;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1"
+         style="fill:#394859;fill-opacity:0.392157;stroke:#394859;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1"
          d="M 43,3 V 13.00002 H 53 Z"
          id="path2993" />
       <path
          d="M 26.520965,40.101818 15.999969,33.529612 v -2.517639 l 10.520996,-7.40654 v 4.347318 l -6.452045,4.142392 6.452045,3.688632 z M 36.688138,20.999971 31.016583,43.00003 h -3.600657 l 5.671555,-22.000059 z m 0.790897,14.783805 6.452045,-3.688632 -6.452045,-4.142392 v -4.347318 l 10.520996,7.40654 v 2.517639 l -10.520996,6.572206 z"
          id="text1"
-         style="font-weight:800;font-size:25.2764px;font-family:'Open Sans';-inkscape-font-specification:'Open Sans, Ultra-Bold';fill:#51606a;fill-rule:evenodd;stroke-linejoin:round;stroke:none;stroke-width:1;stroke-dasharray:none"
+         style="font-weight:800;font-size:25.2764px;font-family:'Open Sans';-inkscape-font-specification:'Open Sans, Ultra-Bold';fill:#394859;fill-rule:evenodd;stroke-linejoin:round;stroke:none;stroke-width:1;stroke-dasharray:none"
          aria-label="&lt;/&gt;" />
     </g>
   </g>

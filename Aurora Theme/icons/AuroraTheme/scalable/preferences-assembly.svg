@@ -40,11 +40,11 @@
     <linearGradient
        id="linearGradient4383">
       <stop
-         stop-color="#6e838e"
+         stop-color="#587d9e"
          offset="0"
          id="stop2" />
       <stop
-         stop-color="#8fa3ad"
+         stop-color="#80a5c3"
          offset="1"
          id="stop4" />
     </linearGradient>
@@ -66,11 +66,11 @@
        gradientTransform="translate(1.2856,1.4142)"
        gradientUnits="userSpaceOnUse">
       <stop
-         stop-color="#48848a"
+         stop-color="#2d8788"
          offset="0"
          id="stop8" />
       <stop
-         stop-color="#518e93"
+         stop-color="#379593"
          offset="1"
          id="stop10" />
     </linearGradient>
@@ -92,11 +92,11 @@
        gradientTransform="translate(-1.2435,-2.5881)"
        gradientUnits="userSpaceOnUse">
       <stop
-         stop-color="#48848a"
+         stop-color="#2d8788"
          offset="0"
          id="stop14" />
       <stop
-         stop-color="#67a6a9"
+         stop-color="#51b5ae"
          offset="1"
          id="stop16" />
     </linearGradient>
@@ -121,11 +121,11 @@
     <linearGradient
        id="linearGradient3774">
       <stop
-         stop-color="#548075"
+         stop-color="#3c7552"
          offset="0"
          id="stop21" />
       <stop
-         stop-color="#6c9b8c"
+         stop-color="#609e6d"
          offset="1"
          id="stop23" />
     </linearGradient>
@@ -188,28 +188,28 @@
     <path
        d="M 9,49 V 35 l 28,10 v 14 z"
        id="path30"
-       style="fill:url(#linearGradient69056);stroke:#265e69;stroke-linejoin:round"
+       style="fill:url(#linearGradient69056);stroke:#05565f;stroke-linejoin:round"
        inkscape:connector-curvature="0" />
     <path
        d="M 37,59 V 45 L 55,28 v 13 z"
        id="path32"
-       style="fill:url(#linearGradient4399);stroke:#265e69;stroke-linejoin:round"
+       style="fill:url(#linearGradient4399);stroke:#05565f;stroke-linejoin:round"
        inkscape:connector-curvature="0" />
     <path
        d="M 11.008,47.606 11,37.9997 l 24,8 0.0081,10.185 z"
        id="path34"
        inkscape:connector-curvature="0"
-       style="fill:none;stroke:#67a6a9" />
+       style="fill:none;stroke:#51b5ae" />
     <path
        d="M 39.005,54.168 39,45.9998 l 14,-13 0.0021,7.1768 z"
        id="path36"
        inkscape:connector-curvature="0"
-       style="fill:none;stroke:#518e93" />
+       style="fill:none;stroke:#379593" />
     <path
        d="M 23,40 42,23 55,28 37,45 Z"
        id="path38"
        inkscape:connector-curvature="0"
-       style="fill:#67a6a9;stroke:#265e69;stroke-linejoin:round" />
+       style="fill:#51b5ae;stroke:#05565f;stroke-linejoin:round" />
   </g>
   <g
      id="g943"
@@ -217,35 +217,35 @@
     <path
        d="m 91,33.5 -0.02739,-14.214 12.967,4.3352 v 14.5 z"
        id="path54"
-       style="fill:url(#linearGradient69709);stroke:#384e5c;stroke-width:2;stroke-linejoin:round"
+       style="fill:url(#linearGradient69709);stroke:#173c61;stroke-width:2;stroke-linejoin:round"
        inkscape:connector-curvature="0" />
     <path
        d="m 92.927,32.029 0.04731,-10.141 8.9272,3.29 0.0781,10.042 z"
        id="path56"
        inkscape:connector-curvature="0"
-       style="fill:none;stroke:#8fa3ad;stroke-width:2" />
+       style="fill:none;stroke:#80a5c3;stroke-width:2" />
     <path
        d="m 103.94,38.121 v -14.5 l 11,-9 L 115,28 Z"
        id="path58"
-       style="fill:url(#linearGradient69717);stroke:#384e5c;stroke-width:2;stroke-linejoin:round"
+       style="fill:url(#linearGradient69717);stroke:#173c61;stroke-width:2;stroke-linejoin:round"
        inkscape:connector-curvature="0" />
     <path
        d="m 105.94,33.621 v -9 l 7,-6 -0.0122,8.5816 z"
        id="path60"
        inkscape:connector-curvature="0"
-       style="fill:none;stroke:#8fa3ad;stroke-width:2" />
+       style="fill:none;stroke:#80a5c3;stroke-width:2" />
     <path
        d="M 90.973,19.286 102,9.9998 l 12.94,4.6214 -11,9 z"
        id="path62"
        inkscape:connector-curvature="0"
-       style="fill:#8fa3ad;stroke:#384e5c;stroke-width:2;stroke-linejoin:round" />
+       style="fill:#80a5c3;stroke:#173c61;stroke-width:2;stroke-linejoin:round" />
   </g>
   <g
      display="none"
-     fill="#b08464"
+     fill="#c3793a"
      fill-rule="evenodd"
      opacity=".588"
-     stroke="#b08464"
+     stroke="#c3793a"
      stroke-width="1px"
      id="g94">
     <path
@@ -295,7 +295,7 @@
      id="g963"
      transform="translate(40)">
     <g
-       style="stroke:#3c665f;stroke-width:2;stroke-linejoin:round"
+       style="stroke:#194d37;stroke-width:2;stroke-linejoin:round"
        transform="translate(-40)"
        id="g48">
       <path
@@ -304,7 +304,7 @@
          id="path42"
          d="M 9,35 V 21 l 14,5 v 14 z" />
       <path
-         style="fill:#6c9b8c"
+         style="fill:#609e6d"
          inkscape:connector-curvature="0"
          id="path44"
          d="M 9,21 28.585,5.209 42,10.0001 l -19,16 z" />
@@ -316,28 +316,28 @@
     </g>
     <path
        inkscape:connector-curvature="0"
-       style="fill:url(#linearGradient920);fill-opacity:1;stroke:#3c665f;stroke-width:2;stroke-linejoin:round"
+       style="fill:url(#linearGradient920);fill-opacity:1;stroke:#194d37;stroke-width:2;stroke-linejoin:round"
        id="path912"
        d="M -31,35 V 21 l 14,5 v 14 z" />
     <path
-       style="fill:#67a6a9;fill-opacity:1;stroke:#3c665f;stroke-width:2;stroke-linejoin:round;stroke-opacity:1"
+       style="fill:#51b5ae;fill-opacity:1;stroke:#194d37;stroke-width:2;stroke-linejoin:round;stroke-opacity:1"
        inkscape:connector-curvature="0"
        id="path914"
        d="M -31,21 -11.415,5.209 2,10.0001 l -19,16 z" />
     <path
        inkscape:connector-curvature="0"
-       style="fill:url(#linearGradient922);fill-opacity:1;stroke:#3c665f;stroke-width:2;stroke-linejoin:round"
+       style="fill:url(#linearGradient922);fill-opacity:1;stroke:#194d37;stroke-width:2;stroke-linejoin:round"
        id="path916"
        d="M -17,40 V 26 l 7.9726,-6.7138 0.02739,13.714 z" />
     <path
        d="m -15,36 v -9 l 4,-3.5 v 9 z"
        id="path50"
        inkscape:connector-curvature="0"
-       style="fill:none;stroke:#67a6a9;stroke-width:2;stroke-opacity:1" />
+       style="fill:none;stroke:#51b5ae;stroke-width:2;stroke-opacity:1" />
     <path
        d="m -29.049,33.746 0.08695,-9.9796 9.9568,3.5229 -0.02105,9.9613 z"
        id="path52"
        inkscape:connector-curvature="0"
-       style="fill:none;stroke:#67a6a9;stroke-width:2;stroke-opacity:1" />
+       style="fill:none;stroke:#51b5ae;stroke-width:2;stroke-opacity:1" />
   </g>
 </svg>

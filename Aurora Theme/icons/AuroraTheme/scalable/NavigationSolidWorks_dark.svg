@@ -50,27 +50,27 @@
   <g
      id="layer1"
      transform="translate(0 -988.36)"
-     stroke="#ccd2d5"
+     stroke="#d5dadf"
      stroke-width="6"
      fill="none"
-     style="stroke:#51606a;stroke-opacity:1">
+     style="stroke:#394859;stroke-opacity:1">
     <path
        id="path4144"
        d="m16 1028.4v-20c0-8 4-12 16-12s16 4 16 12v20c0 8-4 17-16 17s-16-9-16-17z"
-       style="stroke:#51606a;stroke-opacity:1" />
+       style="stroke:#394859;stroke-opacity:1" />
     <path
        id="path4209"
        d="m32 1004.4v12"
-       style="stroke:#51606a;stroke-opacity:1" />
+       style="stroke:#394859;stroke-opacity:1" />
   </g>
   <text
      xml:space="preserve"
-     style="fill:#ccd2d5;stroke:#51606a;stroke-width:1.249;stroke-dasharray:none;stroke-opacity:1"
+     style="fill:#d5dadf;stroke:#394859;stroke-width:1.249;stroke-dasharray:none;stroke-opacity:1"
      x="22.540596"
      y="42.368313"
      id="text1"><tspan
        x="22.540596"
        y="42.368313"
        id="tspan2"
-       style="stroke:#51606a;stroke-opacity:1">SW</tspan></text>
+       style="stroke:#394859;stroke-opacity:1">SW</tspan></text>
 </svg>

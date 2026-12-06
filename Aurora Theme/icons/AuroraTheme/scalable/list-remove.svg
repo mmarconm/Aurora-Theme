@@ -17,11 +17,11 @@
     <linearGradient
        id="linearGradient3793">
       <stop
-         style="stop-color:#566b77;stop-opacity:1;"
+         style="stop-color:#3b6082;stop-opacity:1;"
          offset="0"
          id="stop3795" />
       <stop
-         style="stop-color:#7a8e9a;stop-opacity:1;"
+         style="stop-color:#668baa;stop-opacity:1;"
          offset="1"
          id="stop3797" />
     </linearGradient>
@@ -45,11 +45,11 @@
     <linearGradient
        id="linearGradient3793-2">
       <stop
-         style="stop-color:#566b77;stop-opacity:1;"
+         style="stop-color:#3b6082;stop-opacity:1;"
          offset="0"
          id="stop3795-6" />
       <stop
-         style="stop-color:#7a8e9a;stop-opacity:1;"
+         style="stop-color:#668baa;stop-opacity:1;"
          offset="1"
          id="stop3797-0" />
     </linearGradient>
@@ -66,11 +66,11 @@
     <linearGradient
        id="linearGradient2091">
       <stop
-         style="stop-color:#293b47;stop-opacity:1;"
+         style="stop-color:#16283c;stop-opacity:1;"
          offset="0"
          id="stop2093" />
       <stop
-         style="stop-color:#293b47;stop-opacity:0;"
+         style="stop-color:#16283c;stop-opacity:0;"
          offset="1"
          id="stop2095" />
     </linearGradient>
@@ -86,11 +86,11 @@
     <linearGradient
        id="linearGradient3057">
       <stop
-         style="stop-color:#b08464;stop-opacity:1"
+         style="stop-color:#c3793a;stop-opacity:1"
          offset="0.0000000"
          id="stop3059" />
       <stop
-         style="stop-color:#91694e;stop-opacity:1"
+         style="stop-color:#9f531f;stop-opacity:1"
          offset="1.0000000"
          id="stop3061" />
     </linearGradient>
@@ -139,11 +139,11 @@
       <path
          id="text1314"
          d="m 40.406357,21.901733 0,0 19.103676,0 0,-12.8896209 -19.103676,0 0,0 -13.372574,0 1e-6,0 -19.1036765,0 -1e-6,12.8896209 19.1036765,0 -1e-6,0 z"
-         style="font-size:59.90107727000000182px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:#b08464;stroke:#704c37;stroke-width:1.87555384999999997;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1;font-family:Bitstream Vera Sans" />
+         style="font-size:59.90107727000000182px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:#c3793a;stroke:#7a2a02;stroke-width:1.87555384999999997;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1;font-family:Bitstream Vera Sans" />
       <path
          id="path7076"
          d="m 38.495989,20.060359 0,0 19.103676,0 0,-9.206872 -19.103676,0 0,0 -9.551838,0 4e-6,0 -19.1036768,0 -4e-6,9.206872 19.1036768,0 1.3e-5,0 9.551838,0 z"
-         style="font-size:59.90107727000000182px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:url(#linearGradient3053);fill-opacity:1;stroke:#b08464;stroke-width:1.87555384999999997;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans" />
+         style="font-size:59.90107727000000182px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:url(#linearGradient3053);fill-opacity:1;stroke:#c3793a;stroke-width:1.87555384999999997;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-family:Bitstream Vera Sans" />
     </g>
   </g>
 </svg>

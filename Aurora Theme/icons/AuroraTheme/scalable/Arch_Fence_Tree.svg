@@ -21,22 +21,22 @@
     <linearGradient
        id="linearGradient3794">
       <stop
-         style="stop-color:#d1d7d9;stop-opacity:1"
+         style="stop-color:#dbdfe4;stop-opacity:1"
          offset="0"
          id="stop3796" />
       <stop
-         style="stop-color:#f4f7f8;stop-opacity:1"
+         style="stop-color:#f8fafc;stop-opacity:1"
          offset="1"
          id="stop3798" />
     </linearGradient>
     <linearGradient
        id="linearGradient3794-8">
       <stop
-         style="stop-color:#569298;stop-opacity:1;"
+         style="stop-color:#3d9b99;stop-opacity:1;"
          offset="0"
          id="stop3796-5" />
       <stop
-         style="stop-color:#569298;stop-opacity:1;"
+         style="stop-color:#3d9b99;stop-opacity:1;"
          offset="1"
          id="stop3798-8" />
     </linearGradient>
@@ -53,11 +53,11 @@
     <linearGradient
        id="linearGradient3794-1">
       <stop
-         style="stop-color:#569298;stop-opacity:1;"
+         style="stop-color:#3d9b99;stop-opacity:1;"
          offset="0"
          id="stop3796-2" />
       <stop
-         style="stop-color:#569298;stop-opacity:1;"
+         style="stop-color:#3d9b99;stop-opacity:1;"
          offset="1"
          id="stop3798-2" />
     </linearGradient>
@@ -149,12 +149,12 @@
          inkscape:connector-curvature="0"
          id="path931-5"
          d="M 3,55 H 61 V 47 H 3 Z"
-         style="fill:#bdc4c8;fill-rule:evenodd;stroke:#51606a;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+         style="fill:#c2c8ce;fill-rule:evenodd;stroke:#394859;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
       <path
          inkscape:connector-curvature="0"
          id="path933-8"
          d="m 5,49 v 4 h 54 v -4 z"
-         style="fill:none;fill-rule:evenodd;stroke:#e6eaec;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+         style="fill:none;fill-rule:evenodd;stroke:#f6f8fa;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
     </g>
     <g
        id="g937"
@@ -164,12 +164,12 @@
          inkscape:connector-curvature="0"
          id="path931"
          d="M 3,55 H 61 V 47 H 3 Z"
-         style="fill:#bdc4c8;fill-rule:evenodd;stroke:#51606a;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+         style="fill:#c2c8ce;fill-rule:evenodd;stroke:#394859;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
       <path
          inkscape:connector-curvature="0"
          id="path933"
          d="m 5,49 v 4 h 54 v -4 z"
-         style="fill:none;fill-rule:evenodd;stroke:#e6eaec;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+         style="fill:none;fill-rule:evenodd;stroke:#f6f8fa;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
     </g>
     <g
        id="g887"
@@ -179,13 +179,13 @@
          inkscape:connector-curvature="0"
          id="path881"
          d="M 3,61 V 27 l 5,-6 5,6 v 34 z"
-         style="fill:#bdc4c8;fill-rule:evenodd;stroke:#51606a;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+         style="fill:#c2c8ce;fill-rule:evenodd;stroke:#394859;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
       <path
          sodipodi:nodetypes="cccccc"
          inkscape:connector-curvature="0"
          id="path883"
          d="M 5,59 V 28 l 3,-4 3,4 v 31 z"
-         style="fill:none;fill-rule:evenodd;stroke:#e6eaec;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+         style="fill:none;fill-rule:evenodd;stroke:#f6f8fa;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
     </g>
     <g
        transform="translate(46)"
@@ -195,13 +195,13 @@
          inkscape:connector-curvature="0"
          id="path881-4"
          d="M 3,61 V 27 l 5,-6 5,6 v 34 z"
-         style="fill:#bdc4c8;fill-rule:evenodd;stroke:#51606a;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+         style="fill:#c2c8ce;fill-rule:evenodd;stroke:#394859;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
       <path
          sodipodi:nodetypes="cccccc"
          inkscape:connector-curvature="0"
          id="path883-5"
          d="M 5,59 V 28 l 3,-4 3,4 v 31 z"
-         style="fill:none;fill-rule:evenodd;stroke:#e6eaec;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+         style="fill:none;fill-rule:evenodd;stroke:#f6f8fa;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
     </g>
     <g
        transform="translate(24)"
@@ -211,13 +211,13 @@
          inkscape:connector-curvature="0"
          id="path881-4-4"
          d="M 3,61 V 27 l 5,-6 5,6 v 34 z"
-         style="fill:#bdc4c8;fill-rule:evenodd;stroke:#51606a;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+         style="fill:#c2c8ce;fill-rule:evenodd;stroke:#394859;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
       <path
          sodipodi:nodetypes="cccccc"
          inkscape:connector-curvature="0"
          id="path883-5-8"
          d="M 5,59 V 28 l 3,-4 3,4 v 31 z"
-         style="fill:none;fill-rule:evenodd;stroke:#e6eaec;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+         style="fill:none;fill-rule:evenodd;stroke:#f6f8fa;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
     </g>
   </g>
 </svg>

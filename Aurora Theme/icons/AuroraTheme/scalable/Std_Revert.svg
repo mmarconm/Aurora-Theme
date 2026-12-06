@@ -17,11 +17,11 @@
     <linearGradient
        id="linearGradient893">
       <stop
-         style="stop-color:#4a868c;stop-opacity:1;"
+         style="stop-color:#2f8a8a;stop-opacity:1;"
          offset="0"
          id="stop889" />
       <stop
-         style="stop-color:#63a1a5;stop-opacity:1"
+         style="stop-color:#4cafa9;stop-opacity:1"
          offset="1"
          id="stop891" />
     </linearGradient>
@@ -30,22 +30,22 @@
       <stop
          id="stop4389"
          offset="0"
-         style="stop-color:#9cafb8;stop-opacity:1;" />
+         style="stop-color:#8fb4d1;stop-opacity:1;" />
       <stop
          id="stop4391"
          offset="1"
-         style="stop-color:#596e7b;stop-opacity:1;" />
+         style="stop-color:#3e6385;stop-opacity:1;" />
     </linearGradient>
     <linearGradient
        id="linearGradient6321">
       <stop
          id="stop6323"
          offset="0"
-         style="stop-color:#9cafb8;stop-opacity:1;" />
+         style="stop-color:#8fb4d1;stop-opacity:1;" />
       <stop
          id="stop6325"
          offset="1"
-         style="stop-color:#596e7b;stop-opacity:1;" />
+         style="stop-color:#3e6385;stop-opacity:1;" />
     </linearGradient>
     <radialGradient
        gradientTransform="translate(-0.23443224,0.23443198)"
@@ -60,22 +60,22 @@
     <linearGradient
        id="linearGradient3377">
       <stop
-         style="stop-color:#5f9da1;stop-opacity:1;"
+         style="stop-color:#48a9a4;stop-opacity:1;"
          offset="0"
          id="stop3379" />
       <stop
-         style="stop-color:#569298;stop-opacity:1;"
+         style="stop-color:#3d9b99;stop-opacity:1;"
          offset="1"
          id="stop3381" />
     </linearGradient>
     <linearGradient
        id="linearGradient3377-3">
       <stop
-         style="stop-color:#5f9da1;stop-opacity:1;"
+         style="stop-color:#48a9a4;stop-opacity:1;"
          offset="0"
          id="stop3379-8" />
       <stop
-         style="stop-color:#569298;stop-opacity:1;"
+         style="stop-color:#3d9b99;stop-opacity:1;"
          offset="1"
          id="stop3381-3" />
     </linearGradient>
@@ -92,11 +92,11 @@
     <linearGradient
        id="linearGradient3036">
       <stop
-         style="stop-color:#b08464;stop-opacity:1"
+         style="stop-color:#c3793a;stop-opacity:1"
          offset="0"
          id="stop3038" />
       <stop
-         style="stop-color:#91694e;stop-opacity:1"
+         style="stop-color:#9f531f;stop-opacity:1"
          offset="1"
          id="stop3040" />
     </linearGradient>
@@ -112,11 +112,11 @@
     <linearGradient
        id="linearGradient1189">
       <stop
-         style="stop-color:#5f7480;stop-opacity:1"
+         style="stop-color:#466b8d;stop-opacity:1"
          offset="0"
          id="stop1185" />
       <stop
-         style="stop-color:#8fa3ad;stop-opacity:1"
+         style="stop-color:#80a5c3;stop-opacity:1"
          offset="1"
          id="stop1187" />
     </linearGradient>
@@ -183,7 +183,7 @@
          height="52.257381"
          width="52.257381"
          id="rect864"
-         style="fill:url(#linearGradient895);fill-opacity:1;fill-rule:evenodd;stroke:#91694e;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" />
+         style="fill:url(#linearGradient895);fill-opacity:1;fill-rule:evenodd;stroke:#9f531f;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" />
       <rect
          ry="0"
          y="7.8498826"
@@ -191,11 +191,11 @@
          height="48.219013"
          width="48.288162"
          id="rect870"
-         style="fill:none;fill-rule:evenodd;stroke:#63a1a5;stroke-width:2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none" />
+         style="fill:none;fill-rule:evenodd;stroke:#4cafa9;stroke-width:2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none" />
       <path
          id="path1582"
          d="m 31.432959,11.487345 -17.91067,15.93964 18.082065,17.310789 -0.0952,-11.170907 c 9.233022,0.72473 20.082553,4.988074 9.007688,18.626545 C 56.887517,43.71651 51.179714,21.998604 31.475809,21.942377 Z"
-         style="fill:#f4f7f8;stroke:#91694e;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+         style="fill:#f8fafc;stroke:#9f531f;stroke-width:2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
     </g>
   </g>
 </svg>

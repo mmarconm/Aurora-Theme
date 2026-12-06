@@ -19,33 +19,33 @@
       <stop
          id="stop3255"
          offset="0"
-         style="stop-color:#a4b6bf;stop-opacity:1;" />
+         style="stop-color:#98bdd9;stop-opacity:1;" />
       <stop
          id="stop3257"
          offset="1"
-         style="stop-color:#5c717d;stop-opacity:1;" />
+         style="stop-color:#426789;stop-opacity:1;" />
     </linearGradient>
     <linearGradient
        id="linearGradient6816">
       <stop
          id="stop6818"
          offset="0"
-         style="stop-color:#293b47;stop-opacity:1;" />
+         style="stop-color:#16283c;stop-opacity:1;" />
       <stop
          id="stop6820"
          offset="1"
-         style="stop-color:#293b47;stop-opacity:0;" />
+         style="stop-color:#16283c;stop-opacity:0;" />
     </linearGradient>
     <linearGradient
        id="linearGradient6781">
       <stop
          id="stop6783"
          offset="0"
-         style="stop-color:#f4f7f8;stop-opacity:1;" />
+         style="stop-color:#f8fafc;stop-opacity:1;" />
       <stop
          id="stop6785"
          offset="1"
-         style="stop-color:#6e838e;stop-opacity:0;" />
+         style="stop-color:#587d9e;stop-opacity:0;" />
     </linearGradient>
     <radialGradient
        gradientUnits="userSpaceOnUse"
@@ -122,21 +122,21 @@
        transform="matrix(-1,0,0,0.99363058,4,0.0382165)"
        id="g3913-7" />
     <rect
-       style="fill:#293b47;fill-rule:evenodd;stroke:#293b47;stroke-width:3.86437;stroke-linecap:round;stroke-linejoin:round"
+       style="fill:#16283c;fill-rule:evenodd;stroke:#16283c;stroke-width:3.86437;stroke-linecap:round;stroke-linejoin:round"
        id="rect848"
        width="42"
        height="56"
        x="11"
        y="4" />
     <rect
-       style="fill:none;fill-rule:evenodd;stroke:#9b7356;stroke-width:2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none"
+       style="fill:none;fill-rule:evenodd;stroke:#ab6029;stroke-width:2;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none"
        id="rect890"
        width="40"
        height="53.97327"
        x="12"
        y="5.0267296" />
     <rect
-       style="fill:#9b7356;fill-rule:evenodd;stroke:#9b7356;stroke-width:3.96136;stroke-linecap:round;stroke-linejoin:miter"
+       style="fill:#ab6029;fill-rule:evenodd;stroke:#ab6029;stroke-width:3.96136;stroke-linecap:round;stroke-linejoin:miter"
        id="rect850"
        width="17"
        height="24"
@@ -148,6 +148,6 @@
        height="24"
        width="17"
        id="rect850-1"
-       style="fill:#9b7356;fill-rule:evenodd;stroke:#9b7356;stroke-width:3.96136;stroke-linecap:round;stroke-linejoin:miter" />
+       style="fill:#ab6029;fill-rule:evenodd;stroke:#ab6029;stroke-width:3.96136;stroke-linecap:round;stroke-linejoin:miter" />
   </g>
 </svg>
