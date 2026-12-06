@@ -35,6 +35,31 @@ def initialize_aurora_theme():
         if icon is not None and action.icon().cacheKey() != icon.cacheKey():
             action.setIcon(icon)
 
+    def fill_submenu_icons(menu, visited):
+        if menu in visited:
+            return
+        visited.add(menu)
+        for entry in menu.actions():
+            submenu = entry.menu()
+            if submenu is None:
+                continue
+            fill_submenu_icons(submenu, visited)
+            if not entry.icon().isNull():
+                continue
+            for child in submenu.actions():
+                if child.isVisible() and not child.isSeparator() and not child.icon().isNull():
+                    entry.setIcon(child.icon())
+                    break
+
+    def refresh_opening_menu(menu):
+        if is_theme_active():
+            fill_submenu_icons(menu, set())
+
+    inspection_icons = {
+        "Materials_InspectAppearance": "inspect_pipette",
+        "Materials_InspectMaterial": "Material",
+    }
+
     def update_workbench_tabs(actions, window):
         # FreeCAD copies the activation action's icon when constructing each tab.
         workbenches = Gui.listWorkbenches()
@@ -96,12 +121,21 @@ def initialize_aurora_theme():
             if name == "Std_Workbench":
                 update_workbench_tabs(actions, window)
             elif len(actions) == 1:
-                apply_icon(actions[0], load_icon(Path(resource).stem) or load_icon(name))
+                icon = load_icon(Path(resource).stem) or load_icon(name)
+                if icon is None and actions[0].icon().isNull():
+                    icon = load_icon(inspection_icons.get(name))
+                apply_icon(actions[0], icon)
             elif actions:
                 # Each child can represent a different operation or a separator.
                 for child in actions:
                     apply_icon(child, load_icon(child.objectName()) or load_icon(child.whatsThis()))
                 groups[name] = actions
+
+        for entry in window.menuBar().actions():
+            menu = entry.menu()
+            if menu is not None and not menu.property("auroraMenuIconsConnected"):
+                menu.aboutToShow.connect(lambda menu=menu: refresh_opening_menu(menu))
+                menu.setProperty("auroraMenuIconsConnected", True)
 
         # Split buttons have a separate parent action and remember the last tool.
         for toolbar in window.findChildren(QtWidgets.QToolBar):
