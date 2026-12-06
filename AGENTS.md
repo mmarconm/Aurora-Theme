@@ -4,7 +4,7 @@ Aurora Theme is Marcelo Marcon’s FreeCAD UI theme. The target installation is 
 
 ## Design and entry points
 
-- Light panels and inputs, graphite viewport (#343D49), compact Model/Tasks tabs, 24 px command icons, teal and copper modeling accents. Keep focus and disabled states distinguishable. The user prefers native UI adjustments when a simple drag or preference suffices.
+- Light panels and inputs, graphite viewport (#343D49), compact Model/Tasks tabs, 20 px command icons, teal and copper modeling accents. Keep focus and disabled states distinguishable. The user prefers native UI adjustments when a simple drag or preference suffices.
 - Install this repository as Mod/Aurora-Theme. The root package.xml registers the native preference pack. The display name and pack directory are both Aurora Theme. The Qt icon theme ID is AuroraTheme.
 - InitGui.py and Aurora Theme/post.FCMacro both dispatch to Aurora Theme/startup.py. The latter establishes the Qt icon search path, applies command icons after workbench activation and starts sidebar.py. Keep these entry points consistent when renaming or packaging.
 - Aurora Theme/Aurora-Theme.qss controls widgets. Aurora Theme/Aurora Theme.cfg sets the viewport and other preferences. The icon catalog is in Aurora Theme/icons/AuroraTheme/scalable. The native ZIP must have Aurora-Theme/package.xml exactly one directory below its root.
@@ -19,6 +19,8 @@ Aurora Theme is Marcelo Marcon’s FreeCAD UI theme. The target installation is 
 - Version 1.2.0 increases color separation across the SVG catalog. Graphite outlines, blue faces, teal, amber and green details use a wider lightness range for the 24 px toolbar. Toolbar boundaries are visible in both orientations. Part gets additional separators inside Solids, Part Tools and Boolean Tools. Part Design already separates additive, subtractive and Boolean features.
 
 ## Verification and next steps
+
+Version 1.2.4 sets the native General/ToolbarIconSize preference to 20 when the pack is applied. The menu strip uses graphite with light text. Menu items, workbench tabs and horizontal toolbars use less vertical padding. The desktop continues to manage window decorations. Compare the Draft and Spreadsheet layouts on Fedora after reapplying the pack.
 
 Version 1.2.3 supplies a right-pointing submenu chevron through the auroraui Qt search path. In Part Design, additive operations use teal accents and subtractive operations use copper accents. The horizontal divider between the model tree and properties has a thin visible line, a five-pixel drag target in the compact sidebar and a stronger hover color. Marcelo will check these changes on Fedora.
 

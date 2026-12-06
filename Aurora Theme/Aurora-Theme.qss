@@ -2726,8 +2726,17 @@ QMainWindow, QDockWidget, QMenuBar, QStatusBar {
     background: #f2f4f7;
     color: #253247;
 }
-QMenuBar::item { background: transparent; padding: 4px 8px; }
-QMenuBar::item:selected, QMenu::item:selected {
+QMenuBar {
+    background: #343d49;
+    color: #f1f5fa;
+}
+QMenuBar::item { background: transparent; color: #f1f5fa; padding: 2px 7px; }
+QMenuBar::item:selected, QMenuBar::item:pressed {
+    background: #465966;
+    color: white;
+}
+QMenuBar::item:disabled { color: #a8b4c1; }
+QMenu::item:selected {
     background: #dbeaff;
     color: #153e6e;
 }
@@ -2744,7 +2753,7 @@ QToolBar QToolButton {
     color: #253247;
     border: 1px solid transparent;
     border-radius: 3px;
-    padding: 3px;
+    padding: 2px;
 }
 QToolBar QToolButton:hover { background: #e8eff8; border-color: #c4d6ef; }
 QToolBar QToolButton:checked, QToolBar QToolButton:pressed {
@@ -2844,7 +2853,7 @@ QToolBar QTabBar::tab:top:!selected:hover, QToolBar QTabBar::tab:bottom:!selecte
     border: none;
     border-radius: 5px;
     margin: 1px;
-    padding: 3px 8px;
+    padding: 2px 7px;
     min-width: 0px;
     background: transparent;
     color: #35445a;
@@ -2985,6 +2994,7 @@ QComboBox[validationState="error"], QLineEdit[validationState="error"] { border-
 /* Define native toolbar groups without consuming another row of the viewport. */
 QMainWindow > QToolBar:horizontal {
     border-right: 1px solid #aebdcb;
+    padding: 1px 2px;
 }
 QMainWindow > QToolBar:vertical {
     border-bottom: 1px solid #aebdcb;
