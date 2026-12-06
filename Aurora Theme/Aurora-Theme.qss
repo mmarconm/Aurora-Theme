@@ -619,10 +619,10 @@ QMenu::indicator:exclusive:checked:disabled {
 }
 
 QMenu::right-arrow {
-  margin: 5px;
-  padding-left: 12px;
-  image:url(qss:@IconsLocationFolderName/arrow-right-@StylesheetIconsColor.svg);
-  height: 8px;
+  margin: 0 5px;
+  padding: 0;
+  image: url(auroraui:submenu-arrow.svg);
+  height: 12px;
   width: 8px;
   background-color: transparent;
 }
@@ -2924,13 +2924,15 @@ QDockWidget QTreeView::item:selected {
     color: #173f58;
 }
 QDockWidget[windowTitle="Model"] QSplitter::handle:vertical {
-    background: #e1e5e9;
+    background: #c3cfd7;
+    border-top: 2px solid #f6f7f9;
+    border-bottom: 2px solid #f6f7f9;
     margin: 0;
     height: 1px;
 }
 QDockWidget[windowTitle="Model"] QSplitter::handle:vertical:hover {
     image: none;
-    background: #a8bcc8;
+    background: #216c89;
 }
 QToolBar QTabBar::tab:top:selected, QToolBar QTabBar::tab:bottom:selected {
     color: white;

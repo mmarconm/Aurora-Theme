@@ -20,6 +20,8 @@ Aurora Theme is Marcelo Marcon’s FreeCAD UI theme. The target installation is 
 
 ## Verification and next steps
 
+Version 1.2.3 supplies a right-pointing submenu chevron through the auroraui Qt search path. In Part Design, additive operations use teal accents and subtractive operations use copper accents. The horizontal divider between the model tree and properties has a thin visible line, a five-pixel drag target in the compact sidebar and a stronger hover color. Marcelo will check these changes on Fedora.
+
 Version 1.2.2 fills empty submenu headers from a visible child command when a menu opens. The Part Design screenshot showed icons inside Additive Primitive and empty category headers. The Materials_InspectAppearance and Materials_InspectMaterial commands have dedicated catalog fallbacks. Fedora verification is pending for these entries and for menus rebuilt after switching workbenches.
 
 Version 1.2.1 bundles Inter for menus, workbench tabs, panels and dialog controls. Startup registers it with Qt for the FreeCAD session. Compact controls retain their 12 px size. Marcelo will review readability and tab widths on Fedora.

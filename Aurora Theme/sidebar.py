@@ -65,13 +65,15 @@ def toggle_compact_sidebar():
             width = splitter.handleWidth()
             apply_style(splitter, """
                 QSplitter::handle:vertical {
-                    height: 2px; margin: 0; padding: 0; border: none;
-                    image: none; background: #f6f7f9;
+                    height: 1px; margin: 0; padding: 0; border: none;
+                    border-top: 2px solid #f6f7f9;
+                    border-bottom: 2px solid #f6f7f9;
+                    image: none; background: #c3cfd7;
                 }
-                QSplitter::handle:vertical:hover { background: #adbfcc; }
+                QSplitter::handle:vertical:hover { background: #216c89; }
             """)
             restore_actions.append(lambda d=splitter, w=width: d.setHandleWidth(w))
-            splitter.setHandleWidth(2)
+            splitter.setHandleWidth(5)
 
     titles = {name(model_dock.windowTitle()), name(tasks_dock.windowTitle())}
     for tab_bar in window.findChildren(QtWidgets.QTabBar):
