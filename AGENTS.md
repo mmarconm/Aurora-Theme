@@ -97,3 +97,9 @@ Windows FreeCAD 26.3, isolated offscreen profile. Checked both palettes, Part Bo
 pie_menu.py owns the hold-to-switch overlay, the Pie Menu settings page and the event filter. Use Std_Workbench activation actions for labels and icons, persist internal IDs under AuroraPixel, and keep Qt focus in the active 3D view. Never intercept Tab globally as a shortcut. Check task dialogs, document edits and App.activeDraftCommand before starting and committing a switch. Collapse only the dedicated horizontal Workbench strip and restore height constraints when leaving Pixel.
 
 Isolated Windows FreeCAD 26.3 with simulated Qt keys and cursor positions verified Part Design → Part → Part Design, Tab and F6, repeat release, Escape and center cancellation, Sketcher edit exclusion, a modal dialog, seven favorites, restored defaults and tab height restoration on controller switch. Verify physical key handling, 3D overlay composition on native OpenGL, external commands and Fedora Flatpak manually.
+
+## Pixel Dark 2.3
+
+command_palette.py searches registered command metadata and known lesson IDs for available workbenches. Keep indexing free of workbench activation. Resolve native commands by ID again at dispatch and guard switches during edits or tasks. Keep the QDialog, shortcut and preview lifetime scoped to PixelSettings. Reuse the lesson renderer and optional Surface Offset GIFs without importing the extension. Ctrl+Shift+P belongs to Std_SendToPythonConsole on Windows 26.3.
+
+Windows FreeCAD 26.3 isolated offscreen profile. Verified Ctrl+Alt+P, arrows, Escape, PartDesign to Part with Part_Box, disabled Part_Cut, Std_ViewFitAll with selection, Surface Offset preview, empty results, saved history and favorites, menu-only mode and shortcut cleanup on theme changes. Check desktop shortcuts and extension commands on Fedora manually.

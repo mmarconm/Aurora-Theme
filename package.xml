@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <package format="1" xmlns="https://wiki.freecad.org/Package_Metadata">
-  <name>Aurora Theme</name><version>2.2.0</version>
+  <name>Aurora Theme</name><version>2.3.0</version>
   <description>Light, Pixel Dark and Modern themes for FreeCAD with themed icons and adaptive command groups.</description>
   <author>Marcelo Marcon</author>
   <license file="LICENSE">LGPL-2.1-or-later</license>

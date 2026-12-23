@@ -81,6 +81,15 @@ Close FreeCAD first. For a Git installation on `homolog`, open a terminal in `Mo
 
 Choose **Aurora Pixel Dark** in General preferences and restart FreeCAD. Choose **Aurora Theme** to restore the light design. Keep the theme folders together. Pixel Dark pairs graphite panels with a 20 px pixel-art catalog for the built-in workbenches. Six original hand-drawn icons and the transparent placeholder are preserved. The other 1,567 assets use 1,148 distinct pixel designs built from command-specific symbols, shapes and modifiers. Related commands can share artwork across workbenches. The Original palette shows these designs in color. External workbenches can supply their own icons. Dock placement follows your existing layout.
 
+### Pixel Dark 2.3 — Command Palette
+
+Press **Ctrl+Alt+P** or choose **Aurora → Command Palette…**. Search by tool name, command ID, description or workbench. For example, try `offset`, `Part_Box` or `Part Design Pad`. Use **↑ / ↓** to inspect results and **Enter** or a double-click to run a tool. **Esc** closes the palette without running it.
+
+- **Add favorite** pins a command to **Favorites**. **Recent** remembers the last 15 distinct commands launched from the palette. Both lists are stored in your FreeCAD profile.
+- **Switch + Run** activates the indicated workbench and checks availability again before invoking the command. Switching is blocked during document edits, task dialogs and active Draft operations. If a tool is unavailable after switching, its workbench stays active.
+- Results include registered tools and known command IDs from the preview catalog for installed workbenches. Some extensions appear only after their first activation. Group buttons may be omitted. Available previews use Aurora illustrations or the optional Surface Offset GIFs. Turn off **Animated tooltips** to show still icons.
+- Change the shortcut under **Aurora → Aurora Settings… → Appearance → Command Palette**. Choose **Menu only** to disable the shortcut. If FreeCAD already uses the default shortcut, open the palette through the menu.
+
 ### Pixel Dark 2.2 — Workbench Pie Menu
 
 Open a document, click the idle 3D view to focus it and hold **Tab** with the pointer over the model area. Move toward a workbench and release the key to switch. The mint square marks the active workbench. The center shows the highlighted name. Release in the center or press **Esc** to cancel. Near a window edge the wheel shifts inward to fit. Releasing without moving also cancels.

@@ -309,3 +309,20 @@ Gui--PropertyEditor--PropertyEditor QLineEdit, Gui--PropertyEditor--PropertyEdit
 Gui--PropertyEditor--PropertyEditor QToolButton {
     color: #97e8cf; border: 1px solid #57847b; background: #223835; padding: 1px;
 }
+/* Command Palette */
+QDialog#AuroraPalette { background: #24272b; border: 2px solid #586169; }
+#AuroraPalette QLabel { color: #d6dee3; background: transparent; }
+#AuroraPalette QLabel#AuroraHeading { color: #ecf8f6; font-size: 15px; font-weight: bold; }
+#AuroraPalette QLabel#PaletteCode { color: #91dcc7; font-size: 12px; }
+#AuroraPalette QLabel#PaletteStatus { color: #b4c1c9; }
+#AuroraPalette QLineEdit { padding: 8px; font-size: 14px; background: #191d21; }
+#AuroraPalette QTreeWidget { border: 1px solid #40474d; background: #1e2125; }
+#AuroraPalette QTreeWidget::item { padding: 5px 3px; }
+#AuroraPalette QTreeWidget::item:hover { background: #333941; }
+#AuroraPalette QTreeWidget::item:selected { background: #245550; color: #f4fffc; }
+#AuroraPalette QPushButton { padding: 5px 10px; border: 1px solid #51585f; }
+#AuroraPalette QPushButton:hover { background: #35434a; }
+#AuroraPalette QPushButton:checked, #AuroraPalette QPushButton:default:enabled {
+    background: #79d9bb; color: #172527; border-color: #a4edd5;
+}
+#AuroraPalette QPushButton:focus { border-color: #96f0d6; }

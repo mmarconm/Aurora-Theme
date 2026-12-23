@@ -9,7 +9,9 @@ from PySide import QtCore, QtGui, QtWidgets
 ROOT = Path(__file__).parent
 FONTS = {"Pixelify Sans": "pixelifysans.ttf", "Jersey 10": "jersey10.ttf"}
 PIE = runpy.run_path(str(ROOT / "pie_menu.py"))
-DEFAULTS = {**PIE["DEFAULTS"], "Icon Size": 20, "Typography": "Inter", "Icon Palette": "Steel", "Animated": True}
+PALETTE = runpy.run_path(str(ROOT / "command_palette.py"))
+DEFAULTS = {**PIE["DEFAULTS"], "PaletteShortcut": PALETTE["SHORTCUTS"][0],
+            "Icon Size": 20, "Typography": "Inter", "Icon Palette": "Steel", "Animated": True}
 
 
 class PixelSettings(QtCore.QObject):
@@ -28,8 +30,11 @@ class PixelSettings(QtCore.QObject):
         self.home = runpy.run_path(str(ROOT / "welcome.py"))["StartPage"](self)
         self.menu.addAction("Aurora Start").triggered.connect(self.home.open)
         self.menu.addSeparator()
-        self.tips = runpy.run_path(str(ROOT / "previews.py"))["Previews"](self)
+        previews = runpy.run_path(str(ROOT / "previews.py"))
+        self.tips = previews["Previews"](self)
         self.pie = PIE["PieMenu"](self)
+        self.palette = PALETTE["Palette"](self, previews, PIE["workbenches"])
+        self.menu.addSeparator()
         for family, file in FONTS.items():
             if family not in QtGui.QFontDatabase().families():
                 QtGui.QFontDatabase.addApplicationFont(str(Path(__file__).parent / "fonts" / file))
@@ -105,6 +110,8 @@ class PixelSettings(QtCore.QObject):
                     self.tips.dismiss()
             else:
                 self.prefs.SetString(key.replace(" ", ""), value)
+        if "PaletteShortcut" in changes:
+            self.palette.configure()
         if PIE["DEFAULTS"].keys() & changes.keys():
             self.pie.configure()
         if "Icon Palette" in changes:
@@ -157,10 +164,12 @@ class PixelSettings(QtCore.QObject):
         self.typography(family if family in self.fonts else "Inter")
         self.dock_titles(True)
         self.pie.sync_tabs()
+        self.palette.configure()
         self.check()
 
     def stop(self):
         self.timer.stop()
+        self.palette.stop()
         self.pie.stop()
         self.tips.stop()
         self.home.stop()
@@ -226,6 +235,9 @@ class SettingsDialog(QtWidgets.QDialog):
         self.animated = QtWidgets.QCheckBox("Animated tooltips")
         self.animated.setToolTip("Show animated examples and command hints on FreeCAD toolbars.")
         form.addRow("", self.animated)
+        self.shortcut = QtWidgets.QComboBox()
+        self.shortcut.addItems(PALETTE["SHORTCUTS"])
+        form.addRow("Command Palette", self.shortcut)
         self.caption = QtWidgets.QLabel("Preview   ·   Part Design")
         layout.addWidget(self.caption)
         self.sample = []
@@ -254,6 +266,7 @@ class SettingsDialog(QtWidgets.QDialog):
 
     def populate(self, values):
         self.pie.populate(values)
+        self.shortcut.setCurrentText(values["PaletteShortcut"])
         size = values["Icon Size"]
         if self.sizes.button(size) is None:
             self.sizes.setExclusive(False)
@@ -282,7 +295,11 @@ class SettingsDialog(QtWidgets.QDialog):
         pie = self.pie.values()
         if pie is None:
             return
-        changes = {**pie, "Typography": self.typeface.currentText(),
+        shortcut = self.shortcut.currentText()
+        if shortcut != self.owner.current("PaletteShortcut") and PALETTE["conflict"](shortcut):
+            QtWidgets.QMessageBox.warning(self, "Command Palette", "This shortcut is already in use.")
+            return
+        changes = {**pie, "PaletteShortcut": shortcut, "Typography": self.typeface.currentText(),
                    "Icon Palette": "Steel" if self.steel_button.isChecked() else "Original",
                    "Animated": self.animated.isChecked()}
         if self.sizes.checkedId() > 0:
