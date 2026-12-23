@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <package format="1" xmlns="https://wiki.freecad.org/Package_Metadata">
-  <name>Aurora Theme</name><version>1.4.0</version>
-  <description>Light and pixel-art dark themes for FreeCAD 1.1.4 with icons for the built-in workbenches and a compact sidebar.</description>
+  <name>Aurora Theme</name><version>2.0.0</version>
+  <description>Light, Pixel Dark and Modern themes for FreeCAD with themed icons and adaptive command groups.</description>
   <author>Marcelo Marcon</author>
   <license file="LICENSE">LGPL-2.1-or-later</license>
   <content><preferencepack><name>Aurora Theme</name><type>Theme</type>
@@ -9,5 +9,8 @@
   </preferencepack>
   <preferencepack><name>Aurora Pixel Dark</name><type>Theme</type>
     <tag>dark</tag><file>Aurora-Pixel-Dark.qss</file>
+  </preferencepack>
+  <preferencepack><name>Aurora Modern</name><type>Theme</type>
+    <tag>dark</tag><file>Aurora-Modern.qss</file>
   </preferencepack><workbench><name>Aurora Theme UI</name><subdirectory>.</subdirectory></workbench></content>
 </package>

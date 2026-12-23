@@ -6,7 +6,8 @@ from PySide import QtGui, QtCore, QtWidgets
 
 def initialize_aurora_theme():
     prefs = App.ParamGet("User parameter:BaseApp/Preferences/MainWindow")
-    styles = {"Aurora-Theme.qss": "Aurora Theme", "Aurora-Pixel-Dark.qss": "Aurora Pixel Dark"}
+    styles = {"Aurora-Theme.qss": "Aurora Theme", "Aurora-Pixel-Dark.qss": "Aurora Pixel Dark",
+              "Aurora-Modern.qss": "Aurora Modern"}
 
     def current_pack():
         stylesheet = prefs.GetString("StyleSheet").split("/")[-1]
@@ -18,9 +19,20 @@ def initialize_aurora_theme():
     def is_theme_active():
         return pack in styles.values() and current_pack() == pack
 
+    previous_pixel = getattr(Gui, "_aurora_pixel", None)
+    if previous_pixel is not None:
+        previous_pixel.stop()
+    previous_modern = getattr(Gui, "_aurora_modern", None)
+    if previous_modern is not None:
+        previous_modern.stop()
     if not is_theme_active():
         return
     theme_directory = Path(App.getUserAppDataDir()) / "Mod" / "Aurora-Theme" / "Aurora Theme"
+    if pack == "Aurora Modern":
+        modern = theme_directory.parent / pack
+        QtCore.QDir.setSearchPaths("auroramodern", [str(modern)])
+        controller = runpy.run_path(str(modern / "toolbar.py"))["ModernToolbar"]
+        Gui._aurora_modern = controller(is_theme_active)
     QtCore.QDir.setSearchPaths("auroraui", [str(theme_directory)])
     if "Inter" not in QtGui.QFontDatabase().families():
         QtGui.QFontDatabase.addApplicationFont(str(theme_directory / "fonts" / "Inter.ttf"))
@@ -36,6 +48,7 @@ def initialize_aurora_theme():
     icon_files = {p.stem: p for p in (Path(icon_path) / "AuroraTheme" / "scalable").glob("*.svg")}
 
     if pixel:
+        pixel_icon = runpy.run_path(str(pixel_directory / "steel.py"))["icon_for"]
         overrides = Path(pixel_path) / "AuroraPixelDark" / "scalable"
         icon_files.update({p.stem: p for p in overrides.glob("*.svg")})
     cache = {}
@@ -45,7 +58,8 @@ def initialize_aurora_theme():
         if path is None:
             return None
         if key not in cache:
-            icon = QtGui.QIcon(str(path))
+            steel = pixel and path.parent == overrides and settings.current("Icon Palette") == "Steel"
+            icon = pixel_icon(path) if steel else QtGui.QIcon(str(path))
             cache[key] = None if icon.pixmap(24, 24).isNull() else icon
         return cache[key]
 
@@ -158,7 +172,8 @@ def initialize_aurora_theme():
 
         # Split buttons have a separate parent action and remember the last tool.
         for toolbar in window.findChildren(QtWidgets.QToolBar):
-            group_toolbar(toolbar)
+            if pack != "Aurora Modern":
+                group_toolbar(toolbar)
             for parent in toolbar.actions():
                 children = groups.get(parent.objectName())
                 if not children or parent.parent() is None:
@@ -171,6 +186,15 @@ def initialize_aurora_theme():
 
     def schedule_icon_update(*args):
         QtCore.QTimer.singleShot(0, update_command_icons)
+
+    if pixel:
+        def refresh_palette():
+            cache.clear()
+            schedule_icon_update()
+
+        controller = runpy.run_path(str(pixel_directory / "settings.py"))["PixelSettings"]
+        settings = controller(is_theme_active, refresh_palette)
+        Gui._aurora_pixel = settings
 
     Gui._aurora_refresh_menu = refresh_opening_menu
     previous = getattr(Gui, "_aurora_schedule_icon_update", None)

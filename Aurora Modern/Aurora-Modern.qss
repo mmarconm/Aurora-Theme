@@ -1,0 +1,94 @@
+/* Aurora Modern | Marcelo Marcon */
+QWidget {
+    background: #242b35; color: #e1e9f2;
+    selection-background-color: #205955; selection-color: #f3fffc;
+}
+QLabel, QCheckBox, QRadioButton, QWidget#WbTabBar, QStatusBar QLabel { background: transparent; }
+QMenuBar, QMenu, QTabBar, QToolButton, QPushButton, QDialog, QDockWidget, QAbstractItemView,
+QLineEdit, QComboBox, QAbstractSpinBox, QStatusBar, QToolTip {
+    font-family: "Inter", "Noto Sans", sans-serif; font-size: 12px;
+}
+QMenuBar, QTabBar, QStatusBar { background: #171d25; }
+QMenuBar::item { padding: 3px 7px; background: transparent; }
+QMenu, QToolTip { background: #252e39; padding: 5px; border: 1px solid #49596c; border-radius: 6px; }
+QMenu::item { padding: 5px 28px 5px 7px; border-radius: 4px; }
+QMenu::separator { height: 1px; margin: 4px 6px; background: #405060; }
+QMenu::right-arrow { image: url(auroramodern:icons/right.svg); width: 13px; height: 13px; }
+QMenu::item:selected, QMenuBar::item:selected { background: #22524f; color: #eefffc; }
+QTabWidget::pane { border: 1px solid #35404d; }
+QTabBar::tab { background: #1c232c; padding: 4px 10px; color: #c3cfdd; border-bottom: 2px solid transparent; }
+QTabBar::tab:hover { background: #303e4e; }
+QTabBar::tab:selected { background: #26343d; color: #f1ffff; border-bottom-color: #52e1c7; }
+QTabBar::close-button { image: url(auroramodern:icons/close.svg); width: 14px; height: 14px; }
+QTabBar::close-button:hover, QDockWidget::close-button:hover { background: #984554; }
+QToolBar { background: #252d38; border: none; border-bottom: 1px solid #12171e; spacing: 0; padding: 1px; }
+QToolBar::separator:horizontal { width: 1px; background: #465363; margin: 4px 3px; }
+QToolBar::separator:vertical { height: 1px; background: #465363; margin: 3px 4px; }
+QToolButton, QPushButton { border: 1px solid transparent; border-radius: 4px; }
+QToolButton { background: transparent; padding: 2px 3px; }
+QPushButton { background: #334050; padding: 4px 10px; border-color: #506075; }
+QToolButton:hover, QPushButton:hover { background: #39495b; color: white; }
+QToolButton:pressed, QToolButton:checked, QPushButton:pressed, QPushButton:checked {
+    background: #214e50; border-color: #429e93; color: #cafff5;
+}
+QPushButton:default { background: #54dfc8; color: #10262a; border-color: #54dfc8; font-weight: bold; }
+QPushButton:default:hover { background: #89f2dc; }
+QToolBar QToolButton[popupMode="1"], QToolBar QToolButton[popupMode="2"] { padding-right: 13px; }
+QToolButton::menu-button { subcontrol-origin: border; subcontrol-position: right center; width: 12px; }
+QToolButton::menu-arrow, QToolButton::menu-indicator, QComboBox::down-arrow, QAbstractSpinBox::down-arrow {
+    image: url(auroramodern:icons/down.svg); height: 12px; width: 12px;
+}
+QAbstractSpinBox::up-arrow { image: url(auroramodern:icons/up.svg); height: 12px; width: 12px; }
+QDockWidget { titlebar-close-icon: url(auroramodern:icons/close.svg); }
+QDockWidget::title, QHeaderView::section, QSint--ActionGroup QFrame[class="header"] {
+    background: #2b3542; padding: 5px 7px; font-weight: bold; border: none; border-bottom: 1px solid #141b23;
+}
+QMainWindow::separator, QSplitter::handle { width: 4px; height: 4px; background: #151c24; }
+QMainWindow::separator:hover, QSplitter::handle:hover { background: #52dfc6; }
+QGroupBox { border: 1px solid #3e4958; border-radius: 6px; margin-top: 10px; padding-top: 9px; }
+QGroupBox::title { subcontrol-origin: margin; left: 8px; padding: 0 4px; color: #c6d6e8; }
+QAbstractItemView, QLineEdit, QComboBox, QAbstractSpinBox, QTextEdit, QPlainTextEdit {
+    background: #1a212b; alternate-background-color: #202933; gridline-color: #324051;
+    border: 1px solid #455265; border-radius: 4px;
+}
+QAbstractItemView { border: none; border-radius: 0; background: #202731; }
+QLineEdit, QComboBox, QAbstractSpinBox { padding: 4px 6px; }
+QComboBox, QAbstractSpinBox { padding-right: 20px; }
+QComboBox QLineEdit, QAbstractSpinBox QLineEdit { border: none; padding: 0; }
+QComboBox::drop-down, QAbstractSpinBox::up-button, QAbstractSpinBox::down-button { width: 17px; border-left: 1px solid #354252; }
+QComboBox::drop-down { subcontrol-origin: border; subcontrol-position: top right; }
+QTreeView::item { padding: 2px 0; }
+QAbstractItemView::item:hover { background: #303f50; }
+QAbstractItemView::item:selected { background: #205955; color: #f3fffc; }
+Gui--PropertyEditor--PropertyEditor { qproperty-groupBackground: #303d4d; qproperty-groupTextColor: #dce9f9; }
+QScrollBar { background: #1a212a; margin: 0; }
+QScrollBar:vertical { width: 11px; }
+QScrollBar:horizontal { height: 11px; }
+QScrollBar::handle { background: #49596c; border-radius: 4px; margin: 1px; }
+QScrollBar::handle:hover { background: #627993; }
+QScrollBar::handle:vertical { min-height: 24px; }
+QScrollBar::handle:horizontal { min-width: 24px; }
+QScrollBar::add-line, QScrollBar::sub-line { height: 0; width: 0; }
+QScrollBar::add-page, QScrollBar::sub-page { background: transparent; }
+QStatusBar::item { border: none; }
+QCheckBox::indicator, QGroupBox::indicator, QRadioButton::indicator {
+    width: 13px; height: 13px; background: #181f27; border: 1px solid #75889e; border-radius: 3px;
+}
+QCheckBox::indicator:checked, QGroupBox::indicator:checked { background: #52dfc6; image: url(auroramodern:icons/check.svg); }
+QCheckBox::indicator:indeterminate { background: #409c92; }
+QRadioButton::indicator { border-radius: 7px; }
+QRadioButton::indicator:checked { background: #52dfc6; border: 2px solid #205955; }
+QLineEdit:focus, QAbstractSpinBox:focus, QComboBox:focus, QToolButton:focus, QPushButton:focus,
+QCheckBox::indicator:focus, QRadioButton::indicator:focus { border: 1px solid #52dfc6; }
+QWidget:disabled, QMenu::item:disabled, QToolButton:disabled, QPushButton:disabled { color: #8897a8; }
+QPushButton:disabled, QCheckBox::indicator:disabled, QRadioButton::indicator:disabled { background: #29323d; border-color: #384657; }
+QToolBar QToolButton#AuroraGroup {
+    background: #2d3947; color: #e6f4ff; border: 1px solid #405164;
+    padding: 2px 14px 2px 5px; margin: 0 3px 0 1px;
+}
+QToolBar QToolButton#AuroraGroup:hover, QToolBar QToolButton#AuroraGroup:pressed {
+    background: #204c50; border-color: #4cd5bf;
+}
+QToolBar QToolButton#AuroraGroup::menu-indicator {
+    subcontrol-origin: padding; subcontrol-position: right center;
+}

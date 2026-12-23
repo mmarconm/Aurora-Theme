@@ -1,12 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
 <ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata2874"><rdf:RDF><ns2:Work rdf:about=""><dc:format>image/svg+xml</dc:format><dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" /><dc:creator><ns2:Agent><dc:title>[maxwxyz]</dc:title></ns2:Agent></dc:creator><dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation><dc:publisher><ns2:Agent><dc:title>FreeCAD</dc:title></ns2:Agent></dc:publisher><dc:identifier>FreeCAD/src/</dc:identifier><dc:rights><ns2:Agent><dc:title>FreeCAD LGPL2+</dc:title></ns2:Agent></dc:rights><dc:date>2024</dc:date></ns2:Work></rdf:RDF></ns0:metadata>
-<path fill="#101214" d="M8 1h2v1H8ZM7 2h1v1H7ZM10 2h1v1H10ZM5 3h2v1H5ZM10 3h1v1H10ZM4 4h1v1H4ZM10 4h1v1H10ZM3 5h1v1H3ZM11 5h3v1H11ZM2 6h1v1H2ZM14 6h1v1H14ZM1 7h1v1H1ZM15 7h1v1H15ZM1 8h1v1H1ZM16 8h1v1H16ZM2 9h1v1H2ZM17 9h1v1H17ZM3 10h1v1H3ZM18 10h1v1H18ZM4 11h2v1H4ZM10 11h3v1H10ZM18 11h1v1H18ZM6 12h1v1H6ZM10 12h1v1H10ZM13 12h2v1H13ZM18 12h1v1H18ZM7 13h1v1H7ZM10 13h1v1H10ZM14 13h1v1H14ZM18 13h1v1H18ZM8 14h2v1H8ZM15 14h1v1H15ZM18 14h1v1H18ZM15 15h1v1H15ZM18 15h1v1H18ZM15 16h1v1H15ZM17 16h1v1H17ZM14 17h1v1H14ZM17 17h1v1H17ZM15 18h2v1H15Z"/>
-<path fill="#66a8e1" d="M8 2h2v1H8ZM5 4h1v1H5ZM10 5h1v1H10ZM3 6h1v1H3ZM17 10h1v1H17Z"/>
-<path fill="#c7ffdf" d="M7 3h1v1H7ZM6 4h1v1H6ZM11 6h1v1H11ZM15 8h1v1H15Z"/>
-<path fill="#76ecc6" d="M8 3h1v1H8ZM7 4h2v1H7ZM5 5h4v1H5ZM4 6h7v1H4ZM12 6h1v1H12ZM3 7h12v1H3ZM3 8h12v1H3ZM4 9h10v1H4ZM15 9h2v1H15ZM5 10h4v1H5ZM13 10h2v1H13ZM16 10h1v1H16ZM6 11h3v1H6ZM15 11h2v1H15ZM8 12h1v1H8ZM15 12h2v1H15ZM16 13h2v1H16ZM16 14h1v1H16Z"/>
-<path fill="#4279b4" d="M9 3h1v1H9ZM9 4h1v1H9ZM9 5h1v1H9ZM2 8h1v1H2ZM3 9h1v1H3ZM4 10h1v1H4ZM9 10h3v1H9ZM9 11h1v1H9ZM13 11h1v1H13ZM9 12h1v1H9ZM8 13h2v1H8ZM15 13h1v1H15ZM16 16h1v1H16ZM15 17h2v1H15Z"/>
-<path fill="#279b89" d="M4 5h1v1H4ZM14 9h1v1H14ZM12 10h1v1H12ZM15 10h1v1H15ZM14 11h1v1H14ZM17 11h1v1H17ZM7 12h1v1H7ZM17 12h1v1H17ZM17 14h1v1H17ZM16 15h1v1H16Z"/>
-<path fill="#9dd5fa" d="M13 6h1v1H13Z"/>
-<path fill="#105754" d="M2 7h1v1H2ZM17 15h1v1H17Z"/>
+  <!-- Aurora Pixel Dark: edit-undo -->
+  <path fill="#080b12" d="M5 3h2v1H5ZM4 4h1v1H4ZM7 4h1v1H7ZM3 5h1v1H3ZM7 5h1v1H7ZM2 6h1v1H2ZM7 6h6v1H7ZM1 7h1v1H1ZM13 7h1v1H13ZM1 8h1v1H1ZM14 8h2v1H14ZM2 9h1v1H2ZM7 9h5v1H7ZM16 9h1v1H16ZM3 10h1v1H3ZM7 10h1v1H7ZM12 10h1v1H12ZM17 10h1v1H17ZM4 11h1v1H4ZM7 11h1v1H7ZM13 11h2v1H13ZM17 11h1v1H17ZM5 12h2v1H5ZM14 12h1v1H14ZM17 12h1v1H17ZM14 13h1v1H14ZM18 13h1v1H18ZM15 14h1v1H15ZM18 14h1v1H18ZM15 15h1v1H15ZM18 15h1v1H18ZM15 16h1v1H15ZM18 16h1v1H18ZM16 17h2v1H16Z"/>
+  <path fill="#66ffd0" d="M5 4h2v1H5ZM4 5h3v1H4ZM3 6h4v1H3ZM2 7h10v1H2ZM2 8h10v1H2ZM3 9h4v1H3ZM4 10h3v1H4ZM5 11h2v1H5Z"/>
+  <path fill="#ecf8ff" d="M12 7h1v1H12ZM12 8h2v1H12ZM12 9h4v1H12ZM13 10h4v1H13ZM15 11h2v1H15ZM15 12h2v1H15ZM15 13h3v1H15ZM16 14h2v1H16ZM16 15h2v1H16ZM16 16h2v1H16Z"/>
 </svg>

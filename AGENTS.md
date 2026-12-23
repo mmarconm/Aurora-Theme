@@ -45,3 +45,43 @@ Marcelo is handling the Fedora tests for 1.2.0. Start with EngineBlock in Part a
 4. For regressions, compare the same document and UI state on Fedora. Locally, verify XML/SVG parsing, render changed icons at 24 px, test the selector and split buttons with Qt, then verify the ZIP contains the current checkout and excludes .git. Local Qt component tests do not establish full FreeCAD behavior.
 
 Update this file when a design decision changes, a Fedora result is reported, or a remaining mismatch is resolved. Keep installation instructions in README.md.
+
+## Aurora Modern
+
+Version 1.5.0 adds a third pack with graphite controls, a light blue-gray viewport (#d4dce6), the shared vector catalog and original group symbols. The Aurora menu only controls recognized horizontal modeling bars. Keep group definitions in Aurora Modern/groups.py and use command IDs, not translated captions. toolbar.py limits button sizes without hiding shared actions, reuses split-menu children and temporarily joins adjacent rows. Restore constraints and toolbar breaks when leaving Modern. Keep Surface Offset buttons intact for its own hover previews. Do not restructure the Draft tray or force dock placement.
+
+Windows FreeCAD 26.3, Qt 6.11.3, isolated offscreen profile at 1536 px: observed single modeling rows for Part Design, Part, Draft, Sketcher edit mode and Surface Offset. Exercised density changes, Native restoration, switching to Pixel and Part_Box from Solids in a temporary document. Sketcher shortcuts were subsequently aligned with observed 26.3 command IDs. Verify interactive resizing, custom layouts, third-party Curves, high DPI and Fedora manually. Do not promise a fixed top height.
+
+## Pixel Dark toolbar refinement
+
+Use #2C2C30 panels, #333333 toolbar strips, #292B30 key faces and #202020 recessed fields and viewport. Five original sliced key SVGs provide stepped black outlines, raised and pressed edges, keyboard focus and disabled states. Keep the 4 px slices and zero inter-button spacing. steel.py remaps only the pixel catalog in memory and preserves the source art for Qt Active mode. Keep the SVG originals and attribution intact. Native and third-party icons outside the catalog can retain their original colors.
+
+Windows FreeCAD 26.3 with Qt 6.11.3, isolated offscreen profile: inspected Part Design, Part and Part Design again, horizontal and vertical bars at 20 px, vertical at 24 px, split primitive menu count, disabled states, sample numeric fields and switching back to the light catalog. Confirm live hover, keyboard focus, Tasks, scaling and Fedora manually.
+
+Pixel Dark dock controls use FreeCAD 26.3 OverlayTitle and the Overlay, Float and Close buttons. Suppress native icons only for those three. Windows offscreen Model preview confirmed 18 px controls, a borderless scrollbar and a 5 px splitter with a single visible line. Tasks and Fedora still need interactive review.
+
+## Pixel settings
+
+Pixel Dark owns the Aurora menu only while active. settings.py uses the global General/ToolbarIconSize preference and AuroraPixel/Typography and IconPalette. Preserve existing icon sizes on startup. Defaults are 20 px, Inter and Steel. Keep the Google Fonts OFL files with the two TTFs. Use display faces only for menus and tabs, a system monospace status font and Inter for technical values. The active workbench tab has a mint underline. Hide only duplicate OverlayTitle text on tabified Model and Tasks docks.
+
+Tested with isolated Windows FreeCAD 26.3 and Qt 6.11.3. Verified all four toolbar sizes on Part Design, three fonts, palette change, tabbed Model controls, Part activation, restart persistence, reset and switching to Modern, light and Pixel without duplicate menus. Check interactive docking and high DPI on the user's setup and Fedora. External icons remain under the control of their workbenches.
+
+Readability update after Windows feedback: Inter 13 px is the default for menus and tabs. Pixelify Sans remains optional at 17 px semibold. Preserve explicit choices. Verified in isolated FreeCAD 26.3 at 1920 logical pixels.
+
+## Pixel symbol catalog
+
+The 1,567 automatic grid conversions from 1.4.0 have been replaced with 1,148 distinct designs composed on a 20 by 20 grid. Preserve the six original hand-drawn assets, none.svg, resource filenames, upstream metadata and Icon-Sources.txt. Related commands can share a silhouette across modules. Additive and subtractive operations also use plus and minus marks. Avoid deriving future artwork by downsampling complex source icons.
+
+Windows FreeCAD 26.3, Qt 6.11.3, isolated profile. All 1,574 SVGs parsed and produced non-null icons at 20 and 24 px. Visually sampled Part Design, Part, Draft and Sketcher. Manual recognition checks for other workbenches and Fedora are pending. External commands can supply independent artwork.
+
+## Pixel Dark 2.0
+
+Keep welcome.py inside the native StartView stack and preserve the original page. Only read bounded embedded thumbnails until a file is explicitly opened. settings.py owns the dialog and the lifecycle of the Start page and previews.py. Keep animation local to enabled supported toolbar buttons and leave extension tooltips alone. Preserve native tree actions, property editors and navigation cube geometry.
+
+Windows FreeCAD 26.3 with Qt 6.11.3 in an isolated offscreen profile verified a recent document opening, switching Start pages, dialog apply and cancel, Pad tooltip activation and dismissal, and rendering all 18 lesson cards. Check navigation cube colors, display scaling and Fedora manually. Reapplying Pixel also sets the global toolbar icon size to 20 px.
+
+### Expanded toolbar help
+
+Use catalog.py for command IDs and scenes.py for additional procedural examples. Keep previews.py responsible for resolving FreeCAD's active child ID from toolbar help, the original scenes, timers and event cleanup. Avoid inferring tool semantics from localized captions. Keep SurfaceOffset_ commands and custom tooltip formats untouched. Buttons without a lesson may use the generic animated icon and FreeCAD's own text. Disabled buttons may receive help when Qt dispatches ToolTip.
+
+An isolated Windows FreeCAD 26.3 inventory recorded 916 IDs. Of 682 mappings, 639 matched that inventory. All recorded IDs in Part, Sketcher, Draft, Surface, Assembly, Spreadsheet and TechDraw were mapped. PartDesign_Migrate and PartDesign_WizardShaftCallBack have no specific lesson. Checked the additional renderers at three animation positions and sampled toolbar events and split buttons. Catalog coverage does not verify every interactive command, external workbench or translation.
