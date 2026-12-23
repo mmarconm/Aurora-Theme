@@ -114,7 +114,7 @@ class PieOptions(W.QWidget):
 class Wheel(W.QWidget):
     """A non-focusable child overlay. No popup window or cursor warping."""
 
-    def __init__(self, window, items, active, pos, radius, size, animate):
+    def __init__(self, window, items, active, pos, radius, size, animate, colors):
         super().__init__(window)
         self.setObjectName("AuroraWheel")
         self.setAttribute(Qt.WA_TransparentForMouseEvents)
@@ -126,6 +126,7 @@ class Wheel(W.QWidget):
         self.radius = min(radius, min(window.width(), window.height())//2-5)
         self.size_px = min(size, self.radius//3)
         self.dead = int(self.radius*.43)
+        self.colors = colors
         self.animate = animate
         self.clock = C.QElapsedTimer()
         self.clock.start()
@@ -164,7 +165,7 @@ class Wheel(W.QWidget):
                 painter.setOpacity(.55+.45*progress)
             r = self.radius
             step = 360/len(self.items)
-            mint = "#84e6c8"
+            accent, shade = self.colors
             font = painter.font()
             font.setPixelSize(13)
             font.setBold(True)
@@ -181,11 +182,11 @@ class Wheel(W.QWidget):
                 path.arcTo(C.QRectF(-r+2,-r+2,2*r-4,2*r-4),start,step)
                 path.closeSubpath()
                 painter.setPen(G.QPen(G.QColor("#181c20"), 2))
-                fill = G.QColor("#245751" if hot else "#30363c" if enabled else "#24282b")
+                fill = G.QColor(shade if hot else "#30363c" if enabled else "#24282b")
                 fill.setAlpha(246 if hot else 232)
                 painter.setBrush(fill)
                 painter.drawPath(path)
-                painter.setPen(G.QPen(G.QColor(mint if hot else "#66717b"), 2))
+                painter.setPen(G.QPen(G.QColor(accent if hot else "#66717b"), 2))
                 painter.drawArc(-r+2,-r+2,2*r-4,2*r-4,round((start+1)*16),round((step-2)*16))
                 x, y = sin(a*pi/180), -cos(a*pi/180)
                 center = C.QPoint(round(x*r*.72),round(y*r*.72))
@@ -193,12 +194,12 @@ class Wheel(W.QWidget):
                 tile = C.QRect(0,0,n,n)
                 tile.moveCenter(center)
                 if icon.isNull():
-                    painter.setPen(G.QColor(mint))
+                    painter.setPen(G.QColor(accent))
                     painter.drawText(tile,Qt.AlignCenter,title[:2])
                 else:
                     icon.paint(painter,tile,Qt.AlignCenter,G.QIcon.Normal if enabled else G.QIcon.Disabled)
                 if key == self.active:
-                    painter.fillRect(round(x*(r-11))-3,round(y*(r-11))-3,7,7,G.QColor(mint))
+                    painter.fillRect(round(x*(r-11))-3,round(y*(r-11))-3,7,7,G.QColor(accent))
             h = self.dead
             painter.setBrush(G.QColor("#1d2126"))
             painter.setPen(G.QPen(G.QColor("#627078"), 2))
@@ -208,7 +209,7 @@ class Wheel(W.QWidget):
             hint = ("Switch" if chosen[3] else "Unavailable") if chosen else "Cancel"
             if chosen and chosen[0] == self.active:
                 hint = "Active"
-            painter.setPen(G.QColor(mint))
+            painter.setPen(G.QColor(accent))
             painter.drawText(C.QRect(-h+6,-33,2*h-12,44),Qt.AlignCenter | Qt.TextWordWrap,
                              painter.fontMetrics().elidedText(title,Qt.ElideRight,2*h-12)
                              if " " not in title else title)
@@ -300,7 +301,7 @@ class PieMenu(C.QObject):
         self.view = view
         self.wheel = Wheel(self.window, [(k, *items[k]) for k in keys],
                            Gui.activeWorkbench().name(), pos, self.options["PieRadius"],
-                           self.options["PieIconSize"], self.options["PieAnimation"])
+                           self.options["PieIconSize"], self.options["PieAnimation"], self.owner.accent_colors())
         self.timer.start()
         return True
 

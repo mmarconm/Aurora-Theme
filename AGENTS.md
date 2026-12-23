@@ -109,3 +109,8 @@ Windows FreeCAD 26.3 isolated offscreen profile. Verified Ctrl+Alt+P, arrows, Es
 context_toolbar.py observes selection changes and uses the same command lookup, previews and guarded execution as the palette. Keep manual activation by default. Preserve Sketcher's Q sequences. Check the ordered document, object and subelement references before and after workbench activation. Stop the selection observer, timers and event filter on theme exit. Never modify geometry from hover or selection callbacks.
 
 Isolated Windows FreeCAD 26.3 verified manual and automatic opening, Escape, disabled mode, edge, planar and cylindrical face, sketch and two-solid suggestions, an optional Surface Offset GIF, Cut operand order in both directions on temporary objects, edit mode exclusion and controller changes. Verify Fedora Flatpak, physical shortcuts, third-party commands and linked subobjects manually.
+## Pixel Dark 2.5
+
+Keep Accent, Density and Borders in AuroraPixel. appearance.py owns the optional main-window QSS layer. Remove only that layer on controller shutdown. Mint, Normal and Pixel preserve the original pack stylesheet. Stage edits in SettingsDialog and preview them locally until Apply. Keep density independent of the global toolbar icon size. Leave viewport colors and illustration palettes alone.
+
+Windows FreeCAD 26.3, isolated offscreen profile. Verified Cancel, Apply, Ocean with Compact and Soft across a restart, Copper with Comfortable and Flat, restoring defaults and removing the style layer when switching controllers. Check Pie Menu interaction, high DPI, third-party toolbar layouts and Fedora manually.

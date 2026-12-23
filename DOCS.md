@@ -1,6 +1,6 @@
 # Aurora Theme user guide
 
-**Version 2.4.0** · [Installation](README.md#installation) · [Updating](README.md#updating) · [Removal](README.md#removal)
+**Version 2.5.0** · [Installation](README.md#installation) · [Updating](README.md#updating) · [Removal](README.md#removal)
 
 Aurora installs three themes together. Choose **Aurora Pixel Dark** for the shortcuts and previews in this guide, **Aurora Modern** for grouped toolbars, or **Aurora Theme** for light panels and a graphite viewport. Keep all three folders together.
 
@@ -134,11 +134,22 @@ Open **Aurora → Aurora Settings… → Appearance**. Preview your choices, the
 
 | Setting | Default | Other choices |
 | --- | --- | --- |
+| Accent | Mint | Ocean, Lavender, Copper, Coral or Sakura |
+| Density | Normal | Compact or Comfortable |
+| Toolbar borders | Pixel | Soft or Flat |
 | Icon size | 20 px | 16, 24 or 32 px |
 | Typography | Inter | Pixelify Sans or Jersey 10 for menus and tabs |
 | Icon palette | Steel | Original colors of the Pixel artwork |
 | Animated tooltips | On | Turn off to use static icons in the palette and text help on controls |
 | Command Palette | Ctrl+Alt+P | Ctrl+Shift+K, Ctrl+K or Menu only |
+
+![Appearance with Mint, Normal spacing and Pixel buttons](docs/images/appearance.png)
+
+Select a color swatch to preview the accent in the dialog. The Part Design sample shows the selected toolbar style. Switch pages in the sidebar without losing pending edits. **Cancel** discards them across all pages.
+
+- **Accent** highlights active workbench tabs, menu and tree selections, focus indicators and the Pie Menu. Icon artwork, lessons and 3D selection colors keep their own palettes.
+- **Density** adjusts menus, tabs, toolbar margins and separators. Compact preserves the four-pixel frame of Pixel keys. Try **Compact** with **Soft** or **Flat** to fit more commands in a row.
+- **Toolbar borders** changes the command buttons. Pixel keeps stepped key edges, Soft adds rounded outlines and Flat removes idle outlines. Extensions with custom controls may keep their own styling.
 
 **Icon size changes FreeCAD’s global toolbar preference.** Reapplying Pixel Dark imports the viewport, navigation cube and Report view colors and sets the toolbar size to 20 px. Choose your preferred size again afterward. Technical fields use separate styling for legibility.
 
@@ -192,5 +203,6 @@ Window scaling, translations and custom layouts can cause overflow. FreeCAD reta
 | 2.2 | Workbench Pie Menu |
 | 2.3 | Command Palette, favorites and history |
 | 2.4 | Contextual Toolbar and selection-based suggestions |
+| 2.5 | Settings sidebar, six accents, interface density and toolbar borders |
 
 The screenshots and interaction checks used an isolated Windows FreeCAD 26.3 profile. Physical shortcuts, high-DPI layouts, third-party tools and Fedora Flatpak behavior may vary. See the [project overview and credits](README.md#package-contents) for artwork and font sources.

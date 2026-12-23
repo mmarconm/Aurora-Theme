@@ -269,8 +269,7 @@ QScrollArea#AuroraHome, QWidget#AuroraCanvas, #AuroraCanvas QWidget {
 #AuroraCanvas QLabel#AuroraHeading, QLabel#AuroraHeading {
     font-size: 15px; font-weight: bold; color: #eff6f6;
 }
-#AuroraCanvas QPushButton, #AuroraCanvas QToolButton, #AuroraSettings QPushButton,
-#AuroraSettings QLabel#AuroraSample {
+#AuroraCanvas QPushButton, #AuroraCanvas QToolButton, #AuroraSettings QPushButton {
     background: #292d32; border: 1px solid #53595e; border-bottom: 2px solid #0b0d0e;
     color: #f2f5f6; padding: 8px 12px; border-radius: 3px; font-size: 13px;
 }

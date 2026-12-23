@@ -11,7 +11,8 @@ FONTS = {"Pixelify Sans": "pixelifysans.ttf", "Jersey 10": "jersey10.ttf"}
 PIE = runpy.run_path(str(ROOT / "pie_menu.py"))
 PALETTE = runpy.run_path(str(ROOT / "command_palette.py"))
 CONTEXT = runpy.run_path(str(ROOT / "context_toolbar.py"))
-DEFAULTS = {**CONTEXT["DEFAULTS"], **PIE["DEFAULTS"], "PaletteShortcut": PALETTE["SHORTCUTS"][0],
+STYLE = runpy.run_path(str(ROOT / "appearance.py"))
+DEFAULTS = {**STYLE["DEFAULTS"], **CONTEXT["DEFAULTS"], **PIE["DEFAULTS"], "PaletteShortcut": PALETTE["SHORTCUTS"][0],
             "Icon Size": 20, "Typography": "Inter", "Icon Palette": "Steel", "Animated": True}
 
 
@@ -20,6 +21,7 @@ class PixelSettings(QtCore.QObject):
         self.window = Gui.getMainWindow()
         super().__init__(self.window)
         self.active = active
+        self.style_layer = STYLE["WindowStyle"](self.window)
         self.refresh_icons = refresh_icons
         self.general = App.ParamGet("User parameter:BaseApp/Preferences/General")
         self.prefs = App.ParamGet("User parameter:BaseApp/Preferences/AuroraPixel")
@@ -80,7 +82,13 @@ class PixelSettings(QtCore.QObject):
         if isinstance(DEFAULTS[key], int):
             return self.prefs.GetInt(key, DEFAULTS[key])
         field = key.replace(" ", "")
-        return self.prefs.GetString(field, DEFAULTS[key])
+        value = self.prefs.GetString(field, DEFAULTS[key])
+        if key in STYLE["OPTIONS"] and value not in STYLE["OPTIONS"][key]:
+            return DEFAULTS[key]
+        return value
+
+    def accent_colors(self):
+        return STYLE["colors"](self.current("Accent"))
 
     def check(self):
         for (key, value), item in self.items.items():
@@ -161,6 +169,7 @@ class PixelSettings(QtCore.QObject):
         if not self.active():
             self.stop()
             return
+        self.style_layer.update({k: self.current(k) for k in STYLE["DEFAULTS"]})
         strip = self.window.menuBar()
         if self.menu.menuAction() not in strip.actions():
             strip.addMenu(self.menu)
@@ -182,6 +191,7 @@ class PixelSettings(QtCore.QObject):
             self.dialog.close()
             self.dialog.deleteLater()
         self.window.removeEventFilter(self)
+        self.style_layer.update()
         self.window.workbenchActivated.disconnect(self.schedule)
         self.window.menuBar().removeAction(self.menu.menuAction())
         self.dock_titles(False)
@@ -190,6 +200,8 @@ class PixelSettings(QtCore.QObject):
         self.deleteLater()
         if getattr(Gui, "_aurora_pixel", None) is self:
             Gui._aurora_pixel = None
+
+
 class SettingsDialog(QtWidgets.QDialog):
     """Stage changes locally until Apply. Native size is left alone if unchanged."""
 
@@ -199,24 +211,80 @@ class SettingsDialog(QtWidgets.QDialog):
         self.steel = runpy.run_path(str(ROOT / "steel.py"))["icon_for"]
         self.setObjectName("AuroraSettings")
         self.setWindowTitle("Aurora Settings")
-        self.setMinimumWidth(452)
+        self.setMinimumWidth(638)
         self.setWindowModality(QtCore.Qt.WindowModal)
         outer = QtWidgets.QVBoxLayout(self)
         outer.setContentsMargins(14, 14, 14, 14)
-        tabs = QtWidgets.QTabWidget()
-        outer.addWidget(tabs)
+        body = QtWidgets.QHBoxLayout()
+        outer.addLayout(body)
+        self.nav = QtWidgets.QListWidget()
+        self.nav.setObjectName("SettingsNav")
+        self.nav.setHorizontalScrollBarPolicy(QtCore.Qt.ScrollBarAlwaysOff)
+        self.pages = QtWidgets.QStackedWidget()
+        body.addWidget(self.nav)
+        body.addWidget(self.pages, 1)
         appearance = QtWidgets.QWidget()
         self.pie = PIE["PieOptions"]()
-        tabs.addTab(appearance, "Appearance")
-        tabs.addTab(self.pie, "Pie Menu")
         self.context_bar = CONTEXT["Options"]()
-        tabs.addTab(self.context_bar, "Contextual Toolbar")
+        for title, page in (("Appearance", appearance), ("Pie Menu", self.pie),
+                            ("Contextual Toolbar", self.context_bar)):
+            self.nav.addItem(title)
+            self.pages.addWidget(page)
+        self.nav.setFixedWidth(self.nav.fontMetrics().horizontalAdvance("Contextual Toolbar") + 40)
+        self.nav.currentRowChanged.connect(self.pages.setCurrentIndex)
+        self.nav.setCurrentRow(0)
         layout = QtWidgets.QVBoxLayout(appearance)
         layout.setContentsMargins(12, 12, 12, 12)
-        layout.setSpacing(16)
+        layout.setSpacing(12)
+        self.caption = QtWidgets.QLabel()
+        layout.addWidget(self.caption)
+        self.strip = QtWidgets.QFrame()
+        self.strip.setObjectName("SampleStrip")
+        strip = QtWidgets.QHBoxLayout(self.strip)
+        strip.setSpacing(0)
+        self.sample = []
+        for name in ("AdditiveBox", "Pad", "Fillet", "AdditivePipe", "Pocket"):
+            button = QtWidgets.QToolButton()
+            button.setFocusPolicy(QtCore.Qt.NoFocus)
+            button.setAttribute(QtCore.Qt.WA_TransparentForMouseEvents)
+            button.setCheckable(True)
+            button.setChecked(name == "Pad")
+            strip.addWidget(button)
+            self.sample.append((button, ROOT / "icons/AuroraPixelDark/scalable" / ("PartDesign_" + name + ".svg")))
+        strip.addStretch()
+        self.accent_label = QtWidgets.QLabel()
+        strip.addWidget(self.accent_label)
+        layout.addWidget(self.strip)
         form = QtWidgets.QFormLayout()
-        form.setSpacing(14)
+        form.setSpacing(10)
+        form.setFieldGrowthPolicy(QtWidgets.QFormLayout.AllNonFixedFieldsGrow)
         layout.addLayout(form)
+        swatches = QtWidgets.QHBoxLayout()
+        self.accents = QtWidgets.QButtonGroup(self)
+        for name, color in STYLE["ACCENTS"].items():
+            button = QtWidgets.QPushButton()
+            button.setObjectName("Swatch")
+            button.setAccessibleName(name)
+            button.setToolTip(f"{name}  {color}")
+            button.setAutoDefault(False)
+            button.setCheckable(True)
+            button.setFixedSize(34, 28)
+            button.setStyleSheet(f"""
+                QPushButton#Swatch {{ background: {color}; border: 4px solid #2c2c30; padding: 0; }}
+                QPushButton#Swatch:hover, QPushButton#Swatch:focus {{ border-color: #81868c; }}
+                QPushButton#Swatch:checked {{ border: 2px solid white; color: #12161b; }}
+            """)
+            button.toggled.connect(lambda on, b=button: b.setText("✓" if on else ""))
+            self.accents.addButton(button)
+            swatches.addWidget(button)
+        swatches.addStretch()
+        form.addRow("Accent", swatches)
+        self.density = QtWidgets.QComboBox()
+        self.density.addItems(list(STYLE["DENSITIES"]))
+        form.addRow("Density", self.density)
+        self.borders = QtWidgets.QComboBox()
+        self.borders.addItems(list(STYLE["BORDERS"]))
+        form.addRow("Toolbar borders", self.borders)
         self.sizes = QtWidgets.QButtonGroup(self)
         sizes = QtWidgets.QHBoxLayout()
         sizes.setSpacing(2)
@@ -245,18 +313,10 @@ class SettingsDialog(QtWidgets.QDialog):
         self.shortcut = QtWidgets.QComboBox()
         self.shortcut.addItems(PALETTE["SHORTCUTS"])
         form.addRow("Command Palette", self.shortcut)
-        self.caption = QtWidgets.QLabel("Preview   ·   Part Design")
-        layout.addWidget(self.caption)
-        self.sample = []
-        strip = QtWidgets.QHBoxLayout()
-        for name in ("AdditiveBox", "Pad", "Fillet", "AdditivePipe", "Pocket"):
-            label = QtWidgets.QLabel()
-            label.setObjectName("AuroraSample")
-            label.setAlignment(QtCore.Qt.AlignCenter)
-            label.setFixedHeight(52)
-            strip.addWidget(label)
-            self.sample.append((label, ROOT / "icons/AuroraPixelDark/scalable" / ("PartDesign_" + name + ".svg")))
-        layout.addLayout(strip)
+        layout.addStretch()
+        self.accents.buttonClicked.connect(self.preview)
+        self.density.currentTextChanged.connect(self.preview)
+        self.borders.currentTextChanged.connect(self.preview)
         buttons = QtWidgets.QHBoxLayout()
         defaults = QtWidgets.QPushButton("Restore defaults")
         defaults.clicked.connect(lambda: self.populate(DEFAULTS))
@@ -272,6 +332,12 @@ class SettingsDialog(QtWidgets.QDialog):
         outer.addLayout(buttons)
 
     def populate(self, values):
+        self.loading = True
+        for button in self.accents.buttons():
+            if button.accessibleName() == values["Accent"]:
+                button.setChecked(True)
+        self.density.setCurrentText(values["Density"])
+        self.borders.setCurrentText(values["Borders"])
         self.context_bar.populate(values)
         self.pie.populate(values)
         self.shortcut.setCurrentText(values["PaletteShortcut"])
@@ -286,18 +352,41 @@ class SettingsDialog(QtWidgets.QDialog):
         self.typeface.setCurrentText(values["Typography"])
         (self.steel_button if values["Icon Palette"] == "Steel" else self.original).setChecked(True)
         self.animated.setChecked(values["Animated"])
+        self.loading = False
         self.preview()
 
+    def appearance(self):
+        return {"Accent": self.accents.checkedButton().accessibleName(),
+                "Density": self.density.currentText(), "Borders": self.borders.currentText()}
+
     def preview(self, *args):
+        if self.loading:
+            return
+        values = self.appearance()
+        accent = values["Accent"]
+        color, shade = STYLE["colors"](accent)
+        self.caption.setText("Part Design   ·   Preview")
+        self.accent_label.setText(accent)
+        self.accent_label.setStyleSheet(f"color: {color}; font-weight: bold;")
+        self.setStyleSheet(STYLE["highlights"](accent) + f"""
+            QListWidget#SettingsNav {{ background: #202124; border: none; }}
+            QListWidget#SettingsNav::item {{ padding: 10px 8px; border-left: 3px solid transparent; }}
+            QListWidget#SettingsNav::item:hover {{ background: #33373c; }}
+            QListWidget#SettingsNav::item:selected {{ border-left-color: {color}; background: {shade}; }}
+            QFrame#SampleStrip {{ background: #333333; border-bottom: 2px solid {color}; }}
+        """ + STYLE["keys"]("#SampleStrip QToolButton", values))
+        margin = 6 + STYLE["DENSITIES"][values["Density"]]
+        self.strip.layout().setContentsMargins(margin, margin, margin, margin)
         family = self.typeface.currentText()
         px = {"Pixelify Sans": 17, "Jersey 10": 18}.get(family, 13)
         self.caption.setStyleSheet(f'font-family: "{family}"; font-size: {px}px;')
         size = self.sizes.checkedId()
         if size < 0:
             size = min(48, self.owner.current("Icon Size"))
-        for label, path in self.sample:
+        for button, path in self.sample:
             icon = self.steel(path) if self.steel_button.isChecked() else QtGui.QIcon(str(path))
-            label.setPixmap(icon.pixmap(size, size))
+            button.setIconSize(QtCore.QSize(size, size))
+            button.setIcon(icon)
 
     def commit(self):
         pie = self.pie.values()
@@ -312,7 +401,7 @@ class SettingsDialog(QtWidgets.QDialog):
         if key != self.owner.current("ContextShortcut") and PALETTE["conflict"](key):
             QtWidgets.QMessageBox.warning(self, "Contextual Toolbar", "This shortcut is already in use.")
             return
-        changes = {**pie, **context, "PaletteShortcut": shortcut, "Typography": self.typeface.currentText(),
+        changes = {**self.appearance(), **pie, **context, "PaletteShortcut": shortcut, "Typography": self.typeface.currentText(),
                    "Icon Palette": "Steel" if self.steel_button.isChecked() else "Original",
                    "Animated": self.animated.isChecked()}
         if self.sizes.checkedId() > 0:
