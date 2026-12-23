@@ -58,8 +58,10 @@ def initialize_aurora_theme():
         if path is None:
             return None
         if key not in cache:
-            steel = pixel and path.parent == overrides and settings.current("Icon Palette") == "Steel"
-            icon = pixel_icon(path) if steel else QtGui.QIcon(str(path))
+            if pixel and path.parent == overrides:
+                icon = pixel_icon(path, steel=settings.current("Icon Palette") == "Steel")
+            else:
+                icon = QtGui.QIcon(str(path))
             cache[key] = None if icon.pixmap(24, 24).isNull() else icon
         return cache[key]
 

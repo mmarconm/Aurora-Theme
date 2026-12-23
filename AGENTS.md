@@ -85,3 +85,15 @@ Windows FreeCAD 26.3 with Qt 6.11.3 in an isolated offscreen profile verified a 
 Use catalog.py for command IDs and scenes.py for additional procedural examples. Keep previews.py responsible for resolving FreeCAD's active child ID from toolbar help, the original scenes, timers and event cleanup. Avoid inferring tool semantics from localized captions. Keep SurfaceOffset_ commands and custom tooltip formats untouched. Buttons without a lesson may use the generic animated icon and FreeCAD's own text. Disabled buttons may receive help when Qt dispatches ToolTip.
 
 An isolated Windows FreeCAD 26.3 inventory recorded 916 IDs. Of 682 mappings, 639 matched that inventory. All recorded IDs in Part, Sketcher, Draft, Surface, Assembly, Spreadsheet and TechDraw were mapped. PartDesign_Migrate and PartDesign_WizardShaftCallBack have no specific lesson. Checked the additional renderers at three animation positions and sampled toolbar events and split buttons. Catalog coverage does not verify every interactive command, external workbench or translation.
+
+## Pixel Dark 2.1
+
+Keep the four-pixel toolbar slices and charcoal perimeter. Both palettes share the luminance-based disabled ramp in steel.py. Only the Pixel catalog uses this renderer. Keep the FreeCAD controls for numeric input, navigation and property editing. The pack supplies lighter NaviCube colors and coral/amber OutputWindow colors on reapplication.
+
+Windows FreeCAD 26.3, isolated offscreen profile. Checked both palettes, Part Box properties, a context menu, numeric editors and separate critical and warning dialogs. A reused QMessageBox can retain its first heading color if its icon changes after styling. Fedora Flatpak, actual cube rendering, Report view colors and high DPI still need interactive validation.
+
+## Pixel Dark 2.2
+
+pie_menu.py owns the hold-to-switch overlay, the Pie Menu settings page and the event filter. Use Std_Workbench activation actions for labels and icons, persist internal IDs under AuroraPixel, and keep Qt focus in the active 3D view. Never intercept Tab globally as a shortcut. Check task dialogs, document edits and App.activeDraftCommand before starting and committing a switch. Collapse only the dedicated horizontal Workbench strip and restore height constraints when leaving Pixel.
+
+Isolated Windows FreeCAD 26.3 with simulated Qt keys and cursor positions verified Part Design → Part → Part Design, Tab and F6, repeat release, Escape and center cancellation, Sketcher edit exclusion, a modal dialog, seven favorites, restored defaults and tab height restoration on controller switch. Verify physical key handling, 3D overlay composition on native OpenGL, external commands and Fedora Flatpak manually.

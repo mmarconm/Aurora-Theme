@@ -27,26 +27,39 @@ def tone(rgb):
     return b"e5e7e6"
 
 
-def icon_for(path):
-    # Work on the rendered copy only. Keep source colors available on hover.
-    svg = re.sub(rb'fill="#([0-9a-fA-F]{6})"', lambda m: b'fill="#' + tone(m[1]) + b'"',
-                 path.read_bytes())
-    normal = QtGui.QPixmap()
-    if not normal.loadFromData(svg, "SVG"):
-        return QtGui.QIcon(str(path))
-    # Qt's automatic disabled conversion can turn the black outlines white.
-    muted = QtGui.QPixmap(normal.size())
-    muted.fill(QtCore.Qt.transparent)
-    painter = QtGui.QPainter(muted)
-    painter.setOpacity(0.48)
-    painter.drawPixmap(0, 0, normal)
-    painter.end()
-    icon = QtGui.QIcon()
+@lru_cache(maxsize=256)
+def disabled_tone(rgb):
+    # Preserve dark outlines and separate the faces even on graphite keys.
+    r, g, b = bytes.fromhex(rgb.decode("ascii"))
+    light = (3*r + 6*g + b) // 10
+    if light < 44:
+        return b"15191e"
+    shade = 76 + light * 88 // 255
+    return bytes((shade, shade+5, shade+9)).hex().encode("ascii")
+
+
+def render(source, palette):
+    svg = re.sub(rb'fill="#([0-9a-fA-F]{6})"', lambda m: b'fill="#' + palette(m[1]) + b'"',
+                 source)
+    pixmap = QtGui.QPixmap()
+    pixmap.loadFromData(svg, "SVG")
+    return pixmap
+
+
+def icon_for(path, steel=True):
+    source = path.read_bytes()
     original = QtGui.QIcon(str(path))
-    for size in (20, 24, 40, 48):
-        icon.addPixmap(normal.scaled(size, size, QtCore.Qt.KeepAspectRatio,
-                                     QtCore.Qt.FastTransformation), QtGui.QIcon.Normal)
+    muted = render(source, disabled_tone)
+    normal = render(source, tone) if steel else None
+    if muted.isNull() or (steel and normal.isNull()):
+        return original
+    icon = QtGui.QIcon()
+    for size in (16, 20, 24, 32, 40, 48, 64):
+        active = original.pixmap(size, size)
+        idle = normal.scaled(size, size, QtCore.Qt.KeepAspectRatio,
+                             QtCore.Qt.FastTransformation) if steel else active
+        icon.addPixmap(idle, QtGui.QIcon.Normal)
         icon.addPixmap(muted.scaled(size, size, QtCore.Qt.KeepAspectRatio,
                                     QtCore.Qt.FastTransformation), QtGui.QIcon.Disabled)
-        icon.addPixmap(original.pixmap(size, size), QtGui.QIcon.Active)
+        icon.addPixmap(active, QtGui.QIcon.Active)
     return icon

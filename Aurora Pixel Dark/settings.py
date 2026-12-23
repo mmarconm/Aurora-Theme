@@ -8,7 +8,8 @@ from PySide import QtCore, QtGui, QtWidgets
 
 ROOT = Path(__file__).parent
 FONTS = {"Pixelify Sans": "pixelifysans.ttf", "Jersey 10": "jersey10.ttf"}
-DEFAULTS = {"Icon Size": 20, "Typography": "Inter", "Icon Palette": "Steel", "Animated": True}
+PIE = runpy.run_path(str(ROOT / "pie_menu.py"))
+DEFAULTS = {**PIE["DEFAULTS"], "Icon Size": 20, "Typography": "Inter", "Icon Palette": "Steel", "Animated": True}
 
 
 class PixelSettings(QtCore.QObject):
@@ -28,6 +29,7 @@ class PixelSettings(QtCore.QObject):
         self.menu.addAction("Aurora Start").triggered.connect(self.home.open)
         self.menu.addSeparator()
         self.tips = runpy.run_path(str(ROOT / "previews.py"))["Previews"](self)
+        self.pie = PIE["PieMenu"](self)
         for family, file in FONTS.items():
             if family not in QtGui.QFontDatabase().families():
                 QtGui.QFontDatabase.addApplicationFont(str(Path(__file__).parent / "fonts" / file))
@@ -66,8 +68,10 @@ class PixelSettings(QtCore.QObject):
     def current(self, key):
         if key == "Icon Size":
             return self.general.GetInt("ToolbarIconSize", self.window.iconSize().width())
-        if key == "Animated":
-            return self.prefs.GetBool(key, True)
+        if isinstance(DEFAULTS[key], bool):
+            return self.prefs.GetBool(key, DEFAULTS[key])
+        if isinstance(DEFAULTS[key], int):
+            return self.prefs.GetInt(key, DEFAULTS[key])
         field = key.replace(" ", "")
         return self.prefs.GetString(field, DEFAULTS[key])
 
@@ -93,12 +97,16 @@ class PixelSettings(QtCore.QObject):
                 for bar in self.window.findChildren(QtWidgets.QToolBar):
                     if bar.parentWidget() == self.window and bar.iconSize() != size:
                         bar.setIconSize(size)
-            elif key == "Animated":
+            elif isinstance(value, int) and not isinstance(value, bool):
+                self.prefs.SetInt(key, value)
+            elif isinstance(value, bool):
                 self.prefs.SetBool(key, value)
-                if not value:
+                if key == "Animated" and not value:
                     self.tips.dismiss()
             else:
                 self.prefs.SetString(key.replace(" ", ""), value)
+        if PIE["DEFAULTS"].keys() & changes.keys():
+            self.pie.configure()
         if "Icon Palette" in changes:
             self.refresh_icons()
         self.sync()
@@ -148,10 +156,12 @@ class PixelSettings(QtCore.QObject):
         family = self.current("Typography")
         self.typography(family if family in self.fonts else "Inter")
         self.dock_titles(True)
+        self.pie.sync_tabs()
         self.check()
 
     def stop(self):
         self.timer.stop()
+        self.pie.stop()
         self.tips.stop()
         self.home.stop()
         if self.dialog is not None:
@@ -177,8 +187,16 @@ class SettingsDialog(QtWidgets.QDialog):
         self.setWindowTitle("Aurora Settings")
         self.setMinimumWidth(452)
         self.setWindowModality(QtCore.Qt.WindowModal)
-        layout = QtWidgets.QVBoxLayout(self)
-        layout.setContentsMargins(20, 18, 20, 18)
+        outer = QtWidgets.QVBoxLayout(self)
+        outer.setContentsMargins(14, 14, 14, 14)
+        tabs = QtWidgets.QTabWidget()
+        outer.addWidget(tabs)
+        appearance = QtWidgets.QWidget()
+        self.pie = PIE["PieOptions"]()
+        tabs.addTab(appearance, "Appearance")
+        tabs.addTab(self.pie, "Pie Menu")
+        layout = QtWidgets.QVBoxLayout(appearance)
+        layout.setContentsMargins(12, 12, 12, 12)
         layout.setSpacing(16)
         form = QtWidgets.QFormLayout()
         form.setSpacing(14)
@@ -232,9 +250,10 @@ class SettingsDialog(QtWidgets.QDialog):
         apply.setDefault(True)
         apply.clicked.connect(self.commit)
         buttons.addWidget(apply)
-        layout.addLayout(buttons)
+        outer.addLayout(buttons)
 
     def populate(self, values):
+        self.pie.populate(values)
         size = values["Icon Size"]
         if self.sizes.button(size) is None:
             self.sizes.setExclusive(False)
@@ -260,7 +279,10 @@ class SettingsDialog(QtWidgets.QDialog):
             label.setPixmap(icon.pixmap(size, size))
 
     def commit(self):
-        changes = {"Typography": self.typeface.currentText(),
+        pie = self.pie.values()
+        if pie is None:
+            return
+        changes = {**pie, "Typography": self.typeface.currentText(),
                    "Icon Palette": "Steel" if self.steel_button.isChecked() else "Original",
                    "Animated": self.animated.isChecked()}
         if self.sizes.checkedId() > 0:
