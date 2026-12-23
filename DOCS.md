@@ -1,10 +1,10 @@
 # Aurora Theme user guide
 
-**Version 2.6.0** · [Installation](README.md#installation) · [Updating](README.md#updating) · [Removal](README.md#removal)
+**Version 2.7.0** · [Installation](README.md#installation) · [Updating](README.md#updating) · [Removal](README.md#removal)
 
 Aurora installs three themes together. Choose **Aurora Pixel Dark** for the shortcuts and previews in this guide, **Aurora Modern** for grouped toolbars, or **Aurora Theme** for light panels and a graphite viewport. Keep all three folders together.
 
-[First model](#first-model) · [Pie Menu](#pie-menu) · [Smart Pie Menu](#smart-pie-menu) · [Command Palette](#command-palette) · [Contextual Toolbar](#contextual-toolbar) · [Appearance](#appearance) · [Aurora Start](#aurora-start) · [Modern](#aurora-modern) · [Troubleshooting](#troubleshooting)
+[First model](#first-model) · [Smart Tree](#smart-tree) · [Pie Menu](#pie-menu) · [Smart Pie Menu](#smart-pie-menu) · [Command Palette](#command-palette) · [Contextual Toolbar](#contextual-toolbar) · [Appearance](#appearance) · [Aurora Start](#aurora-start) · [Modern](#aurora-modern) · [Troubleshooting](#troubleshooting)
 
 ## Pixel Dark shortcuts
 
@@ -31,6 +31,27 @@ Try the three shortcuts in a new document. This exercise creates a cube. You can
 ![Contextual Toolbar for a solid edge with Fillet, Chamfer, Normals and Measure](docs/images/edge.png)
 
 The screenshots show FreeCAD 26.3 on Windows with Surface Offset installed. Your available tools, language and layout may differ. Surface Offset and Curves are optional.
+
+## Smart Tree
+
+Choose **Aurora → Smart Tree** or click the **Smart Tree** tab next to **Model**. Use the same menu to reopen it after closing. If Model is floating, hidden or in an overlay, the panel may open separately. You can drag its title bar to dock it.
+
+![Smart Tree showing virtual folders and a favorite in a sample document](docs/images/smart-tree.png)
+
+The panel lists objects in the active document. Folders are virtual. Opening the tree, searching and starring objects leave the document hierarchy, dependencies and geometry unchanged. Use **Model** to inspect the original dependency tree.
+
+| Grouping | How objects are sorted |
+| --- | --- |
+| By Type | Sketches, curves, surfaces, shells, solids, offsets, Boolean operations, features, containers and other types. |
+| By Workbench | Estimated from type, proxy and recognized names. Generic features can appear under Other. |
+| By Visibility | The object's own visibility flag. A hidden parent can still mask a visible child. |
+| By Status | Errors, pending updates and remaining objects based on FreeCAD state. This does not run a geometry check. |
+
+- Type a label, internal name or type in the search box. Matching folders expand. Use **+** and **−** to expand or collapse all folders.
+- Click a row to select the object. Use Ctrl for multiple objects. A selection in the 3D view highlights its object in the tree. Open its folder to see the highlight.
+- Click **☆** to keep an object in Favorites. The same object remains in its category and counts once in the footer. Stars are stored in local Aurora preferences by document UID and internal object name. If an object name is reused, the star can follow that name.
+- Click an eye to change visibility. A folder eye affects only its listed objects, including when filtered. An amber eye means mixed visibility. Click once to show all listed objects and again to hide them. Visibility edits use a FreeCAD transaction. Use **Undo** when enabled.
+- Red text and **!** indicate errors. Hover over an object for its type and status. Finish active edits and tasks before selecting objects or changing visibility from this panel.
 
 ## Pie Menu
 
@@ -230,5 +251,6 @@ Window scaling, translations and custom layouts can cause overflow. FreeCAD reta
 | 2.4 | Contextual Toolbar and selection-based suggestions |
 | 2.5 | Settings sidebar, six accents, interface density and toolbar borders |
 | 2.6 | Smart Pie Menu for six workbenches |
+| 2.7 | Smart Tree with virtual groups, search, favorites and visibility controls |
 
 The screenshots and interaction checks used an isolated Windows FreeCAD 26.3 profile. Physical shortcuts, high-DPI layouts, third-party tools and Fedora Flatpak behavior may vary. See the [project overview and credits](README.md#package-contents) for artwork and font sources.

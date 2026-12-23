@@ -90,6 +90,8 @@ Pixel Dark combines graphite panels, a mint selection color and a pixel-art icon
 | **Ctrl+Alt+P** | Search commands, save favorites and revisit recent tools | [Command Palette](DOCS.md#command-palette) |
 | **Shift+Q** | Show tools for selected geometry | [Contextual Toolbar](DOCS.md#contextual-toolbar) |
 
+Open **Aurora → Smart Tree** for a [virtual folder view](DOCS.md#smart-tree) of the active document. Search, favorite and select objects without reorganizing the native Model hierarchy. Eye buttons change object visibility.
+
 Start with [a cube and a fillet preview](DOCS.md#first-model). Explore [Aurora Start](DOCS.md#aurora-start), [appearance settings](DOCS.md#appearance) and [animated help](DOCS.md#animated-help). Reapplying Pixel Dark loads the viewport and navigation cube colors and sets FreeCAD's global toolbar size to 20 px.
 
 The pack loads fonts for the application session only. See the sources and licenses for [Pixelify Sans](https://github.com/google/fonts/tree/main/ofl/pixelifysans) ([OFL](Aurora%20Pixel%20Dark/fonts/pixelifysans-OFL.txt)) and [Jersey 10](https://github.com/google/fonts/tree/main/ofl/jersey10) ([OFL](Aurora%20Pixel%20Dark/fonts/jersey10-OFL.txt)).

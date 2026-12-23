@@ -119,3 +119,8 @@ Windows FreeCAD 26.3, isolated offscreen profile. Verified Cancel, Apply, Ocean 
 smart_pie.py builds command segments for the current workbench. Keep wheel drawing, input and cleanup in pie_menu.py. Share selection signatures with the contextual toolbar and reuse the palette for icon lookup and guarded dispatch. Avoid automatic workbench changes. Limit the edit exception to Sketcher tools inside an active sketch. The workbench shortcut remains separate.
 
 Windows FreeCAD 26.3 isolated offscreen profile. Simulated keyboard and pointer events opened all six tool wheels, including Sketcher edit and Surface Offset. Checked edge and solid ordering, Escape, selection change cancellation, Box creation and Cut with Box as base and Cylinder as tool, alternative shortcut, settings exclusion and Tab. Verify physical shortcuts, high DPI and Fedora manually.
+## Pixel Dark 2.7
+
+smart_tree.py owns the dock, coalesced document updates and selection sync. tree_groups.py provides classification and pixel icons. Never reparent document objects. Treat source workbench as a heuristic and object visibility as a local flag. Only explicit eye actions or Space may edit visibility. Store favorites in AuroraPixel by document UID and internal name. Remove both observers and detach the dock on theme exit.
+
+Windows FreeCAD 26.3, isolated offscreen profile. Verified group modes, rename, error indication, filtered visibility and Undo, selection order, document switching, favorites, reopening and zero/one Smart Tree dock on light/Pixel transitions. Verify large assemblies, nested visibility, custom dock arrangements, saved document identifiers and Fedora manually.

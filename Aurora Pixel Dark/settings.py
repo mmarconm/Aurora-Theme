@@ -33,6 +33,7 @@ class PixelSettings(QtCore.QObject):
         self.menu.addAction("Aurora Settings…").triggered.connect(self.configure)
         self.home = runpy.run_path(str(ROOT / "welcome.py"))["StartPage"](self)
         self.menu.addAction("Aurora Start").triggered.connect(self.home.open)
+        self.smart_tree = runpy.run_path(str(ROOT / "smart_tree.py"))["SmartTree"](self, PALETTE["blocked"])
         self.menu.addSeparator()
         previews = runpy.run_path(str(ROOT / "previews.py"))
         self.tips = previews["Previews"](self)
@@ -121,6 +122,8 @@ class PixelSettings(QtCore.QObject):
                     self.tips.dismiss()
             else:
                 self.prefs.SetString(key.replace(" ", ""), value)
+        if "Accent" in changes:
+            self.smart_tree.schedule()
         if "PaletteShortcut" in changes:
             self.palette.configure()
         if CONTEXT["DEFAULTS"].keys() & changes.keys():
@@ -183,6 +186,7 @@ class PixelSettings(QtCore.QObject):
 
     def stop(self):
         self.timer.stop()
+        self.smart_tree.stop()
         self.context_bar.stop()
         self.palette.stop()
         self.pie.stop()

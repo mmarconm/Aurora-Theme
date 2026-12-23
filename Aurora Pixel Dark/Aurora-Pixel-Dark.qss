@@ -339,3 +339,15 @@ QFrame#AuroraContext { background: #24272b; border: 2px solid #111518; border-ra
 #AuroraContext QToolButton:hover:enabled { background: #27514e; border-color: #7cdbbc; }
 #AuroraContext QToolButton:pressed:enabled { background: #1d3937; border-color: #4a8b7d; }
 #AuroraContext QToolButton:disabled { background: #282b30; color: #939da3; }
+/* Virtual object groups keep the native Model tree independent. */
+QWidget#SmartPanel { background: #292b30; }
+#SmartPanel QTreeWidget { border: none; background: #202124; }
+#SmartPanel QTreeWidget::item { padding: 3px 0; }
+#SmartPanel QTreeWidget::item:hover:!selected { background: #35393e; }
+#SmartPanel QLabel#SmartCount { color: #b6c0c9; padding: 2px 4px; }
+#SmartPanel QToolButton { font-size: 15px; padding: 0; }
+#SmartPanel QLineEdit, #SmartPanel QComboBox { padding: 5px; }
+#SmartTitle { background: #36393e; border-bottom: 1px solid #18191c; }
+#SmartTitle QLabel { color: #ebeff3; font-weight: bold; }
+#SmartTitle QToolButton { background: transparent; border: none; padding: 0; }
+#SmartTitle QToolButton:hover { background: #515960; }
