@@ -1,4 +1,4 @@
-"""Hold a key over an idle FreeCAD 3D view to switch workbenches."""
+"""Hold a shortcut in the 3D view to switch workbenches or run a command."""
 from math import atan2, cos, hypot, pi, sin
 from PySide import QtCore as C, QtGui as G, QtWidgets as W
 import FreeCAD as App
@@ -7,9 +7,10 @@ import FreeCADGui as Gui
 Qt = C.Qt
 EVENT = C.QEvent
 KEYS = {"Tab": Qt.Key_Tab, "F6": Qt.Key_F6, "F7": Qt.Key_F7, "F8": Qt.Key_F8}
+SMART_KEYS = ("Shift+Tab", "Ctrl+Alt+Space", "Disabled")
 PREFERRED = ("PartDesign", "Part", "Surface", "Assembly", "SurfaceOffset",
              "Curves", "Draft", "Sketcher", "TechDraw", "Spreadsheet", "Mesh")
-DEFAULTS = {"PieEnabled": True, "PieShortcut": "Tab", "PieRadius": 140,
+DEFAULTS = {"SmartShortcut": SMART_KEYS[0], "PieEnabled": True, "PieShortcut": "Tab", "PieRadius": 140,
             "PieIconSize": 32, "PieAnimation": True, "PieHideTabs": False,
             "PieFavorites": ""}
 
@@ -46,7 +47,11 @@ class PieOptions(W.QWidget):
         form.addRow(self.enabled)
         self.shortcut = W.QComboBox()
         self.shortcut.addItems(list(KEYS))
-        form.addRow("Hold in 3D view", self.shortcut)
+        form.addRow("Workbenches", self.shortcut)
+        self.smart = W.QComboBox()
+        self.smart.addItems(SMART_KEYS)
+        self.smart.setToolTip("Hold in the 3D view, point at a tool and release to run it.")
+        form.addRow("Smart Pie Menu", self.smart)
         sizes = W.QHBoxLayout()
         self.radius = W.QSpinBox()
         self.radius.setRange(110, 210)
@@ -76,12 +81,13 @@ class PieOptions(W.QWidget):
             grid.addWidget(combo, i%4, 2*(i//4)+1)
             self.slots.append(combo)
         form.addRow(grid)
-        tip = W.QLabel("Release over a workbench to switch. Return to the center or press Esc to cancel.")
+        tip = W.QLabel("Hold the shortcut and release over a tool or workbench. Return to the center or press Esc to cancel.")
         tip.setWordWrap(True)
         form.addRow(tip)
 
     def populate(self, values):
         self.enabled.setChecked(values["PieEnabled"])
+        self.smart.setCurrentText(values["SmartShortcut"])
         shortcut = values["PieShortcut"]
         self.shortcut.setCurrentText(shortcut if shortcut in KEYS else "Tab")
         self.radius.setValue(values["PieRadius"])
@@ -105,7 +111,7 @@ class PieOptions(W.QWidget):
         if not names or len(set(names)) != len(names):
             W.QMessageBox.warning(self, "Pie Menu", "Choose at least one workbench and remove duplicate entries.")
             return None
-        return {"PieEnabled": self.enabled.isChecked(), "PieShortcut": self.shortcut.currentText(),
+        return {"SmartShortcut": self.smart.currentText(), "PieEnabled": self.enabled.isChecked(), "PieShortcut": self.shortcut.currentText(),
                 "PieRadius": self.radius.value(), "PieIconSize": self.icons.currentData(),
                 "PieAnimation": self.motion.isChecked(), "PieHideTabs": self.hide.isChecked(),
                 "PieFavorites": self.saved if names == self.initial else ",".join(names)}
@@ -146,7 +152,9 @@ class Wheel(W.QWidget):
         delta = self.mapFromGlobal(pos) - self.mid
         count = len(self.items)
         index = -1
-        if (pos-self.origin).manhattanLength() > 5 and hypot(delta.x(),delta.y()) > self.dead:
+        distance = hypot(delta.x(), delta.y())
+        in_range = self.active is not None or distance <= self.radius
+        if in_range and (pos-self.origin).manhattanLength() > 5 and distance > self.dead:
             angle = atan2(delta.x(), -delta.y())
             index = int((angle/(2*pi)*count + .5) % count)
         if index != self.selected:
@@ -205,8 +213,9 @@ class Wheel(W.QWidget):
             painter.setPen(G.QPen(G.QColor("#627078"), 2))
             painter.drawEllipse(C.QPoint(),h,h)
             chosen = self.items[self.selected] if self.selected >= 0 else None
-            title = chosen[1] if chosen else "Aurora"
-            hint = ("Switch" if chosen[3] else "Unavailable") if chosen else "Cancel"
+            title = chosen[1] if chosen else ("Tools" if self.active is None else "Aurora")
+            action = "Run" if self.active is None else "Switch"
+            hint = (action if chosen[3] else "Unavailable") if chosen else "Cancel"
             if chosen and chosen[0] == self.active:
                 hint = "Active"
             painter.setPen(G.QColor(accent))
@@ -223,9 +232,12 @@ class Wheel(W.QWidget):
 
 
 class PieMenu(C.QObject):
-    def __init__(self, owner):
+    def __init__(self, owner, smart, context, palette):
         super().__init__(owner)
         self.owner = owner
+        self.smart = smart
+        self.modules = (context, palette)
+        self.commands = None
         self.window = owner.window
         self.app = W.QApplication.instance()
         self.area = self.window.findChild(W.QMdiArea)
@@ -265,7 +277,7 @@ class PieMenu(C.QObject):
             bar.setMaximumHeight(high)
             bar.setMinimumHeight(low)
 
-    def context(self, allow_tree=False):
+    def context(self, allow_tree=False, tools=False):
         if (not self.area or not self.owner.active() or self.app.activeModalWidget()
                 or self.app.activePopupWidget() or self.app.mouseButtons() != Qt.NoButton):
             return None
@@ -276,31 +288,42 @@ class PieMenu(C.QObject):
         focus = self.app.focusWidget()
         tree = allow_tree and focus and focus.inherits("Gui::TreeWidget")
         if not tree and focus not in (sub, view) and not (focus and view.isAncestorOf(focus) and
-                (focus.inherits("Gui::View3DInventorViewer") or focus.inherits("QOpenGLWidget"))):
+                (focus.inherits("Gui::View3DInventorViewer") or focus.inherits("QOpenGLWidget")
+                 or isinstance(focus, W.QGraphicsView))):
             return None
         doc = Gui.activeDocument()
-        if (not doc or doc.getInEdit() or Gui.Control.activeDialog()
-                or getattr(App, "activeDraftCommand", None)):
+        if not doc or getattr(App, "activeDraftCommand", None):
+            return None
+        if (doc.getInEdit() or Gui.Control.activeDialog()) and not (tools and self.smart["editing_sketch"]()):
             return None
         return view
 
-    def begin(self):
-        view = self.context()
+    def begin(self, tools=False):
+        view = self.context(tools=tools)
         if not view or min(self.window.width(), self.window.height()) < 220:
             return False
         pos = G.QCursor.pos()
         target = self.app.widgetAt(pos)
         if not target or (target != view and not view.isAncestorOf(target)):
             return False
-        items = workbenches()
-        keys = favorites(self.options["PieFavorites"], items)
-        if not keys:
-            return False
+        if tools:
+            commands = self.smart["Commands"](self.owner, *self.modules)
+            choices = commands.build()
+            if not choices:
+                return False
+            active = None
+            self.commands = commands
+        else:
+            items = workbenches()
+            choices = [(k, *items[k]) for k in favorites(self.options["PieFavorites"], items)]
+            if not choices:
+                return False
+            active = Gui.activeWorkbench().name()
+        self.owner.context_bar.dismiss()
         self.owner.tips.dismiss()
         W.QToolTip.hideText()
         self.view = view
-        self.wheel = Wheel(self.window, [(k, *items[k]) for k in keys],
-                           Gui.activeWorkbench().name(), pos, self.options["PieRadius"],
+        self.wheel = Wheel(self.window, choices, active, pos, self.options["PieRadius"],
                            self.options["PieIconSize"], self.options["PieAnimation"], self.owner.accent_colors())
         self.timer.start()
         return True
@@ -318,6 +341,7 @@ class PieMenu(C.QObject):
 
     def cancel(self):
         self.timer.stop()
+        self.commands = None
         if self.wheel is not None:
             self.wheel.hide()
             self.wheel.deleteLater()
@@ -328,38 +352,68 @@ class PieMenu(C.QObject):
         wheel = self.wheel
         wheel.point(G.QCursor.pos())
         choice = wheel.items[wheel.selected] if wheel.selected >= 0 else None
-        view = self.view
+        view, commands = self.view, self.commands
         self.cancel()
         if not choice or not choice[3] or choice[0] == wheel.active:
             return
 
-        def switch():
-            if not self.running or self.context() != view:
-                return
+        def dispatch():
             try:
+                if not self.running or self.context(tools=commands is not None) != view:
+                    return
+                if commands:
+                    commands.run(choice[0])
+                    return
                 item = workbenches().get(choice[0])
                 if item and item[2]:
                     Gui.activateWorkbench(choice[0])
             except Exception as exc:
                 App.Console.PrintError(f"Aurora Pie Menu: {exc}\n")
 
-        C.QTimer.singleShot(0, switch)
+        C.QTimer.singleShot(0, dispatch)
+
+    def smart_key(self, event):
+        shortcut = self.options["SmartShortcut"]
+        if shortcut == "Shift+Tab":
+            match = (event.key() in (Qt.Key_Tab, Qt.Key_Backtab)
+                     and event.modifiers() == Qt.ShiftModifier)
+        elif shortcut == "Ctrl+Alt+Space":
+            match = event.key() == Qt.Key_Space and event.modifiers() == (Qt.ControlModifier | Qt.AltModifier)
+        else:
+            return False
+        if not match:
+            return False
+        lookup = getattr(Gui.Command, "listByShortcut", None)
+        if lookup and lookup(shortcut):
+            return False
+        seq = G.QKeySequence(shortcut)
+        return not any(seq in a.shortcuts() for a in self.window.findChildren(G.QAction)) and not any(
+            s.key() == seq for s in self.window.findChildren(G.QShortcut))
 
     def eventFilter(self, obj, event):
         kind = event.type()
         if self.wheel is None:
-            if (kind != EVENT.KeyPress or not self.options["PieEnabled"]
-                    or event.key() != self.key or event.modifiers() != Qt.NoModifier
-                    or event.isAutoRepeat() or obj != self.app.focusWidget()):
+            if kind != EVENT.KeyPress or event.isAutoRepeat() or obj != self.app.focusWidget():
                 return False
             try:
-                return self.begin()
-            except (RuntimeError, AttributeError) as exc:
+                tools = self.smart_key(event)
+                if not tools and (not self.options["PieEnabled"] or event.key() != self.key
+                                  or event.modifiers() != Qt.NoModifier):
+                    return False
+                return self.begin(tools)
+            except Exception as exc:
                 self.cancel()
                 App.Console.PrintWarning(f"Aurora Pie Menu: {exc}\n")
                 return False
         if kind in (EVENT.KeyPress, EVENT.KeyRelease):
-            if event.key() == self.key:
+            if self.commands:
+                if event.key() in (Qt.Key_Shift, Qt.Key_Control, Qt.Key_Alt) and kind == EVENT.KeyRelease:
+                    return False
+                match = (event.key() in (Qt.Key_Tab, Qt.Key_Backtab) if self.options["SmartShortcut"] == "Shift+Tab"
+                         else event.key() == Qt.Key_Space)
+            else:
+                match = event.key() == self.key
+            if match:
                 if kind == EVENT.KeyRelease and not event.isAutoRepeat():
                     self.finish()
                 return True

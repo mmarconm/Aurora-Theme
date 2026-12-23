@@ -8,6 +8,7 @@ from PySide import QtCore, QtGui, QtWidgets
 
 ROOT = Path(__file__).parent
 FONTS = {"Pixelify Sans": "pixelifysans.ttf", "Jersey 10": "jersey10.ttf"}
+SMART = runpy.run_path(str(ROOT / "smart_pie.py"))
 PIE = runpy.run_path(str(ROOT / "pie_menu.py"))
 PALETTE = runpy.run_path(str(ROOT / "command_palette.py"))
 CONTEXT = runpy.run_path(str(ROOT / "context_toolbar.py"))
@@ -35,7 +36,7 @@ class PixelSettings(QtCore.QObject):
         self.menu.addSeparator()
         previews = runpy.run_path(str(ROOT / "previews.py"))
         self.tips = previews["Previews"](self)
-        self.pie = PIE["PieMenu"](self)
+        self.pie = PIE["PieMenu"](self, SMART, CONTEXT, PALETTE)
         self.palette = PALETTE["Palette"](self, previews, PIE["workbenches"])
         self.context_bar = CONTEXT["ContextToolbar"](self, PALETTE)
         self.menu.addSeparator()

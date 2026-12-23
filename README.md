@@ -86,6 +86,7 @@ Pixel Dark combines graphite panels, a mint selection color and a pixel-art icon
 | Shortcut | Action | Guide |
 | --- | --- | --- |
 | Hold **Tab** | Point to a workbench and release to switch | [Pie Menu](DOCS.md#pie-menu) |
+| Hold **Shift+Tab** | Point to a tool in the current workbench and release to run it | [Smart Pie Menu](DOCS.md#smart-pie-menu) |
 | **Ctrl+Alt+P** | Search commands, save favorites and revisit recent tools | [Command Palette](DOCS.md#command-palette) |
 | **Shift+Q** | Show tools for selected geometry | [Contextual Toolbar](DOCS.md#contextual-toolbar) |
 

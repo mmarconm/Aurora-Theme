@@ -1,16 +1,17 @@
 # Aurora Theme user guide
 
-**Version 2.5.0** · [Installation](README.md#installation) · [Updating](README.md#updating) · [Removal](README.md#removal)
+**Version 2.6.0** · [Installation](README.md#installation) · [Updating](README.md#updating) · [Removal](README.md#removal)
 
 Aurora installs three themes together. Choose **Aurora Pixel Dark** for the shortcuts and previews in this guide, **Aurora Modern** for grouped toolbars, or **Aurora Theme** for light panels and a graphite viewport. Keep all three folders together.
 
-[First model](#first-model) · [Pie Menu](#pie-menu) · [Command Palette](#command-palette) · [Contextual Toolbar](#contextual-toolbar) · [Appearance](#appearance) · [Aurora Start](#aurora-start) · [Modern](#aurora-modern) · [Troubleshooting](#troubleshooting)
+[First model](#first-model) · [Pie Menu](#pie-menu) · [Smart Pie Menu](#smart-pie-menu) · [Command Palette](#command-palette) · [Contextual Toolbar](#contextual-toolbar) · [Appearance](#appearance) · [Aurora Start](#aurora-start) · [Modern](#aurora-modern) · [Troubleshooting](#troubleshooting)
 
 ## Pixel Dark shortcuts
 
 | What you want to do | Default | Alternative |
 | --- | --- | --- |
 | Switch workbenches | Hold **Tab**, point, release | **F6**, **F7** or **F8** |
+| Run a tool in the current workbench | Hold **Shift+Tab**, point, release | **Ctrl+Alt+Space** or **Disabled** |
 | Find a command by name | **Ctrl+Alt+P** | **Ctrl+Shift+K**, **Ctrl+K** or **Menu only** |
 | Show tools for selected geometry | **Shift+Q** | **Ctrl+Alt+Q** or automatic activation |
 | Dismiss the open Aurora control | **Esc** | Release in the center of the Pie Menu to cancel |
@@ -46,7 +47,8 @@ Open **Aurora → Aurora Settings… → Pie Menu**.
 | Setting | How it works |
 | --- | --- |
 | Enable workbench pie menu | Enabled by default. Clear it to release the shortcut. |
-| Hold in 3D view | Choose the key you want to hold. |
+| Workbenches | Choose the key to hold for switching workbenches. |
+| Smart Pie Menu | Set the separate shortcut for tools or disable it. |
 | Radius | 110–210 px. The default is 140 px. |
 | Icon size | 24, 32 or 40 px. The default is 32 px, independent of the main toolbar. |
 | Animate opening | Turns the opening animation on or off. |
@@ -56,6 +58,29 @@ Open **Aurora → Aurora Settings… → Pie Menu**.
 ![Pie Menu settings with eight numbered favorite positions](docs/images/pie-settings.png)
 
 Choose **Apply** to save. **Cancel** discards pending changes. The wheel stays out of text fields, active task dialogs, document edit mode and active Draft commands.
+
+## Smart Pie Menu
+
+Click inside the 3D view. Hold **Shift+Tab**, move onto a segment, read the tool name in the center and release **Tab** to run it. Keep the pointer inside the ring. Release at the center or outside the ring, or press **Esc**, to cancel. Dimmed commands are unavailable. A command may still require more input.
+
+**Try it in Part.** Select the base solid first and the cutting solid second. Hold **Shift+Tab** and point to **Cut** at the upper right. Releasing there runs the native Cut command in selection order. Changing the selection before release cancels the action.
+
+| Part · Two solids | Sketcher · Editing | Surface Offset |
+| --- | --- | --- |
+| ![Cut highlighted](docs/images/smart-cut.png) | ![Line highlighted](docs/images/smart-sketch.png) | ![Stitch highlighted](docs/images/smart-offset.png) |
+
+The top segment is the first suggestion. The wheel uses the active workbench and never switches it for you.
+
+| Workbench | Examples |
+| --- | --- |
+| Part Design | Sketch, Pad and Pocket on a planar face. Fillet and Chamfer for solid edges. |
+| Part | Primitives, Extrude, edge tools and Boolean operations. |
+| Sketcher | New Sketch outside editing. While editing a sketch, draw lines, circles, arcs and rectangles, trim or constrain geometry. |
+| Draft | Line, Wire and Rectangle. Move, Rotate and Offset come first with a selection. |
+| Surface | Filling, Sections and Blend Curve. Extend Face comes first for a face. |
+| Surface Offset | Six tools when the extension is installed and active. |
+
+Under **Aurora → Aurora Settings… → Pie Menu**, both wheels share radius, icon size and animation. The smart shortcut works independently of the workbench wheel. Use **Ctrl+Alt+Space** if Shift+Tab conflicts with another shortcut. Other workbenches, editors and active tasks keep their normal key handling, except for the sketch tools during sketch editing.
 
 ## Command Palette
 
@@ -204,5 +229,6 @@ Window scaling, translations and custom layouts can cause overflow. FreeCAD reta
 | 2.3 | Command Palette, favorites and history |
 | 2.4 | Contextual Toolbar and selection-based suggestions |
 | 2.5 | Settings sidebar, six accents, interface density and toolbar borders |
+| 2.6 | Smart Pie Menu for six workbenches |
 
 The screenshots and interaction checks used an isolated Windows FreeCAD 26.3 profile. Physical shortcuts, high-DPI layouts, third-party tools and Fedora Flatpak behavior may vary. See the [project overview and credits](README.md#package-contents) for artwork and font sources.

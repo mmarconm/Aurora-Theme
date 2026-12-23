@@ -114,3 +114,8 @@ Isolated Windows FreeCAD 26.3 verified manual and automatic opening, Escape, dis
 Keep Accent, Density and Borders in AuroraPixel. appearance.py owns the optional main-window QSS layer. Remove only that layer on controller shutdown. Mint, Normal and Pixel preserve the original pack stylesheet. Stage edits in SettingsDialog and preview them locally until Apply. Keep density independent of the global toolbar icon size. Leave viewport colors and illustration palettes alone.
 
 Windows FreeCAD 26.3, isolated offscreen profile. Verified Cancel, Apply, Ocean with Compact and Soft across a restart, Copper with Comfortable and Flat, restoring defaults and removing the style layer when switching controllers. Check Pie Menu interaction, high DPI, third-party toolbar layouts and Fedora manually.
+## Pixel Dark 2.6
+
+smart_pie.py builds command segments for the current workbench. Keep wheel drawing, input and cleanup in pie_menu.py. Share selection signatures with the contextual toolbar and reuse the palette for icon lookup and guarded dispatch. Avoid automatic workbench changes. Limit the edit exception to Sketcher tools inside an active sketch. The workbench shortcut remains separate.
+
+Windows FreeCAD 26.3 isolated offscreen profile. Simulated keyboard and pointer events opened all six tool wheels, including Sketcher edit and Surface Offset. Checked edge and solid ordering, Escape, selection change cancellation, Box creation and Cut with Box as base and Cylinder as tool, alternative shortcut, settings exclusion and Tab. Verify physical shortcuts, high DPI and Fedora manually.
