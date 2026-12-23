@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata2990">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[wmayer]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:title>Arch_Remove</dc:title>
+        <dc:date>2011-10-10</dc:date>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/Mod/Arch/Resources/icons/Arch_Remove.svg</dc:identifier>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <ns2:license>https://www.gnu.org/copyleft/lesser.html</ns2:license>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title>[agryson] Alexander Gryson</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+      </ns2:Work>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M7 6h2v1H7ZM2 7h5v1H2ZM9 7h9v1H9ZM1 8h1v1H1ZM18 8h1v1H18ZM1 9h1v1H1ZM18 9h1v1H18ZM1 10h1v1H1ZM18 10h1v1H18ZM1 11h1v1H1ZM18 11h1v1H18ZM2 12h5v1H2ZM9 12h9v1H9ZM7 13h2v1H7Z"/>
+<path fill="#e87936" d="M7 7h2v1H7ZM17 8h1v1H17ZM2 9h1v1H2ZM14 9h2v1H14ZM17 9h1v1H17ZM2 10h1v1H2ZM10 10h8v1H10ZM2 11h1v1H2ZM17 11h1v1H17Z"/>
+<path fill="#ffd086" d="M2 8h1v1H2ZM7 8h2v1H7ZM3 9h11v1H3ZM16 9h1v1H16ZM3 10h7v1H3ZM3 11h14v1H3Z"/>
+<path fill="#ffe6ad" d="M3 8h4v1H3ZM9 8h8v1H9Z"/>
+<path fill="#923d1e" d="M7 12h2v1H7Z"/>
+</svg>

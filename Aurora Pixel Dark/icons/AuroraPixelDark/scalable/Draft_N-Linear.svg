@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<ns0:title xmlns:ns0="http://www.w3.org/2000/svg" id="title830">Draft_N-Linear</ns0:title>
+  
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata4153">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title>Draft_N-Linear</dc:title>
+        <dc:date>Sat Feb 15 23:00:00 2020 +0000</dc:date>
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[vocx]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/Mod/Draft/Resources/icons/Draft_N-Linear.svg</dc:identifier>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title />
+          </ns2:Agent>
+        </dc:contributor>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>line</rdf:li>
+            <rdf:li>wire</rdf:li>
+            <rdf:li>polyline</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+        <dc:description>A polygonal line moving to the right: one line segment going up, another going down, and up again</dc:description>
+        <ns2:license rdf:resource="http://creativecommons.org/licenses/by-sa/4.0/" />
+      </ns2:Work>
+      <ns2:License rdf:about="http://creativecommons.org/licenses/by-sa/4.0/">
+        <ns2:permits rdf:resource="http://creativecommons.org/ns#Reproduction" />
+        <ns2:permits rdf:resource="http://creativecommons.org/ns#Distribution" />
+        <ns2:requires rdf:resource="http://creativecommons.org/ns#Notice" />
+        <ns2:requires rdf:resource="http://creativecommons.org/ns#Attribution" />
+        <ns2:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks" />
+        <ns2:requires rdf:resource="http://creativecommons.org/ns#ShareAlike" />
+      </ns2:License>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M16 1h2v1H16ZM15 2h1v1H15ZM18 2h1v1H18ZM15 3h1v1H15ZM19 3h1v1H19ZM14 4h1v1H14ZM18 4h1v1H18ZM8 5h2v1H8ZM14 5h1v1H14ZM18 5h1v1H18ZM7 6h1v1H7ZM10 6h1v1H10ZM14 6h1v1H14ZM18 6h1v1H18ZM6 7h1v1H6ZM10 7h1v1H10ZM13 7h1v1H13ZM17 7h1v1H17ZM6 8h1v1H6ZM11 8h1v1H11ZM13 8h1v1H13ZM17 8h1v1H17ZM5 9h1v1H5ZM11 9h1v1H11ZM13 9h1v1H13ZM17 9h1v1H17ZM5 10h1v1H5ZM12 10h1v1H12ZM16 10h1v1H16ZM2 11h3v1H2ZM8 11h1v1H8ZM12 11h1v1H12ZM16 11h1v1H16ZM1 12h1v1H1ZM8 12h1v1H8ZM12 12h1v1H12ZM15 12h1v1H15ZM0 13h1v1H0ZM7 13h1v1H7ZM9 13h1v1H9ZM15 13h1v1H15ZM1 14h1v1H1ZM7 14h1v1H7ZM9 14h1v1H9ZM15 14h1v1H15ZM2 15h5v1H2ZM10 15h1v1H10ZM14 15h1v1H14ZM10 16h1v1H10ZM14 16h1v1H14ZM11 17h1v1H11ZM14 17h1v1H14ZM12 18h2v1H12Z"/>
+<path fill="#9dd5fa" d="M16 2h2v1H16ZM16 4h1v1H16ZM8 6h1v1H8ZM8 7h2v1H8ZM14 7h2v1H14ZM8 8h2v1H8ZM15 8h1v1H15ZM7 9h1v1H7ZM9 9h1v1H9ZM7 10h1v1H7ZM10 10h1v1H10ZM13 10h2v1H13ZM6 11h1v1H6ZM10 11h1v1H10ZM14 11h1v1H14ZM2 12h3v1H2ZM6 12h1v1H6ZM13 12h1v1H13ZM2 13h4v1H2ZM11 13h3v1H11ZM11 14h3v1H11ZM12 15h1v1H12ZM12 16h1v1H12Z"/>
+<path fill="#66a8e1" d="M16 3h2v1H16ZM15 4h1v1H15ZM17 4h1v1H17ZM15 5h2v1H15ZM9 6h1v1H9ZM15 6h2v1H15ZM7 7h1v1H7ZM16 7h1v1H16ZM7 8h1v1H7ZM10 8h1v1H10ZM14 8h1v1H14ZM6 9h1v1H6ZM8 9h1v1H8ZM10 9h1v1H10ZM14 9h2v1H14ZM6 10h1v1H6ZM9 10h1v1H9ZM11 10h1v1H11ZM15 10h1v1H15ZM5 11h1v1H5ZM7 11h1v1H7ZM11 11h1v1H11ZM13 11h1v1H13ZM5 12h1v1H5ZM10 12h2v1H10ZM14 12h1v1H14ZM6 13h1v1H6ZM10 13h1v1H10ZM14 13h1v1H14ZM11 15h1v1H11ZM13 15h1v1H13Z"/>
+<path fill="#4279b4" d="M18 3h1v1H18ZM17 5h1v1H17ZM17 6h1v1H17ZM16 8h1v1H16ZM16 9h1v1H16ZM8 10h1v1H8ZM9 11h1v1H9ZM15 11h1v1H15ZM7 12h1v1H7ZM9 12h1v1H9ZM1 13h1v1H1ZM2 14h5v1H2ZM10 14h1v1H10ZM14 14h1v1H14ZM11 16h1v1H11ZM13 16h1v1H13ZM12 17h2v1H12Z"/>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<ns0:title xmlns:ns0="http://www.w3.org/2000/svg" id="title853">Draft_NewLayer</ns0:title>
+  
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata5826">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title>Draft_NewLayer</dc:title>
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[Yorik van Havre]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/Mod/Draft/Resources/icons/Draft_NewLayer.svg</dc:identifier>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title>[agryson] Alexander Gryson</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>page</rdf:li>
+            <rdf:li>pages</rdf:li>
+            <rdf:li>rectangles</rdf:li>
+            <rdf:li>stack</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+        <dc:description>A layer with a plus sign on its bottom right corner.</dc:description>
+        <ns2:license rdf:resource="http://creativecommons.org/licenses/by-sa/4.0/" />
+      </ns2:Work>
+      <ns2:License rdf:about="http://creativecommons.org/licenses/by-sa/4.0/">
+        <ns2:permits rdf:resource="http://creativecommons.org/ns#Reproduction" />
+        <ns2:permits rdf:resource="http://creativecommons.org/ns#Distribution" />
+        <ns2:requires rdf:resource="http://creativecommons.org/ns#Notice" />
+        <ns2:requires rdf:resource="http://creativecommons.org/ns#Attribution" />
+        <ns2:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks" />
+        <ns2:requires rdf:resource="http://creativecommons.org/ns#ShareAlike" />
+      </ns2:License>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M7 5h4v1H7ZM5 6h2v1H5ZM11 6h2v1H11ZM4 7h1v1H4ZM13 7h3v1H13ZM3 8h1v1H3ZM16 8h2v1H16ZM2 9h1v1H2ZM18 9h1v1H18ZM1 10h1v1H1ZM18 10h1v1H18ZM2 11h1v1H2ZM18 11h1v1H18ZM3 12h3v1H3ZM18 12h1v1H18ZM6 13h2v1H6ZM19 13h1v1H19ZM8 14h1v1H8ZM19 14h1v1H19ZM9 15h1v1H9ZM18 15h1v1H18ZM9 16h1v1H9ZM18 16h1v1H18ZM10 17h1v1H10ZM17 17h1v1H17ZM11 18h2v1H11ZM15 18h2v1H15ZM13 19h2v1H13Z"/>
+<path fill="#f5f6ed" d="M7 6h2v1H7ZM6 7h1v1H6ZM10 7h2v1H10ZM5 8h1v1H5ZM12 8h2v1H12ZM4 9h1v1H4ZM9 9h1v1H9ZM11 9h1v1H11ZM16 9h1v1H16ZM3 10h1v1H3ZM10 10h1v1H10ZM12 10h4v1H12ZM5 11h2v1H5ZM9 11h1v1H9ZM12 11h1v1H12ZM16 11h1v1H16ZM8 12h5v1H8ZM15 12h2v1H15ZM10 13h1v1H10ZM17 13h1v1H17ZM10 14h1v1H10ZM17 14h1v1H17ZM10 15h1v1H10ZM12 15h1v1H12ZM11 16h2v1H11ZM16 16h1v1H16ZM13 17h2v1H13Z"/>
+<path fill="#d4dbe0" d="M9 6h1v1H9ZM5 7h1v1H5ZM12 7h1v1H12ZM4 8h1v1H4ZM14 8h2v1H14ZM3 9h1v1H3ZM12 9h4v1H12ZM17 9h1v1H17ZM11 10h1v1H11ZM16 10h1v1H16ZM4 11h1v1H4ZM10 11h1v1H10ZM7 12h1v1H7ZM17 12h1v1H17ZM16 14h1v1H16ZM17 15h1v1H17ZM14 16h1v1H14ZM12 17h1v1H12ZM15 17h1v1H15Z"/>
+<path fill="#9dd5fa" d="M10 6h1v1H10Z"/>
+<path fill="#e0f5ff" d="M7 7h3v1H7ZM6 8h6v1H6ZM5 9h4v1H5ZM10 9h1v1H10ZM4 10h6v1H4ZM7 11h2v1H7ZM11 11h1v1H11ZM15 11h1v1H15ZM11 15h1v1H11ZM15 15h2v1H15ZM15 16h1v1H15Z"/>
+<path fill="#66a8e1" d="M2 10h1v1H2ZM3 11h1v1H3Z"/>
+<path fill="#a7b1bb" d="M17 10h1v1H17ZM13 11h2v1H13ZM17 11h1v1H17ZM6 12h1v1H6ZM13 12h2v1H13ZM8 13h2v1H8ZM11 13h2v1H11ZM14 13h3v1H14ZM18 13h1v1H18ZM9 14h1v1H9ZM11 14h5v1H11ZM18 14h1v1H18ZM13 15h2v1H13ZM10 16h1v1H10ZM13 16h1v1H13ZM17 16h1v1H17ZM11 17h1v1H11ZM16 17h1v1H16ZM13 18h2v1H13Z"/>
+<path fill="#75b759" d="M13 13h1v1H13Z"/>
+</svg>

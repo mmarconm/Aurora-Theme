@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata7">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[Alexander Gryson]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:date>2017-03-11</dc:date>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/Mod/</dc:identifier>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <ns2:license>https://www.gnu.org/copyleft/lesser.html</ns2:license>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title>[agryson] Alexander Gryson</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+      </ns2:Work>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M2 5h9v1H2ZM1 6h1v1H1ZM11 6h5v1H11ZM1 7h1v1H1ZM16 7h2v1H16ZM1 8h1v1H1ZM18 8h1v1H18ZM1 9h1v1H1ZM18 9h1v1H18ZM1 10h1v1H1ZM18 10h1v1H18ZM1 11h1v1H1ZM18 11h1v1H18ZM1 12h1v1H1ZM18 12h1v1H18ZM2 13h8v1H2ZM18 13h1v1H18ZM10 14h6v1H10ZM18 14h1v1H18ZM16 15h2v1H16Z"/>
+<path fill="#279b89" d="M2 6h1v1H2ZM5 6h5v1H5Z"/>
+<path fill="#9dd5fa" d="M3 6h2v1H3Z"/>
+<path fill="#a7b1bb" d="M10 6h1v1H10ZM2 7h9v1H2ZM2 8h9v1H2ZM2 9h9v1H2ZM2 10h9v1H2ZM2 11h9v1H2ZM3 12h8v1H3ZM12 13h1v1H12Z"/>
+<path fill="#ffd086" d="M11 7h4v1H11ZM13 8h3v1H13ZM17 8h1v1H17ZM13 9h5v1H13ZM13 10h5v1H13ZM13 11h5v1H13ZM13 12h5v1H13ZM15 13h3v1H15Z"/>
+<path fill="#e87936" d="M15 7h1v1H15ZM11 8h2v1H11ZM11 9h2v1H11ZM11 10h2v1H11ZM11 11h2v1H11ZM11 12h2v1H11ZM13 13h2v1H13ZM17 14h1v1H17Z"/>
+<path fill="#ffe6ad" d="M16 8h1v1H16Z"/>
+<path fill="#66a8e1" d="M2 12h1v1H2Z"/>
+<path fill="#105754" d="M10 13h1v1H10Z"/>
+<path fill="#72808b" d="M11 13h1v1H11Z"/>
+<path fill="#923d1e" d="M16 14h1v1H16Z"/>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata1312">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[agryson] ALexadner Gryson</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <ns2:license rdf:resource="" />
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>media</rdf:li>
+            <rdf:li>stop</rdf:li>
+            <rdf:li>playback</rdf:li>
+            <rdf:li>video</rdf:li>
+            <rdf:li>music</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title />
+            <dc:title>[agryson] Alexander Gryson</dc:title>
+          </ns2:Agent>
+          <ns2:Agent>
+            <dc:title>[agryson] Alexander Gryson</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+        <dc:title>Points_Import_Point_cloud</dc:title>
+        <dc:date>2014-01-26</dc:date>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/Mod/Points/Gui/Resources/icons/Points_Import_Point_cloud.svg</dc:identifier>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <dc:source>http://agryson.net</dc:source>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title>[agryson] Alexander Gryson</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+      </ns2:Work>
+      <ns2:License rdf:about="http://creativecommons.org/licenses/by-sa/2.0/">
+        <ns2:permits rdf:resource="http://web.resource.org/cc/Reproduction" />
+        <ns2:permits rdf:resource="http://web.resource.org/cc/Distribution" />
+        <ns2:requires rdf:resource="http://web.resource.org/cc/Notice" />
+        <ns2:requires rdf:resource="http://web.resource.org/cc/Attribution" />
+        <ns2:permits rdf:resource="http://web.resource.org/cc/DerivativeWorks" />
+        <ns2:requires rdf:resource="http://web.resource.org/cc/ShareAlike" />
+      </ns2:License>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M5 0h1v1H5ZM4 1h1v1H4ZM6 1h1v1H6ZM2 2h2v1H2ZM6 2h3v1H6ZM1 3h1v1H1ZM4 3h3v1H4ZM9 3h1v1H9ZM2 4h1v1H2ZM5 4h1v1H5ZM8 4h1v1H8ZM2 5h1v1H2ZM5 5h1v1H5ZM8 5h1v1H8ZM11 5h6v1H11ZM1 6h1v1H1ZM3 6h2v1H3ZM6 6h3v1H6ZM10 6h1v1H10ZM17 6h1v1H17ZM0 7h1v1H0ZM3 7h4v1H3ZM9 7h2v1H9ZM18 7h1v1H18ZM1 8h3v1H1ZM6 8h1v1H6ZM9 8h2v1H9ZM19 8h1v1H19ZM3 9h1v1H3ZM6 9h5v1H6ZM19 9h1v1H19ZM4 10h2v1H4ZM7 10h1v1H7ZM10 10h1v1H10ZM19 10h1v1H19ZM7 11h1v1H7ZM9 11h2v1H9ZM19 11h1v1H19ZM6 12h1v1H6ZM8 12h1v1H8ZM10 12h1v1H10ZM19 12h1v1H19ZM3 13h3v1H3ZM7 13h2v1H7ZM10 13h1v1H10ZM19 13h1v1H19ZM2 14h1v1H2ZM9 14h2v1H9ZM19 14h1v1H19ZM1 15h1v1H1ZM10 15h1v1H10ZM19 15h1v1H19ZM1 16h1v1H1ZM10 16h1v1H10ZM19 16h1v1H19ZM2 17h1v1H2ZM8 17h2v1H8ZM11 17h8v1H11ZM3 18h3v1H3ZM7 18h1v1H7ZM6 19h1v1H6Z"/>
+<path fill="#a7b1bb" d="M5 1h1v1H5ZM5 2h1v1H5ZM2 3h1v1H2ZM8 3h1v1H8ZM3 4h2v1H3ZM6 4h2v1H6ZM3 5h2v1H3ZM6 5h2v1H6ZM1 7h2v1H1ZM7 7h2v1H7ZM16 7h1v1H16ZM4 8h2v1H4ZM7 8h2v1H7ZM16 8h2v1H16ZM4 9h2v1H4ZM18 9h1v1H18ZM8 10h2v1H8ZM18 10h1v1H18ZM8 11h1v1H8ZM15 11h1v1H15ZM18 11h1v1H18ZM18 12h1v1H18ZM18 13h1v1H18ZM18 14h1v1H18ZM18 15h1v1H18ZM11 16h8v1H11Z"/>
+<path fill="#d4dbe0" d="M4 2h1v1H4ZM3 3h1v1H3ZM7 3h1v1H7ZM11 6h1v1H11ZM16 6h1v1H16ZM11 7h5v1H11ZM17 7h1v1H17ZM11 8h5v1H11ZM18 8h1v1H18ZM11 9h1v1H11ZM11 10h7v1H11ZM11 11h1v1H11ZM13 11h2v1H13ZM11 12h1v1H11ZM11 13h2v1H11ZM14 13h1v1H14ZM16 13h1v1H16ZM11 14h1v1H11ZM15 14h1v1H15ZM11 15h1v1H11ZM13 15h1v1H13ZM15 15h1v1H15Z"/>
+<path fill="#66a8e1" d="M2 6h1v1H2Z"/>
+<path fill="#f5f6ed" d="M12 6h4v1H12ZM12 9h6v1H12ZM17 11h1v1H17ZM12 12h6v1H12ZM13 13h1v1H13ZM15 13h1v1H15ZM17 13h1v1H17ZM13 14h2v1H13ZM17 14h1v1H17ZM14 15h1v1H14ZM17 15h1v1H17Z"/>
+<path fill="#e0f5ff" d="M12 11h1v1H12ZM16 11h1v1H16ZM12 14h1v1H12ZM16 14h1v1H16ZM12 15h1v1H12ZM16 15h1v1H16Z"/>
+<path fill="#75b759" d="M6 13h1v1H6ZM3 14h3v1H3ZM7 14h1v1H7ZM3 15h6v1H3ZM3 16h5v1H3Z"/>
+<path fill="#478047" d="M6 14h1v1H6ZM9 15h1v1H9ZM8 16h2v1H8ZM6 17h2v1H6ZM6 18h1v1H6Z"/>
+<path fill="#279b89" d="M8 14h1v1H8Z"/>
+<path fill="#105754" d="M2 15h1v1H2ZM2 16h1v1H2ZM3 17h3v1H3Z"/>
+</svg>

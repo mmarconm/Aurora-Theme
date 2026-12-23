@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<ns0:title xmlns:ns0="http://www.w3.org/2000/svg" id="title887">Draft_DimensionAngular</ns0:title>
+  
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata4610">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title>Draft_DimensionAngular</dc:title>
+        <ns2:license rdf:resource="" />
+        <dc:date>Sat Feb 15 12:00:00 2020 -0600</dc:date>
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[vocx]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/Mod/Draft/Resources/icons/Draft_DimensionAngular.svg</dc:identifier>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title>[agryson] Alexander Gryson, [yorikvanhavre]</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>angle</rdf:li>
+            <rdf:li>curved</rdf:li>
+            <rdf:li>point</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+        <dc:description>Three vertices, two big and one small. Two straight lines tie one big vertex with the small vertex, forming a corner. The two large vertices are tied by a curved arc, in the form of a bow.</dc:description>
+      </ns2:Work>
+    </rdf:RDF>
+  </ns0:metadata>
+
+<path fill="#101214" d="M10 0h1v1H10ZM9 1h1v1H9ZM11 1h1v1H11ZM8 2h1v1H8ZM12 2h1v1H12ZM7 3h1v1H7ZM13 3h1v1H13ZM7 4h1v1H7ZM13 4h1v1H13ZM6 5h1v1H6ZM11 5h1v1H11ZM14 5h1v1H14ZM6 6h1v1H6ZM9 6h2v1H9ZM12 6h1v1H12ZM15 6h1v1H15ZM5 7h1v1H5ZM8 7h1v1H8ZM12 7h1v1H12ZM16 7h1v1H16ZM4 8h1v1H4ZM8 8h1v1H8ZM13 8h1v1H13ZM16 8h1v1H16ZM3 9h1v1H3ZM7 9h1v1H7ZM13 9h1v1H13ZM16 9h1v1H16ZM2 10h1v1H2ZM6 10h1v1H6ZM13 10h1v1H13ZM16 10h1v1H16ZM1 11h1v1H1ZM5 11h2v1H5ZM13 11h1v1H13ZM16 11h1v1H16ZM1 12h1v1H1ZM7 12h2v1H7ZM13 12h1v1H13ZM16 12h1v1H16ZM2 13h1v1H2ZM9 13h2v1H9ZM12 13h2v1H12ZM16 13h1v1H16ZM3 14h3v1H3ZM11 14h1v1H11ZM15 14h1v1H15ZM6 15h2v1H6ZM15 15h1v1H15ZM8 16h2v1H8ZM15 16h1v1H15ZM10 17h1v1H10ZM15 17h1v1H15ZM11 18h1v1H11ZM13 18h2v1H13ZM12 19h1v1H12Z"/>
+<path fill="#66a8e1" d="M10 1h1v1H10ZM12 3h1v1H12ZM8 4h1v1H8ZM11 4h1v1H11ZM9 5h1v1H9ZM3 10h1v1H3ZM12 14h1v1H12ZM14 15h1v1H14Z"/>
+<path fill="#76ecc6" d="M9 2h2v1H9ZM8 3h4v1H8ZM10 4h1v1H10ZM12 15h2v1H12ZM11 16h3v1H11ZM12 17h1v1H12Z"/>
+<path fill="#279b89" d="M11 2h1v1H11ZM9 4h1v1H9ZM14 16h1v1H14ZM13 17h1v1H13Z"/>
+<path fill="#d4dbe0" d="M12 4h1v1H12ZM7 5h2v1H7ZM12 5h1v1H12ZM7 6h1v1H7ZM13 6h1v1H13ZM6 7h2v1H6ZM14 7h1v1H14ZM5 8h2v1H5ZM14 8h2v1H14ZM4 9h2v1H4ZM14 9h2v1H14ZM4 10h1v1H4ZM15 10h1v1H15ZM15 11h1v1H15ZM6 12h1v1H6ZM14 12h2v1H14ZM5 13h2v1H5ZM8 13h1v1H8ZM14 13h2v1H14ZM8 14h3v1H8ZM14 14h1v1H14ZM10 15h1v1H10Z"/>
+<path fill="#4279b4" d="M10 5h1v1H10ZM2 11h1v1H2ZM2 12h1v1H2ZM4 12h1v1H4ZM3 13h1v1H3ZM10 16h1v1H10ZM11 17h1v1H11ZM14 17h1v1H14ZM12 18h1v1H12Z"/>
+<path fill="#f5f6ed" d="M13 5h1v1H13ZM14 6h1v1H14ZM15 7h1v1H15Z"/>
+<path fill="#a7b1bb" d="M8 6h1v1H8ZM13 7h1v1H13ZM7 8h1v1H7ZM6 9h1v1H6ZM5 10h1v1H5ZM14 10h1v1H14ZM3 11h2v1H3ZM14 11h1v1H14ZM3 12h1v1H3ZM5 12h1v1H5ZM4 13h1v1H4ZM7 13h1v1H7ZM6 14h2v1H6ZM8 15h2v1H8Z"/>
+<path fill="#9dd5fa" d="M13 14h1v1H13ZM11 15h1v1H11Z"/>
+</svg>

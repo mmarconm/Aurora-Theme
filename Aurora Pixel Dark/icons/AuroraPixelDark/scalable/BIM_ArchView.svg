@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata4">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>Jakub Steiner</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:source>http://jimmac.musichall.cz</dc:source>
+        <dc:date>2016-10-28</dc:date>
+        <dc:relation>http://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/Mod/TechDraw/Gui/Resources/icons/actions/techdraw-arch-view.svg</dc:identifier>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title>[agryson] Alexander Gryson</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+        <ns2:license rdf:resource="http://creativecommons.org/licenses/by-sa/4.0/" />
+      </ns2:Work>
+      <ns2:License rdf:about="http://creativecommons.org/licenses/by-sa/4.0/">
+        <ns2:permits rdf:resource="http://creativecommons.org/ns#Reproduction" />
+        <ns2:permits rdf:resource="http://creativecommons.org/ns#Distribution" />
+        <ns2:requires rdf:resource="http://creativecommons.org/ns#Notice" />
+        <ns2:requires rdf:resource="http://creativecommons.org/ns#Attribution" />
+        <ns2:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks" />
+        <ns2:requires rdf:resource="http://creativecommons.org/ns#ShareAlike" />
+      </ns2:License>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M1 2h18v1H1ZM0 3h1v1H0ZM19 3h1v1H19ZM0 4h1v1H0ZM19 4h1v1H19ZM0 5h1v1H0ZM19 5h1v1H19ZM0 6h1v1H0ZM19 6h1v1H19ZM0 7h1v1H0ZM19 7h1v1H19ZM0 8h1v1H0ZM19 8h1v1H19ZM0 9h1v1H0ZM19 9h1v1H19ZM0 10h1v1H0ZM19 10h1v1H19ZM0 11h1v1H0ZM19 11h1v1H19ZM0 12h1v1H0ZM19 12h1v1H19ZM0 13h1v1H0ZM19 13h1v1H19ZM0 14h1v1H0ZM19 14h1v1H19ZM0 15h1v1H0ZM19 15h1v1H19ZM0 16h1v1H0ZM19 16h1v1H19ZM1 17h18v1H1Z"/>
+<path fill="#d4dbe0" d="M1 3h1v1H1ZM18 3h1v1H18ZM7 4h1v1H7ZM4 5h2v1H4ZM7 5h9v1H7ZM4 6h1v1H4ZM15 6h1v1H15ZM4 7h2v1H4ZM7 7h2v1H7ZM10 7h3v1H10ZM14 7h2v1H14ZM4 8h3v1H4ZM10 8h2v1H10ZM14 8h2v1H14ZM4 9h1v1H4ZM6 9h2v1H6ZM10 9h2v1H10ZM14 9h2v1H14ZM4 10h4v1H4ZM14 10h3v1H14ZM4 11h2v1H4ZM10 11h2v1H10ZM14 11h3v1H14ZM4 12h2v1H4ZM7 12h1v1H7ZM10 12h3v1H10ZM14 12h3v1H14ZM4 13h1v1H4ZM9 13h1v1H9ZM15 13h2v1H15ZM4 14h4v1H4ZM9 14h7v1H9ZM2 16h16v1H2Z"/>
+<path fill="#f5f6ed" d="M2 3h16v1H2ZM2 4h1v1H2ZM6 4h1v1H6ZM17 4h1v1H17ZM2 5h1v1H2ZM16 5h2v1H16ZM3 6h1v1H3ZM5 6h1v1H5ZM10 6h5v1H10ZM16 6h1v1H16ZM3 7h1v1H3ZM16 7h2v1H16ZM2 8h2v1H2ZM7 8h1v1H7ZM9 8h1v1H9ZM13 8h1v1H13ZM16 8h1v1H16ZM2 9h2v1H2ZM5 9h1v1H5ZM9 9h1v1H9ZM13 9h1v1H13ZM16 9h2v1H16ZM2 10h2v1H2ZM8 10h1v1H8ZM10 10h2v1H10ZM13 10h1v1H13ZM17 10h1v1H17ZM2 11h2v1H2ZM6 11h2v1H6ZM9 11h1v1H9ZM12 11h2v1H12ZM17 11h1v1H17ZM3 12h1v1H3ZM8 12h1v1H8ZM17 12h1v1H17ZM2 13h2v1H2ZM5 13h2v1H5ZM8 13h1v1H8ZM10 13h5v1H10ZM17 13h1v1H17ZM2 14h2v1H2ZM8 14h1v1H8ZM16 14h2v1H16ZM2 15h2v1H2ZM5 15h3v1H5ZM11 15h7v1H11Z"/>
+<path fill="#a7b1bb" d="M1 4h1v1H1ZM18 4h1v1H18ZM1 5h1v1H1ZM6 5h1v1H6ZM18 5h1v1H18ZM1 6h1v1H1ZM6 6h4v1H6ZM18 6h1v1H18ZM1 7h1v1H1ZM6 7h1v1H6ZM9 7h1v1H9ZM13 7h1v1H13ZM18 7h1v1H18ZM1 8h1v1H1ZM18 8h1v1H18ZM1 9h1v1H1ZM18 9h1v1H18ZM1 10h1v1H1ZM18 10h1v1H18ZM1 11h1v1H1ZM18 11h1v1H18ZM1 12h1v1H1ZM6 12h1v1H6ZM9 12h1v1H9ZM13 12h1v1H13ZM18 12h1v1H18ZM1 13h1v1H1ZM7 13h1v1H7ZM18 13h1v1H18ZM1 14h1v1H1ZM18 14h1v1H18ZM1 15h1v1H1ZM18 15h1v1H18ZM1 16h1v1H1ZM18 16h1v1H18Z"/>
+<path fill="#e0f5ff" d="M3 4h3v1H3ZM8 4h9v1H8ZM3 5h1v1H3ZM2 6h1v1H2ZM17 6h1v1H17ZM2 7h1v1H2ZM8 8h1v1H8ZM12 8h1v1H12ZM17 8h1v1H17ZM8 9h1v1H8ZM12 9h1v1H12ZM9 10h1v1H9ZM12 10h1v1H12ZM8 11h1v1H8ZM2 12h1v1H2ZM4 15h1v1H4ZM8 15h3v1H8Z"/>
+</svg>

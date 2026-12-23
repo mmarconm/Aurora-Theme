@@ -1,0 +1,11 @@
+[Icon Theme]
+Name=Aurora Pixel Dark
+Comment=Graphite pixel icons for FreeCAD
+Inherits=AuroraTheme,FreeCAD-default,hicolor
+Directories=scalable
+
+[scalable]
+Size=20
+Type=Scalable
+MinSize=8
+MaxSize=256

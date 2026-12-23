@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata1311">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title>Format Text - Underlined</dc:title>
+        <dc:date />
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>Lapo Calamandrei</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:source>http://tango-project.org</dc:source>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>text</rdf:li>
+            <rdf:li>a</rdf:li>
+            <rdf:li>strikeout</rdf:li>
+            <rdf:li>strike-out</rdf:li>
+            <rdf:li>write</rdf:li>
+            <rdf:li>letter</rdf:li>
+            <rdf:li>strike-though</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+        <ns2:license rdf:resource="http://creativecommons.org/licenses/publicdomain/" />
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title>jakub Steiner, [agryson] Alexander Gryson</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+        <dc:date>2013-09-29</dc:date>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/Mod/Spreadsheet/Gui/Resources/icons/SpreadsheetStyleUnderline.svg</dc:identifier>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+      </ns2:Work>
+      <ns2:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <ns2:permits rdf:resource="http://creativecommons.org/ns#Reproduction" />
+        <ns2:permits rdf:resource="http://creativecommons.org/ns#Distribution" />
+        <ns2:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks" />
+      </ns2:License>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M8 0h4v1H8ZM7 1h1v1H7ZM12 1h1v1H12ZM7 2h1v1H7ZM12 2h1v1H12ZM6 3h1v1H6ZM13 3h1v1H13ZM6 4h1v1H6ZM13 4h1v1H13ZM5 5h1v1H5ZM14 5h1v1H14ZM5 6h1v1H5ZM9 6h2v1H9ZM14 6h1v1H14ZM4 7h1v1H4ZM9 7h2v1H9ZM15 7h1v1H15ZM4 8h1v1H4ZM9 8h2v1H9ZM15 8h1v1H15ZM4 9h1v1H4ZM8 9h1v1H8ZM11 9h1v1H11ZM15 9h1v1H15ZM3 10h1v1H3ZM8 10h4v1H8ZM16 10h1v1H16ZM3 11h1v1H3ZM16 11h1v1H16ZM2 12h1v1H2ZM17 12h1v1H17ZM2 13h1v1H2ZM7 13h6v1H7ZM17 13h1v1H17ZM2 14h1v1H2ZM6 14h1v1H6ZM13 14h1v1H13ZM17 14h1v1H17ZM1 15h1v1H1ZM6 15h8v1H6ZM18 15h1v1H18ZM1 16h1v1H1ZM13 16h2v1H13ZM18 16h1v1H18ZM1 17h1v1H1ZM18 17h1v1H18ZM1 18h1v1H1ZM18 18h1v1H18ZM2 19h16v1H2Z"/>
+<path fill="#e0f5ff" d="M8 1h4v1H8ZM9 2h2v1H9ZM7 3h2v1H7ZM12 3h1v1H12ZM6 5h2v1H6ZM13 5h1v1H13ZM4 10h1v1H4ZM15 10h1v1H15Z"/>
+<path fill="#9dd5fa" d="M8 2h1v1H8ZM11 2h1v1H11ZM9 3h3v1H9ZM7 4h6v1H7ZM8 5h5v1H8ZM6 6h3v1H6ZM11 6h3v1H11ZM5 7h4v1H5ZM11 7h4v1H11ZM5 8h3v1H5ZM12 8h3v1H12ZM5 9h3v1H5ZM12 9h3v1H12ZM5 10h2v1H5ZM13 10h2v1H13ZM4 11h12v1H4ZM3 12h14v1H3ZM3 13h3v1H3ZM14 13h3v1H14ZM3 14h3v1H3ZM14 14h3v1H14ZM2 15h3v1H2ZM15 15h3v1H15ZM6 16h7v1H6ZM2 17h16v1H2Z"/>
+<path fill="#66a8e1" d="M8 8h1v1H8ZM11 8h1v1H11ZM7 10h1v1H7ZM12 10h1v1H12ZM6 13h1v1H6ZM13 13h1v1H13ZM5 15h1v1H5ZM14 15h1v1H14ZM2 16h4v1H2ZM15 16h3v1H15ZM2 18h16v1H2Z"/>
+</svg>

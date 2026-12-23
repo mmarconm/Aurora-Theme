@@ -98,9 +98,15 @@ import FreeCAD as App
 
 def initialize_sidebar(attempt=0):
     prefs = App.ParamGet("User parameter:BaseApp/Preferences/MainWindow")
-    if prefs.GetString("StyleSheet").split("/")[-1] != "Aurora-Theme.qss":
+    style = prefs.GetString("StyleSheet").split("/")[-1]
+    if style not in ("Aurora-Theme.qss", "Aurora-Pixel-Dark.qss"):
         return
+
     if getattr(Gui, "_aurora_compact_sidebar", None) is not None:
+        if getattr(Gui, "_aurora_sidebar_style", None) == style:
+            return
+        toggle_compact_sidebar()
+    if style == "Aurora-Pixel-Dark.qss":
         return
     window = Gui.getMainWindow()
     docks = {p.windowTitle().replace("&", "").strip().casefold(): p
@@ -127,6 +133,7 @@ def initialize_sidebar(attempt=0):
     model_dock.show()
     tasks_dock.show()
     model_dock.raise_()
+    Gui._aurora_sidebar_style = style
     toggle_compact_sidebar()
 
 

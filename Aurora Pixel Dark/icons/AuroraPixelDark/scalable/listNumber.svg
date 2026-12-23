@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata4">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[agryson] Alexander Gryson</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:source>http://agryson.net</dc:source>
+        <ns2:license rdf:resource="https://www.gnu.org/copyleft/lesser.html" />
+        <dc:title>TechDraw_View</dc:title>
+        <dc:date>2016-01-14</dc:date>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/Mod/TechDraw/Gui/Resources/icons/actions/TechDraw_View.svg</dc:identifier>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title>[agryson] Alexander Gryson</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+      </ns2:Work>
+      <ns2:License rdf:about="http://creativecommons.org/licenses/by-sa/2.0/">
+        <ns2:permits rdf:resource="http://web.resource.org/cc/Reproduction" />
+        <ns2:permits rdf:resource="http://web.resource.org/cc/Distribution" />
+        <ns2:requires rdf:resource="http://web.resource.org/cc/Notice" />
+        <ns2:requires rdf:resource="http://web.resource.org/cc/Attribution" />
+        <ns2:permits rdf:resource="http://web.resource.org/cc/DerivativeWorks" />
+        <ns2:requires rdf:resource="http://web.resource.org/cc/ShareAlike" />
+      </ns2:License>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M7 3h11v1H7ZM6 4h1v1H6ZM18 4h1v1H18ZM5 5h1v1H5ZM18 5h1v1H18ZM6 6h12v1H6ZM6 8h12v1H6ZM5 9h1v1H5ZM18 9h1v1H18ZM5 10h1v1H5ZM18 10h1v1H18ZM6 11h12v1H6ZM6 13h12v1H6ZM5 14h1v1H5ZM18 14h1v1H18ZM6 15h1v1H6ZM18 15h1v1H18ZM7 16h11v1H7Z"/>
+<path fill="#72808b" d="M7 4h11v1H7ZM6 5h12v1H6ZM6 9h12v1H6ZM6 10h12v1H6ZM6 14h12v1H6ZM7 15h11v1H7Z"/>
+</svg>

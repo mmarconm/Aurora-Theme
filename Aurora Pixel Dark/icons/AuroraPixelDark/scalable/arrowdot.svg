@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<ns0:title xmlns:ns0="http://www.w3.org/2000/svg" id="title1">arrow-cw</ns0:title>
+  
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata4029">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title>arrow-cw</dc:title>
+      </ns2:Work>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M10 4h6v1H10ZM9 5h1v1H9ZM16 5h1v1H16ZM8 6h1v1H8ZM17 6h1v1H17ZM2 7h7v1H2ZM18 7h1v1H18ZM1 8h1v1H1ZM18 8h1v1H18ZM0 9h1v1H0ZM19 9h1v1H19ZM0 10h1v1H0ZM19 10h1v1H19ZM0 11h1v1H0ZM18 11h1v1H18ZM1 12h1v1H1ZM18 12h1v1H18ZM2 13h7v1H2ZM17 13h1v1H17ZM9 14h1v1H9ZM16 14h1v1H16ZM10 15h6v1H10Z"/>
+<path fill="#66a8e1" d="M10 5h6v1H10ZM9 6h1v1H9ZM16 6h1v1H16ZM17 7h1v1H17ZM2 8h7v1H2ZM1 9h1v1H1Z"/>
+<path fill="#4279b4" d="M10 6h6v1H10ZM9 7h8v1H9ZM9 8h9v1H9ZM2 9h17v1H2ZM1 10h18v1H1ZM1 11h17v1H1ZM2 12h16v1H2ZM9 13h8v1H9ZM10 14h6v1H10Z"/>
+</svg>

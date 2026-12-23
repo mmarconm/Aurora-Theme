@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata5826">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:date>Tue Jun 10 10:21:01 2014 -0300</dc:date>
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[Yorik van Havre]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/Mod/Draft/Resources/icons/Draft_VisGroup.svg</dc:identifier>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title>[agryson] Alexander Gryson</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>page</rdf:li>
+            <rdf:li>pages</rdf:li>
+            <rdf:li>rectangles</rdf:li>
+            <rdf:li>stack</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+        <dc:description>Three pages or rectangles stacked on top of each other</dc:description>
+        <ns2:license rdf:resource="http://creativecommons.org/licenses/by-sa/4.0/" />
+      </ns2:Work>
+      <ns2:License rdf:about="http://creativecommons.org/licenses/by-sa/4.0/">
+        <ns2:permits rdf:resource="http://creativecommons.org/ns#Reproduction" />
+        <ns2:permits rdf:resource="http://creativecommons.org/ns#Distribution" />
+        <ns2:requires rdf:resource="http://creativecommons.org/ns#Notice" />
+        <ns2:requires rdf:resource="http://creativecommons.org/ns#Attribution" />
+        <ns2:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks" />
+        <ns2:requires rdf:resource="http://creativecommons.org/ns#ShareAlike" />
+      </ns2:License>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M8 1h1v1H8ZM6 2h2v1H6ZM9 2h2v1H9ZM5 3h1v1H5ZM11 3h3v1H11ZM4 4h1v1H4ZM14 4h2v1H14ZM3 5h1v1H3ZM16 5h2v1H16ZM2 6h1v1H2ZM18 6h1v1H18ZM1 7h1v1H1ZM17 7h1v1H17ZM2 8h2v1H2ZM16 8h2v1H16ZM2 9h1v1H2ZM18 9h1v1H18ZM1 10h1v1H1ZM18 10h1v1H18ZM2 11h1v1H2ZM17 11h1v1H17ZM2 12h1v1H2ZM17 12h1v1H17ZM1 13h1v1H1ZM18 13h1v1H18ZM1 14h1v1H1ZM17 14h1v1H17ZM2 15h3v1H2ZM16 15h1v1H16ZM5 16h2v1H5ZM15 16h1v1H15ZM7 17h3v1H7ZM13 17h2v1H13ZM10 18h3v1H10Z"/>
+<path fill="#d4dbe0" d="M8 2h1v1H8ZM6 3h1v1H6ZM13 4h1v1H13ZM3 6h1v1H3ZM3 7h1v1H3ZM16 7h1v1H16ZM5 8h1v1H5ZM15 8h1v1H15ZM7 9h2v1H7ZM14 9h1v1H14ZM9 10h2v1H9ZM13 10h1v1H13ZM4 11h1v1H4ZM12 11h1v1H12ZM4 12h1v1H4ZM6 12h2v1H6ZM14 12h2v1H14ZM9 13h1v1H9ZM13 13h1v1H13ZM3 14h1v1H3ZM11 14h2v1H11ZM16 14h1v1H16ZM6 15h1v1H6ZM8 16h1v1H8ZM11 17h2v1H11Z"/>
+<path fill="#f5f6ed" d="M7 3h4v1H7ZM5 4h2v1H5ZM11 4h2v1H11ZM4 5h1v1H4ZM12 5h4v1H12ZM12 6h5v1H12ZM4 7h1v1H4ZM8 7h1v1H8ZM10 7h5v1H10ZM6 8h2v1H6ZM9 8h6v1H9ZM3 9h2v1H3ZM6 9h1v1H6ZM9 9h5v1H9ZM15 9h2v1H15ZM3 10h1v1H3ZM8 10h1v1H8ZM11 10h2v1H11ZM14 10h3v1H14ZM5 11h2v1H5ZM9 11h3v1H9ZM13 11h3v1H13ZM5 12h1v1H5ZM8 12h1v1H8ZM10 12h3v1H10ZM3 13h6v1H3ZM10 13h3v1H10ZM14 13h1v1H14ZM4 14h2v1H4ZM7 14h1v1H7ZM10 14h1v1H10ZM15 14h1v1H15ZM7 15h1v1H7ZM14 15h1v1H14ZM9 16h2v1H9ZM13 16h1v1H13Z"/>
+<path fill="#e0f5ff" d="M7 4h4v1H7ZM5 5h7v1H5ZM4 6h8v1H4ZM5 7h3v1H5ZM9 7h1v1H9ZM15 7h1v1H15ZM8 8h1v1H8ZM5 9h1v1H5ZM4 10h4v1H4ZM7 11h2v1H7ZM9 12h1v1H9ZM13 12h1v1H13ZM15 13h2v1H15ZM6 14h1v1H6ZM8 14h2v1H8ZM13 14h2v1H13ZM8 15h6v1H8ZM11 16h2v1H11Z"/>
+<path fill="#a7b1bb" d="M17 6h1v1H17ZM2 7h1v1H2ZM4 8h1v1H4ZM17 9h1v1H17ZM2 10h1v1H2ZM17 10h1v1H17ZM3 11h1v1H3ZM16 11h1v1H16ZM3 12h1v1H3ZM16 12h1v1H16ZM2 13h1v1H2ZM17 13h1v1H17ZM2 14h1v1H2ZM5 15h1v1H5ZM15 15h1v1H15ZM7 16h1v1H7ZM14 16h1v1H14ZM10 17h1v1H10Z"/>
+</svg>

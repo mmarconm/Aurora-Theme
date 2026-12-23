@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata2865">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[Eivind Kvedalen]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:date>2013-09-29</dc:date>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/Mod/Spreadsheet/Gui/Resources/icons/SpreadsheetAlignLeft.svg</dc:identifier>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title>[agryson] Alexander Gryson</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+        <ns2:license rdf:resource="http://creativecommons.org/licenses/by-sa/4.0/" />
+      </ns2:Work>
+      <ns2:License rdf:about="http://creativecommons.org/licenses/by-sa/4.0/">
+        <ns2:permits rdf:resource="http://creativecommons.org/ns#Reproduction" />
+        <ns2:permits rdf:resource="http://creativecommons.org/ns#Distribution" />
+        <ns2:requires rdf:resource="http://creativecommons.org/ns#Notice" />
+        <ns2:requires rdf:resource="http://creativecommons.org/ns#Attribution" />
+        <ns2:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks" />
+        <ns2:requires rdf:resource="http://creativecommons.org/ns#ShareAlike" />
+      </ns2:License>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M2 1h16v1H2ZM1 2h1v1H1ZM18 2h1v1H18ZM1 3h1v1H1ZM18 3h1v1H18ZM1 4h1v1H1ZM18 4h1v1H18ZM1 5h1v1H1ZM18 5h1v1H18ZM1 6h1v1H1ZM18 6h1v1H18ZM1 7h1v1H1ZM18 7h1v1H18ZM1 8h1v1H1ZM18 8h1v1H18ZM1 9h1v1H1ZM18 9h1v1H18ZM1 10h1v1H1ZM18 10h1v1H18ZM1 11h1v1H1ZM18 11h1v1H18ZM1 12h1v1H1ZM18 12h1v1H18ZM1 13h1v1H1ZM18 13h1v1H18ZM1 14h1v1H1ZM18 14h1v1H18ZM1 15h1v1H1ZM18 15h1v1H18ZM1 16h1v1H1ZM18 16h1v1H18ZM1 17h1v1H1ZM18 17h1v1H18ZM2 18h16v1H2Z"/>
+<path fill="#d4dbe0" d="M2 2h1v1H2ZM17 2h1v1H17ZM2 3h1v1H2ZM17 3h1v1H17ZM2 4h1v1H2ZM17 4h1v1H17ZM2 5h1v1H2ZM17 5h1v1H17ZM2 6h1v1H2ZM17 6h1v1H17ZM2 7h1v1H2ZM4 7h1v1H4ZM15 7h1v1H15ZM17 7h1v1H17ZM2 8h1v1H2ZM5 8h10v1H5ZM17 8h1v1H17ZM2 9h1v1H2ZM4 9h6v1H4ZM17 9h1v1H17ZM2 10h1v1H2ZM4 10h6v1H4ZM17 10h1v1H17ZM2 11h1v1H2ZM5 11h10v1H5ZM17 11h1v1H17ZM2 12h1v1H2ZM4 12h1v1H4ZM15 12h1v1H15ZM17 12h1v1H17ZM2 13h1v1H2ZM17 13h1v1H17ZM2 14h1v1H2ZM17 14h1v1H17ZM2 15h1v1H2ZM17 15h1v1H17ZM2 16h1v1H2ZM17 16h1v1H17ZM3 17h14v1H3Z"/>
+<path fill="#f5f6ed" d="M3 2h14v1H3ZM3 3h1v1H3ZM16 3h1v1H16ZM5 4h4v1H5ZM3 5h1v1H3ZM4 6h6v1H4ZM16 6h1v1H16ZM3 7h1v1H3ZM16 7h1v1H16ZM3 8h2v1H3ZM15 8h1v1H15ZM3 9h1v1H3ZM16 9h1v1H16ZM3 11h2v1H3ZM15 11h2v1H15ZM3 12h1v1H3ZM16 12h1v1H16ZM3 13h14v1H3ZM3 14h1v1H3ZM10 14h7v1H10ZM3 15h14v1H3ZM3 16h14v1H3Z"/>
+<path fill="#e0f5ff" d="M4 3h12v1H4ZM3 4h2v1H3ZM9 4h8v1H9ZM10 5h7v1H10ZM3 6h1v1H3ZM10 6h6v1H10ZM16 8h1v1H16ZM10 9h6v1H10ZM3 10h1v1H3ZM10 10h7v1H10Z"/>
+<path fill="#a7b1bb" d="M4 5h1v1H4ZM9 5h1v1H9ZM5 7h10v1H5ZM5 12h10v1H5ZM4 14h1v1H4ZM9 14h1v1H9ZM2 17h1v1H2ZM17 17h1v1H17Z"/>
+<path fill="#4279b4" d="M5 5h4v1H5ZM5 14h4v1H5Z"/>
+</svg>

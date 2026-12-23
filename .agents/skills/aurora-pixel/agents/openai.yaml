@@ -1,0 +1,4 @@
+interface:
+  display_name: "Aurora Pixel"
+  short_description: "Build pixel-art variants of Aurora Theme for FreeCAD"
+  default_prompt: "Use $aurora-pixel to build Aurora Pixel Dark from the Aurora Theme mappings and visual reference, preserving the existing theme."

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata3120">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+        <ns2:license rdf:resource="" />
+        <dc:date>Mon Oct 10 13:44:52 2011 +0000</dc:date>
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[wmayer]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/Mod/Draft/Resources/icons/Draft_AddPoint.svg</dc:identifier>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title>[agryson] Alexander Gryson</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>plus</rdf:li>
+            <rdf:li>add</rdf:li>
+            <rdf:li>cross</rdf:li>
+            <rdf:li>dot</rdf:li>
+            <rdf:li>line</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+        <dc:description>A plus sign hovering above a line with a dot at its midpoint</dc:description>
+      </ns2:Work>
+    </rdf:RDF>
+  </ns0:metadata>
+
+<path fill="#101214" d="M9 0h2v1H9ZM8 1h1v1H8ZM11 1h1v1H11ZM7 2h1v1H7ZM12 2h1v1H12ZM6 3h2v1H6ZM12 3h3v1H12ZM5 4h1v1H5ZM15 4h1v1H15ZM4 5h1v1H4ZM15 5h1v1H15ZM4 6h1v1H4ZM15 6h1v1H15ZM4 7h1v1H4ZM15 7h1v1H15ZM5 8h3v1H5ZM12 8h3v1H12ZM7 9h1v1H7ZM12 9h1v1H12ZM7 10h1v1H7ZM12 10h1v1H12ZM8 11h4v1H8ZM7 12h1v1H7ZM12 12h1v1H12ZM1 13h6v1H1ZM13 13h6v1H13ZM0 14h1v1H0ZM19 14h1v1H19ZM0 15h1v1H0ZM19 15h1v1H19ZM1 16h6v1H1ZM13 16h6v1H13ZM7 17h1v1H7ZM12 17h1v1H12ZM8 18h4v1H8Z"/>
+<path fill="#9dd5fa" d="M9 1h2v1H9ZM8 2h4v1H8ZM9 3h2v1H9ZM6 4h2v1H6ZM9 4h2v1H9ZM12 4h2v1H12ZM5 5h9v1H5ZM6 6h8v1H6ZM9 7h2v1H9ZM9 8h2v1H9ZM9 9h2v1H9ZM9 12h2v1H9ZM8 13h4v1H8ZM8 14h4v1H8ZM8 15h4v1H8ZM8 16h4v1H8Z"/>
+<path fill="#66a8e1" d="M8 3h1v1H8ZM11 3h1v1H11ZM8 4h1v1H8ZM11 4h1v1H11ZM14 4h1v1H14ZM14 5h1v1H14ZM5 6h1v1H5ZM14 6h1v1H14ZM6 7h3v1H6ZM11 7h3v1H11ZM8 8h1v1H8ZM11 8h1v1H11ZM8 9h1v1H8ZM11 9h1v1H11ZM9 10h2v1H9ZM8 12h1v1H8ZM11 12h1v1H11ZM7 13h1v1H7ZM12 13h1v1H12ZM7 14h1v1H7ZM12 14h1v1H12ZM7 15h1v1H7ZM12 15h1v1H12ZM9 17h2v1H9Z"/>
+<path fill="#4279b4" d="M5 7h1v1H5ZM14 7h1v1H14ZM8 10h1v1H8ZM11 10h1v1H11ZM7 16h1v1H7ZM12 16h1v1H12ZM8 17h1v1H8ZM11 17h1v1H11Z"/>
+<path fill="#a7b1bb" d="M1 14h1v1H1ZM18 14h1v1H18ZM1 15h1v1H1ZM18 15h1v1H18Z"/>
+<path fill="#d4dbe0" d="M2 14h5v1H2ZM13 14h5v1H13ZM2 15h1v1H2ZM17 15h1v1H17Z"/>
+<path fill="#f5f6ed" d="M3 15h4v1H3ZM13 15h4v1H13Z"/>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata2821">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+        <dc:title>CAM_OperationB</dc:title>
+        <dc:date>2016-05-15</dc:date>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/Mod/CAM/Gui/Resources/icons/CAM_OperationB.svg</dc:identifier>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <ns2:license>https://www.gnu.org/copyleft/lesser.html</ns2:license>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title>[agryson] Alexander Gryson</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+      </ns2:Work>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M3 4h14v1H3ZM2 5h1v1H2ZM17 5h1v1H17ZM2 6h1v1H2ZM17 6h1v1H17ZM3 7h14v1H3ZM3 8h14v1H3ZM2 9h1v1H2ZM17 9h1v1H17ZM2 10h1v1H2ZM17 10h1v1H17ZM3 11h14v1H3ZM3 12h14v1H3ZM2 13h1v1H2ZM17 13h1v1H17ZM2 14h1v1H2ZM17 14h1v1H17ZM3 15h14v1H3Z"/>
+<path fill="#d4dbe0" d="M3 5h14v1H3ZM3 6h13v1H3ZM3 9h14v1H3ZM3 10h13v1H3ZM3 13h1v1H3ZM9 13h8v1H9ZM4 14h7v1H4Z"/>
+<path fill="#a7b1bb" d="M16 6h1v1H16ZM16 10h1v1H16ZM3 14h1v1H3ZM11 14h6v1H11Z"/>
+<path fill="#f5f6ed" d="M4 13h5v1H4Z"/>
+</svg>

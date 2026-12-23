@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata6415">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <ns2:license rdf:resource="" />
+        <dc:date>Mon Mar 12 17:20:03 2012 -0300</dc:date>
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[Yorik van Havre]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/Mod/Draft/Resources/icons/Draft_Snap_Grid.svg</dc:identifier>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title>[agryson] Alexander Gryson</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+        <dc:description>Four mutually intersecting lines in a grid like pattern similar to a hash or pound sign</dc:description>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>hash</rdf:li>
+            <rdf:li>pound</rdf:li>
+            <rdf:li>grid</rdf:li>
+            <rdf:li>intersection</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </ns2:Work>
+    </rdf:RDF>
+  </ns0:metadata>
+
+<path fill="#101214" d="M6 0h1v1H6ZM13 0h1v1H13ZM5 1h1v1H5ZM7 1h1v1H7ZM12 1h1v1H12ZM14 1h1v1H14ZM4 2h1v1H4ZM8 2h1v1H8ZM11 2h1v1H11ZM15 2h1v1H15ZM4 3h1v1H4ZM8 3h1v1H8ZM11 3h1v1H11ZM15 3h1v1H15ZM2 4h3v1H2ZM8 4h4v1H8ZM15 4h3v1H15ZM1 5h1v1H1ZM18 5h1v1H18ZM0 6h1v1H0ZM19 6h1v1H19ZM1 7h1v1H1ZM18 7h1v1H18ZM2 8h3v1H2ZM8 8h4v1H8ZM15 8h3v1H15ZM4 9h1v1H4ZM8 9h1v1H8ZM11 9h1v1H11ZM15 9h1v1H15ZM4 10h1v1H4ZM8 10h1v1H8ZM11 10h1v1H11ZM15 10h1v1H15ZM2 11h3v1H2ZM8 11h4v1H8ZM15 11h3v1H15ZM1 12h1v1H1ZM18 12h1v1H18ZM0 13h1v1H0ZM19 13h1v1H19ZM1 14h1v1H1ZM18 14h1v1H18ZM2 15h3v1H2ZM8 15h4v1H8ZM15 15h3v1H15ZM4 16h1v1H4ZM8 16h1v1H8ZM11 16h1v1H11ZM15 16h1v1H15ZM4 17h1v1H4ZM8 17h1v1H8ZM11 17h1v1H11ZM15 17h1v1H15ZM5 18h1v1H5ZM7 18h1v1H7ZM12 18h1v1H12ZM14 18h1v1H14ZM6 19h1v1H6ZM13 19h1v1H13Z"/>
+<path fill="#279b89" d="M6 1h1v1H6ZM13 1h1v1H13ZM5 2h1v1H5ZM7 2h1v1H7ZM12 2h1v1H12ZM14 2h1v1H14ZM2 5h1v1H2ZM17 5h1v1H17ZM2 12h3v1H2ZM8 12h4v1H8ZM15 12h3v1H15Z"/>
+<path fill="#66a8e1" d="M6 2h1v1H6ZM13 2h1v1H13ZM5 3h1v1H5ZM5 4h1v1H5ZM5 5h1v1H5ZM7 5h1v1H7ZM12 5h1v1H12ZM14 5h1v1H14ZM2 6h1v1H2ZM17 6h1v1H17ZM5 7h1v1H5ZM5 8h1v1H5ZM5 9h1v1H5ZM5 10h2v1H5ZM5 11h2v1H5ZM5 12h2v1H5ZM2 13h1v1H2ZM9 13h4v1H9ZM14 13h4v1H14ZM5 14h2v1H5ZM13 14h1v1H13ZM5 15h2v1H5ZM13 15h1v1H13ZM5 16h2v1H5ZM13 16h1v1H13ZM6 17h1v1H6ZM13 17h1v1H13Z"/>
+<path fill="#9dd5fa" d="M6 3h1v1H6ZM13 3h1v1H13ZM6 4h1v1H6ZM13 4h1v1H13ZM3 5h2v1H3ZM6 5h1v1H6ZM8 5h4v1H8ZM13 5h1v1H13ZM15 5h2v1H15ZM3 6h14v1H3ZM6 7h1v1H6ZM13 7h1v1H13ZM6 8h1v1H6ZM13 8h1v1H13ZM6 9h1v1H6ZM13 9h1v1H13ZM13 10h1v1H13ZM13 11h1v1H13ZM13 12h1v1H13ZM3 13h6v1H3ZM13 13h1v1H13Z"/>
+<path fill="#105754" d="M7 3h1v1H7ZM12 3h1v1H12ZM14 3h1v1H14ZM7 4h1v1H7ZM12 4h1v1H12ZM14 4h1v1H14ZM1 6h1v1H1ZM18 6h1v1H18ZM2 7h3v1H2ZM7 7h6v1H7ZM14 7h4v1H14ZM7 8h1v1H7ZM12 8h1v1H12ZM14 8h1v1H14ZM7 9h1v1H7ZM12 9h1v1H12ZM14 9h1v1H14ZM7 10h1v1H7ZM12 10h1v1H12ZM14 10h1v1H14ZM7 11h1v1H7ZM12 11h1v1H12ZM14 11h1v1H14ZM7 12h1v1H7ZM12 12h1v1H12ZM14 12h1v1H14ZM1 13h1v1H1ZM18 13h1v1H18ZM2 14h3v1H2ZM7 14h6v1H7ZM14 14h4v1H14ZM7 15h1v1H7ZM12 15h1v1H12ZM14 15h1v1H14ZM7 16h1v1H7ZM12 16h1v1H12ZM14 16h1v1H14ZM5 17h1v1H5ZM7 17h1v1H7ZM12 17h1v1H12ZM14 17h1v1H14ZM6 18h1v1H6ZM13 18h1v1H13Z"/>
+</svg>

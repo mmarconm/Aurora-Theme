@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<ns0:title xmlns:ns0="http://www.w3.org/2000/svg" id="title930">FEM_ConstraintElectrostaticPotential</ns0:title>
+  
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata3057">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title>FEM_ConstraintElectrostaticPotential</dc:title>
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[bitacovir]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:title>PartDesign_MoveTip</dc:title>
+        <dc:date>12-02-2021</dc:date>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier />
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <ns2:license>https://www.gnu.org/copyleft/lesser.html</ns2:license>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title />
+          </ns2:Agent>
+        </dc:contributor>
+        <dc:subject>
+          <rdf:Bag />
+        </dc:subject>
+      </ns2:Work>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M2 1h2v1H2ZM17 1h2v1H17ZM1 2h1v1H1ZM4 2h1v1H4ZM9 2h3v1H9ZM16 2h1v1H16ZM19 2h1v1H19ZM0 3h1v1H0ZM4 3h1v1H4ZM7 3h2v1H7ZM12 3h2v1H12ZM15 3h1v1H15ZM19 3h1v1H19ZM1 4h1v1H1ZM5 4h2v1H5ZM14 4h1v1H14ZM18 4h1v1H18ZM2 5h2v1H2ZM5 5h1v1H5ZM9 5h2v1H9ZM14 5h1v1H14ZM18 5h1v1H18ZM2 6h1v1H2ZM8 6h1v1H8ZM11 6h1v1H11ZM17 6h1v1H17ZM1 7h1v1H1ZM9 7h2v1H9ZM18 7h1v1H18ZM1 8h1v1H1ZM18 8h1v1H18ZM0 9h1v1H0ZM19 9h1v1H19ZM0 10h1v1H0ZM19 10h1v1H19ZM1 11h1v1H1ZM18 11h1v1H18ZM1 12h1v1H1ZM9 12h2v1H9ZM18 12h1v1H18ZM2 13h1v1H2ZM8 13h1v1H8ZM11 13h1v1H11ZM17 13h1v1H17ZM2 14h2v1H2ZM5 14h1v1H5ZM9 14h2v1H9ZM14 14h1v1H14ZM18 14h1v1H18ZM1 15h1v1H1ZM5 15h2v1H5ZM14 15h1v1H14ZM18 15h1v1H18ZM0 16h1v1H0ZM4 16h1v1H4ZM7 16h2v1H7ZM12 16h2v1H12ZM15 16h1v1H15ZM19 16h1v1H19ZM1 17h1v1H1ZM4 17h1v1H4ZM9 17h3v1H9ZM16 17h1v1H16ZM19 17h1v1H19ZM2 18h2v1H2ZM17 18h2v1H17Z"/>
+<path fill="#f5f6ed" d="M2 2h1v1H2ZM2 3h1v1H2ZM16 3h1v1H16ZM4 4h1v1H4ZM7 4h2v1H7ZM11 4h2v1H11ZM15 4h2v1H15ZM6 5h2v1H6ZM12 5h1v1H12ZM5 8h1v1H5ZM5 9h1v1H5ZM5 10h1v1H5ZM5 11h1v1H5ZM7 14h1v1H7ZM11 14h1v1H11ZM2 15h2v1H2ZM8 15h1v1H8ZM11 15h1v1H11ZM16 15h1v1H16ZM2 16h1v1H2Z"/>
+<path fill="#d4dbe0" d="M3 2h1v1H3ZM17 2h1v1H17ZM1 3h1v1H1ZM3 3h1v1H3ZM9 3h3v1H9ZM17 3h2v1H17ZM2 4h2v1H2ZM9 4h2v1H9ZM13 4h1v1H13ZM4 5h1v1H4ZM8 5h1v1H8ZM11 5h1v1H11ZM13 5h1v1H13ZM15 5h2v1H15ZM4 14h1v1H4ZM6 14h1v1H6ZM12 14h2v1H12ZM15 14h3v1H15ZM4 15h1v1H4ZM7 15h1v1H7ZM9 15h2v1H9ZM12 15h1v1H12ZM15 15h1v1H15ZM1 16h1v1H1ZM3 16h1v1H3ZM9 16h3v1H9ZM16 16h3v1H16ZM2 17h1v1H2Z"/>
+<path fill="#a7b1bb" d="M18 2h1v1H18ZM17 4h1v1H17ZM17 5h1v1H17ZM8 14h1v1H8ZM13 15h1v1H13ZM17 15h1v1H17ZM3 17h1v1H3ZM17 17h2v1H17Z"/>
+<path fill="#e87936" d="M3 6h2v1H3ZM6 6h2v1H6ZM2 7h2v1H2ZM8 7h1v1H8ZM2 8h1v1H2ZM8 8h2v1H8ZM2 11h1v1H2ZM4 11h1v1H4ZM7 11h2v1H7ZM3 12h2v1H3ZM7 12h1v1H7ZM4 13h3v1H4Z"/>
+<path fill="#ffd086" d="M5 6h1v1H5ZM4 7h1v1H4ZM7 7h1v1H7ZM3 8h2v1H3ZM7 8h1v1H7ZM2 9h1v1H2ZM2 10h1v1H2ZM3 11h1v1H3ZM6 12h1v1H6Z"/>
+<path fill="#4279b4" d="M12 6h1v1H12ZM16 6h1v1H16ZM18 9h1v1H18ZM18 10h1v1H18ZM10 11h1v1H10ZM11 12h1v1H11ZM17 12h1v1H17ZM12 13h1v1H12ZM16 13h1v1H16Z"/>
+<path fill="#66a8e1" d="M13 6h1v1H13ZM15 6h1v1H15ZM11 7h1v1H11ZM16 7h2v1H16ZM10 8h1v1H10ZM17 8h1v1H17ZM10 9h1v1H10ZM10 10h1v1H10ZM13 11h5v1H13ZM13 12h4v1H13ZM13 13h3v1H13Z"/>
+<path fill="#9dd5fa" d="M14 6h1v1H14ZM12 7h4v1H12ZM11 8h6v1H11ZM11 9h1v1H11ZM17 9h1v1H17ZM11 10h1v1H11ZM17 10h1v1H17ZM11 11h2v1H11ZM12 12h1v1H12Z"/>
+<path fill="#ffe6ad" d="M5 7h2v1H5ZM6 8h1v1H6ZM3 9h2v1H3ZM6 9h3v1H6ZM3 10h2v1H3ZM6 10h3v1H6ZM6 11h1v1H6ZM5 12h1v1H5Z"/>
+<path fill="#923d1e" d="M1 9h1v1H1ZM9 9h1v1H9ZM1 10h1v1H1ZM9 10h1v1H9ZM9 11h1v1H9ZM2 12h1v1H2ZM8 12h1v1H8ZM3 13h1v1H3ZM7 13h1v1H7Z"/>
+<path fill="#e0f5ff" d="M12 9h5v1H12ZM12 10h5v1H12Z"/>
+</svg>

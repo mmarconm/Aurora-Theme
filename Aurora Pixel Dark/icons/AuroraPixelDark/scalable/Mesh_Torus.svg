@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<ns0:title xmlns:ns0="http://www.w3.org/2000/svg" id="title3258">Mesh_Torus</ns0:title>
+  
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata2906">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title>Mesh_Torus</dc:title>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/Mod/Mesh/Gui/Resources/icons/RegularSolids/Mesh_Torus.svg</dc:identifier>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title>[agryson] Alexander Gryson</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+        <dc:description>Tessellated torus mesh, lit from top</dc:description>
+        <dc:coverage />
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>mesh</rdf:li>
+            <rdf:li>torus</rdf:li>
+            <rdf:li>tessellated</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+        <dc:date>Sat Dec 21 21:54:56 2013 +1100</dc:date>
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[jmaustpc]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <ns2:license rdf:resource="https://www.gnu.org/copyleft/lesser.html" />
+      </ns2:Work>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M6 2h8v1H6ZM4 3h2v1H4ZM14 3h2v1H14ZM3 4h1v1H3ZM16 4h1v1H16ZM2 5h1v1H2ZM17 5h1v1H17ZM1 6h1v1H1ZM18 6h1v1H18ZM0 7h1v1H0ZM19 7h1v1H19ZM0 8h1v1H0ZM19 8h1v1H19ZM1 9h1v1H1ZM18 9h1v1H18ZM1 10h1v1H1ZM18 10h1v1H18ZM2 11h1v1H2ZM17 11h1v1H17ZM3 12h2v1H3ZM15 12h2v1H15ZM5 13h2v1H5ZM13 13h2v1H13ZM7 14h6v1H7Z"/>
+<path fill="#279b89" d="M6 3h1v1H6ZM13 3h1v1H13Z"/>
+<path fill="#75b759" d="M7 3h6v1H7ZM4 4h1v1H4ZM6 4h1v1H6ZM13 4h1v1H13ZM15 4h1v1H15ZM4 5h6v1H4ZM12 5h4v1H12ZM3 6h2v1H3ZM6 6h1v1H6ZM13 6h1v1H13ZM15 6h2v1H15ZM2 7h3v1H2ZM14 7h4v1H14ZM2 8h3v1H2ZM13 8h1v1H13ZM15 8h3v1H15ZM2 9h1v1H2ZM4 9h2v1H4ZM14 9h2v1H14ZM17 9h1v1H17ZM3 10h10v1H3ZM15 10h3v1H15ZM4 11h5v1H4ZM14 11h2v1H14ZM6 12h7v1H6Z"/>
+<path fill="#a4dd80" d="M5 4h1v1H5ZM14 4h1v1H14ZM3 5h1v1H3ZM16 5h1v1H16ZM2 6h1v1H2ZM17 6h1v1H17Z"/>
+<path fill="#478047" d="M7 4h6v1H7ZM10 5h2v1H10ZM5 6h1v1H5ZM7 6h1v1H7ZM12 6h1v1H12ZM14 6h1v1H14ZM5 7h2v1H5ZM13 7h1v1H13ZM5 8h2v1H5ZM14 8h1v1H14ZM3 9h1v1H3ZM6 9h8v1H6ZM16 9h1v1H16ZM2 10h1v1H2ZM13 10h2v1H13ZM3 11h1v1H3ZM9 11h5v1H9ZM16 11h1v1H16ZM5 12h1v1H5ZM13 12h2v1H13Z"/>
+<path fill="#105754" d="M8 6h4v1H8ZM1 7h1v1H1ZM7 7h6v1H7ZM18 7h1v1H18ZM1 8h1v1H1ZM7 8h6v1H7ZM18 8h1v1H18ZM7 13h6v1H7Z"/>
+</svg>

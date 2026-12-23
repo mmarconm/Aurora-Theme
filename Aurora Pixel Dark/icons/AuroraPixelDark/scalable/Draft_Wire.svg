@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata5900">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+        <ns2:license rdf:resource="" />
+        <dc:date>Mon Oct 10 13:44:52 2011 +0000</dc:date>
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[wmayer]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/Mod/Draft/Resources/icons/Draft_Wire.svg</dc:identifier>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title>[agryson] Alexander Gryson</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>dots</rdf:li>
+            <rdf:li>dot</rdf:li>
+            <rdf:li>circle</rdf:li>
+            <rdf:li>circles</rdf:li>
+            <rdf:li>line</rdf:li>
+            <rdf:li>lines</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+        <dc:description>Four scattered dots or circles joined by a line</dc:description>
+      </ns2:Work>
+    </rdf:RDF>
+  </ns0:metadata>
+
+<path fill="#101214" d="M15 0h1v1H15ZM14 1h1v1H14ZM16 1h2v1H16ZM13 2h1v1H13ZM18 2h1v1H18ZM12 3h1v1H12ZM18 3h1v1H18ZM7 4h1v1H7ZM12 4h1v1H12ZM19 4h1v1H19ZM5 5h2v1H5ZM8 5h1v1H8ZM12 5h1v1H12ZM18 5h1v1H18ZM4 6h1v1H4ZM9 6h1v1H9ZM12 6h1v1H12ZM17 6h1v1H17ZM3 7h1v1H3ZM10 7h1v1H10ZM12 7h1v1H12ZM16 7h1v1H16ZM3 8h1v1H3ZM10 8h1v1H10ZM12 8h1v1H12ZM16 8h1v1H16ZM4 9h1v1H4ZM10 9h1v1H10ZM12 9h1v1H12ZM15 9h1v1H15ZM4 10h1v1H4ZM10 10h2v1H10ZM15 10h1v1H15ZM4 11h1v1H4ZM11 11h1v1H11ZM15 11h1v1H15ZM3 12h1v1H3ZM7 12h1v1H7ZM14 12h1v1H14ZM2 13h1v1H2ZM7 13h2v1H7ZM14 13h1v1H14ZM1 14h1v1H1ZM7 14h2v1H7ZM14 14h1v1H14ZM0 15h1v1H0ZM7 15h2v1H7ZM15 15h1v1H15ZM1 16h1v1H1ZM7 16h2v1H7ZM14 16h1v1H14ZM1 17h1v1H1ZM6 17h1v1H6ZM9 17h1v1H9ZM14 17h1v1H14ZM2 18h2v1H2ZM5 18h1v1H5ZM10 18h1v1H10ZM12 18h2v1H12ZM4 19h1v1H4ZM11 19h1v1H11Z"/>
+<path fill="#66a8e1" d="M15 1h1v1H15ZM17 2h1v1H17ZM7 5h1v1H7ZM5 6h1v1H5ZM14 6h1v1H14ZM9 7h1v1H9ZM15 7h1v1H15ZM7 10h1v1H7ZM11 12h1v1H11ZM5 13h1v1H5ZM13 13h1v1H13ZM9 16h1v1H9ZM5 17h1v1H5Z"/>
+<path fill="#76ecc6" d="M14 2h2v1H14ZM13 3h4v1H13ZM13 4h3v1H13ZM17 4h1v1H17ZM14 5h1v1H14ZM16 5h1v1H16ZM7 6h2v1H7ZM15 6h1v1H15ZM5 7h4v1H5ZM5 8h2v1H5ZM8 8h1v1H8ZM6 9h1v1H6ZM8 9h1v1H8ZM6 10h1v1H6ZM3 13h2v1H3ZM11 13h2v1H11ZM2 14h4v1H2ZM10 14h3v1H10ZM2 15h5v1H2ZM10 15h2v1H10ZM13 15h1v1H13ZM3 16h1v1H3ZM5 16h1v1H5ZM10 16h1v1H10ZM4 17h1v1H4ZM11 17h1v1H11Z"/>
+<path fill="#c7ffdf" d="M16 2h1v1H16ZM6 6h1v1H6Z"/>
+<path fill="#279b89" d="M17 3h1v1H17ZM16 4h1v1H16ZM15 5h1v1H15ZM17 5h1v1H17ZM7 8h1v1H7ZM9 8h1v1H9ZM5 9h1v1H5ZM7 9h1v1H7ZM13 14h1v1H13ZM9 15h1v1H9ZM12 15h1v1H12ZM2 16h1v1H2ZM4 16h1v1H4ZM11 16h3v1H11ZM3 17h1v1H3ZM10 17h1v1H10ZM12 17h1v1H12Z"/>
+<path fill="#4279b4" d="M18 4h1v1H18ZM13 5h1v1H13ZM13 6h1v1H13ZM4 7h1v1H4ZM4 8h1v1H4ZM9 9h1v1H9ZM7 11h1v1H7ZM6 14h1v1H6ZM9 14h1v1H9ZM1 15h1v1H1ZM14 15h1v1H14ZM2 17h1v1H2ZM4 18h1v1H4ZM11 18h1v1H11Z"/>
+<path fill="#105754" d="M16 6h1v1H16ZM6 16h1v1H6ZM13 17h1v1H13Z"/>
+<path fill="#d4dbe0" d="M13 7h1v1H13ZM13 8h1v1H13ZM14 9h1v1H14ZM5 10h1v1H5ZM9 10h1v1H9ZM6 11h1v1H6ZM8 11h1v1H8ZM10 11h1v1H10ZM12 11h1v1H12ZM4 12h1v1H4ZM10 12h1v1H10ZM13 12h1v1H13ZM9 13h1v1H9Z"/>
+<path fill="#f5f6ed" d="M14 7h1v1H14ZM14 8h1v1H14ZM13 9h1v1H13ZM12 10h2v1H12ZM5 11h1v1H5ZM9 11h1v1H9ZM13 11h1v1H13ZM5 12h1v1H5ZM9 12h1v1H9ZM12 12h1v1H12Z"/>
+<path fill="#a7b1bb" d="M15 8h1v1H15ZM14 10h1v1H14ZM14 11h1v1H14ZM6 12h1v1H6ZM8 12h1v1H8ZM6 13h1v1H6Z"/>
+<path fill="#9dd5fa" d="M8 10h1v1H8ZM10 13h1v1H10Z"/>
+</svg>

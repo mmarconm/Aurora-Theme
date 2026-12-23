@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<ns0:title xmlns:ns0="http://www.w3.org/2000/svg" id="title1">Terminal</ns0:title>
+  
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata1311">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title>Terminal</dc:title>
+        <dc:date>2005-10-15</dc:date>
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>Andreas Nilsson</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>terminal</rdf:li>
+            <rdf:li>emulator</rdf:li>
+            <rdf:li>term</rdf:li>
+            <rdf:li>command line</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+        <ns2:license rdf:resource="http://creativecommons.org/licenses/by-sa/2.0/" />
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title>Jakub Steiner</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+      </ns2:Work>
+      <ns2:License rdf:about="http://creativecommons.org/licenses/by-sa/2.0/">
+        <ns2:permits rdf:resource="http://web.resource.org/cc/Reproduction" />
+        <ns2:permits rdf:resource="http://web.resource.org/cc/Distribution" />
+        <ns2:requires rdf:resource="http://web.resource.org/cc/Notice" />
+        <ns2:requires rdf:resource="http://web.resource.org/cc/Attribution" />
+        <ns2:permits rdf:resource="http://web.resource.org/cc/DerivativeWorks" />
+        <ns2:requires rdf:resource="http://web.resource.org/cc/ShareAlike" />
+      </ns2:License>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M3 1h14v1H3ZM2 2h1v1H2ZM17 2h1v1H17ZM1 3h1v1H1ZM18 3h1v1H18ZM1 4h1v1H1ZM18 4h1v1H18ZM1 5h1v1H1ZM18 5h1v1H18ZM1 6h1v1H1ZM18 6h1v1H18ZM1 7h1v1H1ZM18 7h1v1H18ZM1 8h1v1H1ZM18 8h1v1H18ZM1 9h1v1H1ZM18 9h1v1H18ZM1 10h1v1H1ZM18 10h1v1H18ZM1 11h1v1H1ZM18 11h1v1H18ZM1 12h1v1H1ZM18 12h1v1H18ZM1 13h1v1H1ZM18 13h1v1H18ZM1 14h1v1H1ZM18 14h1v1H18ZM1 15h1v1H1ZM18 15h1v1H18ZM1 16h1v1H1ZM18 16h1v1H18ZM2 17h1v1H2ZM17 17h1v1H17ZM3 18h14v1H3Z"/>
+<path fill="#d4dbe0" d="M3 2h14v1H3ZM2 3h1v1H2ZM17 3h1v1H17ZM16 9h1v1H16ZM16 10h1v1H16ZM16 11h1v1H16ZM16 12h1v1H16ZM3 13h1v1H3ZM16 13h1v1H16ZM3 14h1v1H3ZM16 14h1v1H16Z"/>
+<path fill="#f5f6ed" d="M3 3h14v1H3ZM3 4h1v1H3ZM16 4h1v1H16ZM3 5h1v1H3ZM16 5h1v1H16ZM3 6h1v1H3ZM16 6h1v1H16ZM3 7h1v1H3ZM16 7h1v1H16ZM3 8h1v1H3ZM16 8h1v1H16ZM3 9h1v1H3ZM3 10h1v1H3ZM3 11h1v1H3ZM3 12h1v1H3ZM3 15h1v1H3ZM16 15h1v1H16ZM3 16h14v1H3Z"/>
+<path fill="#a7b1bb" d="M2 4h1v1H2ZM4 4h12v1H4ZM17 4h1v1H17ZM2 5h1v1H2ZM17 5h1v1H17ZM2 6h1v1H2ZM17 6h1v1H17ZM2 7h1v1H2ZM17 7h1v1H17ZM2 8h1v1H2ZM17 8h1v1H17ZM2 9h1v1H2ZM17 9h1v1H17ZM2 10h1v1H2ZM17 10h1v1H17ZM2 11h1v1H2ZM17 11h1v1H17ZM2 12h1v1H2ZM17 12h1v1H17ZM2 13h1v1H2ZM17 13h1v1H17ZM2 14h1v1H2ZM17 14h1v1H17ZM2 15h1v1H2ZM4 15h12v1H4ZM17 15h1v1H17ZM2 16h1v1H2ZM17 16h1v1H17ZM3 17h14v1H3Z"/>
+<path fill="#105754" d="M4 5h12v1H4ZM4 6h1v1H4ZM14 6h2v1H14ZM4 7h1v1H4ZM14 7h2v1H14ZM4 8h1v1H4ZM14 8h2v1H14ZM4 9h1v1H4ZM15 9h1v1H15ZM4 10h1v1H4ZM15 10h1v1H15ZM4 11h1v1H4ZM15 11h1v1H15ZM4 12h1v1H4ZM15 12h1v1H15ZM4 13h1v1H4ZM15 13h1v1H15ZM4 14h1v1H4ZM6 14h10v1H6Z"/>
+<path fill="#478047" d="M5 6h9v1H5ZM6 7h8v1H6ZM8 8h6v1H8ZM9 9h6v1H9ZM9 10h6v1H9ZM8 11h7v1H8ZM12 12h3v1H12ZM12 13h3v1H12Z"/>
+<path fill="#75b759" d="M5 7h1v1H5ZM5 8h1v1H5ZM7 8h1v1H7ZM5 9h1v1H5ZM5 10h1v1H5ZM8 10h1v1H8ZM5 11h1v1H5ZM7 11h1v1H7ZM5 12h7v1H5ZM5 13h3v1H5Z"/>
+<path fill="#a4dd80" d="M6 8h1v1H6ZM6 9h3v1H6ZM6 10h1v1H6ZM6 11h1v1H6ZM8 13h4v1H8Z"/>
+<path fill="#e6ffc0" d="M7 10h1v1H7Z"/>
+<path fill="#279b89" d="M5 14h1v1H5Z"/>
+</svg>

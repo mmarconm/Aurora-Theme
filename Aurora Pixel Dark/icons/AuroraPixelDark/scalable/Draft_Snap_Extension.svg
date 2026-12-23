@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata6378">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+        <ns2:license rdf:resource="" />
+        <dc:date>Mon Mar 12 17:20:03 2012 -0300</dc:date>
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[Yorik van Havre]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/Mod/Draft/Resources/icons/Draft_Snap_Extension.svg</dc:identifier>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title>[agryson] Alexander Gryson</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+        <dc:description>Three dots or circles in a horizontal sequence similar to an ellipsis</dc:description>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>circle</rdf:li>
+            <rdf:li>circles</rdf:li>
+            <rdf:li>dot</rdf:li>
+            <rdf:li>dots</rdf:li>
+            <rdf:li>ellipsis</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </ns2:Work>
+    </rdf:RDF>
+  </ns0:metadata>
+
+<path fill="#101214" d="M2 7h4v1H2ZM8 7h4v1H8ZM14 7h3v1H14ZM1 8h1v1H1ZM6 8h2v1H6ZM12 8h2v1H12ZM17 8h1v1H17ZM1 9h1v1H1ZM7 9h1v1H7ZM12 9h1v1H12ZM18 9h1v1H18ZM1 10h1v1H1ZM7 10h1v1H7ZM12 10h1v1H12ZM18 10h1v1H18ZM1 11h1v1H1ZM6 11h2v1H6ZM12 11h2v1H12ZM17 11h1v1H17ZM2 12h4v1H2ZM8 12h4v1H8ZM14 12h3v1H14Z"/>
+<path fill="#279b89" d="M2 8h1v1H2ZM5 8h1v1H5ZM8 8h1v1H8ZM11 8h1v1H11Z"/>
+<path fill="#9dd5fa" d="M3 8h1v1H3ZM9 8h2v1H9ZM16 8h1v1H16ZM3 9h3v1H3ZM9 9h2v1H9ZM14 9h3v1H14ZM3 10h1v1H3ZM5 10h1v1H5ZM14 10h1v1H14ZM16 10h1v1H16Z"/>
+<path fill="#e0f5ff" d="M4 8h1v1H4ZM15 8h1v1H15Z"/>
+<path fill="#76ecc6" d="M14 8h1v1H14Z"/>
+<path fill="#105754" d="M2 9h1v1H2ZM6 9h1v1H6ZM13 9h1v1H13ZM17 9h1v1H17ZM2 10h1v1H2ZM6 10h1v1H6ZM13 10h1v1H13ZM17 10h1v1H17ZM2 11h1v1H2ZM8 11h1v1H8ZM11 11h1v1H11Z"/>
+<path fill="#66a8e1" d="M8 9h1v1H8ZM11 9h1v1H11ZM4 10h1v1H4ZM8 10h4v1H8ZM15 10h1v1H15ZM3 11h3v1H3ZM9 11h2v1H9ZM14 11h3v1H14Z"/>
+</svg>

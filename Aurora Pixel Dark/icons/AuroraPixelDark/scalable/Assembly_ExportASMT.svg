@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata2874">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[maxwxyz]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/</dc:identifier>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <dc:date>2024</dc:date>
+      </ns2:Work>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M4 0h10v1H4ZM3 1h1v1H3ZM14 1h1v1H14ZM3 2h1v1H3ZM15 2h1v1H15ZM3 3h1v1H3ZM15 3h1v1H15ZM3 4h1v1H3ZM16 4h1v1H16ZM3 5h1v1H3ZM16 5h1v1H16ZM3 6h1v1H3ZM16 6h1v1H16ZM3 7h1v1H3ZM16 7h1v1H16ZM3 8h1v1H3ZM16 8h1v1H16ZM3 9h1v1H3ZM16 9h1v1H16ZM3 10h1v1H3ZM16 10h1v1H16ZM3 11h1v1H3ZM16 11h1v1H16ZM3 12h1v1H3ZM17 12h1v1H17ZM3 13h1v1H3ZM18 13h1v1H18ZM3 14h1v1H3ZM17 14h1v1H17ZM3 15h1v1H3ZM16 15h1v1H16ZM3 16h1v1H3ZM16 16h1v1H16ZM3 17h1v1H3ZM16 17h1v1H16ZM3 18h1v1H3ZM16 18h1v1H16ZM4 19h12v1H4Z"/>
+<path fill="#d4dbe0" d="M4 1h8v1H4ZM13 1h1v1H13ZM14 2h1v1H14ZM13 3h1v1H13ZM10 4h1v1H10ZM13 4h3v1H13ZM7 5h1v1H7ZM9 15h1v1H9ZM11 15h1v1H11Z"/>
+<path fill="#f5f6ed" d="M12 1h1v1H12ZM4 2h9v1H4ZM4 3h1v1H4ZM9 3h1v1H9ZM12 3h1v1H12ZM4 4h1v1H4ZM8 4h1v1H8ZM11 4h2v1H11ZM4 5h1v1H4ZM15 5h1v1H15ZM4 6h1v1H4ZM15 6h1v1H15ZM4 7h1v1H4ZM15 7h1v1H15ZM4 8h1v1H4ZM15 8h1v1H15ZM4 9h1v1H4ZM15 9h1v1H15ZM4 10h1v1H4ZM15 10h1v1H15ZM4 11h1v1H4ZM4 12h1v1H4ZM4 13h1v1H4ZM4 14h1v1H4ZM4 15h1v1H4ZM6 15h3v1H6ZM12 15h1v1H12ZM4 16h9v1H4ZM15 16h1v1H15ZM4 17h12v1H4Z"/>
+<path fill="#a7b1bb" d="M13 2h1v1H13ZM14 3h1v1H14ZM14 10h1v1H14ZM13 11h1v1H13ZM10 15h1v1H10ZM4 18h12v1H4Z"/>
+<path fill="#e0f5ff" d="M5 3h4v1H5ZM10 3h2v1H10ZM5 4h3v1H5ZM5 5h2v1H5ZM13 5h2v1H13ZM5 6h1v1H5ZM5 14h2v1H5ZM5 15h1v1H5Z"/>
+<path fill="#76ecc6" d="M9 4h1v1H9ZM9 5h2v1H9ZM6 6h4v1H6ZM6 7h3v1H6ZM6 8h1v1H6ZM6 9h2v1H6ZM5 11h1v1H5ZM9 11h2v1H9ZM5 12h3v1H5ZM6 13h1v1H6ZM8 14h1v1H8Z"/>
+<path fill="#279b89" d="M8 5h1v1H8ZM11 5h1v1H11ZM10 6h1v1H10ZM5 7h1v1H5ZM5 8h1v1H5ZM7 8h1v1H7ZM9 8h1v1H9ZM5 9h1v1H5ZM8 9h2v1H8ZM5 10h4v1H5ZM6 11h1v1H6ZM11 11h1v1H11ZM8 12h1v1H8ZM7 13h2v1H7Z"/>
+<path fill="#9dd5fa" d="M12 5h1v1H12ZM12 6h2v1H12ZM11 7h2v1H11ZM14 7h1v1H14ZM11 8h1v1H11ZM13 8h2v1H13ZM11 9h1v1H11ZM13 9h1v1H13ZM11 10h1v1H11ZM5 13h1v1H5ZM7 14h1v1H7Z"/>
+<path fill="#66a8e1" d="M11 6h1v1H11ZM14 6h1v1H14ZM10 7h1v1H10ZM13 7h1v1H13ZM10 8h1v1H10ZM12 8h1v1H12ZM10 9h1v1H10ZM12 9h1v1H12ZM14 9h1v1H14ZM10 10h1v1H10ZM12 10h2v1H12ZM12 11h1v1H12Z"/>
+<path fill="#105754" d="M9 7h1v1H9ZM8 8h1v1H8ZM9 10h1v1H9ZM7 11h2v1H7Z"/>
+<path fill="#e87936" d="M14 11h1v1H14ZM9 12h1v1H9ZM9 14h1v1H9ZM16 14h1v1H16Z"/>
+<path fill="#ffd086" d="M15 11h1v1H15ZM10 12h7v1H10ZM9 13h8v1H9ZM10 14h6v1H10ZM13 15h3v1H13Z"/>
+<path fill="#923d1e" d="M17 13h1v1H17Z"/>
+<path fill="#ffe6ad" d="M13 16h2v1H13Z"/>
+</svg>

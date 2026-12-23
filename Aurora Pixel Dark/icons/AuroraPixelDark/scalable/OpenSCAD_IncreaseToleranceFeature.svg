@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata3057">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[Sebastian Hoogen]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:title>OpenSCAD_IncreaseToleranceFeature</dc:title>
+        <dc:date>2014-04-13</dc:date>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/Mod/OpenSCAD/Resources/icons/OpenSCAD_IncreaseTolerance</dc:identifier>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <ns2:license>https://www.gnu.org/copyleft/lesser.html</ns2:license>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title>[agryson] Alexander Gryson</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+      </ns2:Work>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M17 0h1v1H17ZM6 1h2v1H6ZM11 1h3v1H11ZM16 1h1v1H16ZM18 1h1v1H18ZM5 2h1v1H5ZM8 2h1v1H8ZM10 2h1v1H10ZM14 2h2v1H14ZM19 2h1v1H19ZM4 3h1v1H4ZM8 3h1v1H8ZM10 3h1v1H10ZM14 3h2v1H14ZM18 3h1v1H18ZM4 4h1v1H4ZM7 4h1v1H7ZM9 4h1v1H9ZM11 4h4v1H11ZM17 4h1v1H17ZM5 5h2v1H5ZM8 5h1v1H8ZM10 5h1v1H10ZM13 5h1v1H13ZM17 5h1v1H17ZM2 6h1v1H2ZM7 6h1v1H7ZM11 6h1v1H11ZM13 6h1v1H13ZM18 6h1v1H18ZM1 7h1v1H1ZM3 7h1v1H3ZM6 7h1v1H6ZM11 7h2v1H11ZM18 7h1v1H18ZM1 8h1v1H1ZM4 8h1v1H4ZM6 8h1v1H6ZM10 8h2v1H10ZM15 8h1v1H15ZM18 8h1v1H18ZM0 9h1v1H0ZM4 9h2v1H4ZM9 9h1v1H9ZM11 9h1v1H11ZM14 9h1v1H14ZM16 9h2v1H16ZM1 10h1v1H1ZM3 10h1v1H3ZM5 10h1v1H5ZM8 10h1v1H8ZM10 10h1v1H10ZM14 10h1v1H14ZM2 11h1v1H2ZM4 11h1v1H4ZM8 11h2v1H8ZM13 11h1v1H13ZM3 12h1v1H3ZM7 12h2v1H7ZM13 12h1v1H13ZM15 12h3v1H15ZM3 13h1v1H3ZM6 13h1v1H6ZM8 13h1v1H8ZM12 13h1v1H12ZM14 13h1v1H14ZM18 13h1v1H18ZM2 14h1v1H2ZM6 14h1v1H6ZM9 14h1v1H9ZM11 14h1v1H11ZM14 14h1v1H14ZM17 14h1v1H17ZM1 15h1v1H1ZM6 15h1v1H6ZM10 15h2v1H10ZM14 15h1v1H14ZM16 15h1v1H16ZM1 16h1v1H1ZM5 16h1v1H5ZM9 16h1v1H9ZM12 16h1v1H12ZM15 16h1v1H15ZM0 17h1v1H0ZM4 17h1v1H4ZM8 17h1v1H8ZM12 17h1v1H12ZM1 18h1v1H1ZM3 18h1v1H3ZM8 18h1v1H8ZM11 18h1v1H11ZM2 19h1v1H2ZM9 19h2v1H9Z"/>
+<path fill="#9dd5fa" d="M17 1h1v1H17ZM16 2h2v1H16ZM16 3h1v1H16ZM15 4h1v1H15ZM14 5h2v1H14ZM14 6h1v1H14ZM7 7h1v1H7ZM13 7h1v1H13ZM8 8h1v1H8ZM12 8h2v1H12ZM6 9h1v1H6ZM12 9h1v1H12ZM7 10h1v1H7ZM11 10h1v1H11ZM5 11h2v1H5ZM10 11h2v1H10ZM4 12h1v1H4ZM5 13h1v1H5ZM2 15h1v1H2ZM3 16h1v1H3ZM2 17h1v1H2Z"/>
+<path fill="#ffd086" d="M6 2h1v1H6ZM6 3h1v1H6ZM17 6h1v1H17ZM2 7h1v1H2ZM2 8h1v1H2ZM2 9h1v1H2ZM15 13h1v1H15ZM3 14h1v1H3ZM4 15h1v1H4ZM10 16h1v1H10ZM10 17h1v1H10Z"/>
+<path fill="#e87936" d="M7 2h1v1H7ZM11 2h3v1H11ZM5 3h1v1H5ZM7 3h1v1H7ZM11 3h3v1H11ZM5 4h2v1H5ZM16 6h1v1H16ZM16 7h2v1H16ZM3 8h1v1H3ZM16 8h2v1H16ZM1 9h1v1H1ZM3 9h1v1H3ZM2 10h1v1H2ZM16 13h2v1H16ZM4 14h1v1H4ZM15 14h2v1H15ZM5 15h1v1H5ZM15 15h1v1H15ZM4 16h1v1H4ZM11 16h1v1H11ZM9 17h1v1H9ZM11 17h1v1H11ZM9 18h2v1H9Z"/>
+<path fill="#66a8e1" d="M18 2h1v1H18ZM17 3h1v1H17ZM16 4h1v1H16ZM16 5h1v1H16ZM15 6h1v1H15ZM14 7h2v1H14ZM7 8h1v1H7ZM9 8h1v1H9ZM14 8h1v1H14ZM7 9h2v1H7ZM13 9h1v1H13ZM6 10h1v1H6ZM12 10h2v1H12ZM7 11h1v1H7ZM12 11h1v1H12ZM5 12h2v1H5ZM12 12h1v1H12ZM2 16h1v1H2ZM1 17h1v1H1ZM3 17h1v1H3ZM2 18h1v1H2Z"/>
+<path fill="#d4dbe0" d="M9 5h1v1H9ZM9 6h1v1H9ZM9 7h1v1H9ZM10 12h1v1H10ZM10 13h2v1H10Z"/>
+<path fill="#f5f6ed" d="M8 6h1v1H8Z"/>
+<path fill="#a7b1bb" d="M10 6h1v1H10ZM8 7h1v1H8ZM10 7h1v1H10ZM9 12h1v1H9ZM11 12h1v1H11ZM4 13h1v1H4ZM9 13h1v1H9ZM5 14h1v1H5ZM10 14h1v1H10ZM3 15h1v1H3Z"/>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<ns0:title xmlns:ns0="http://www.w3.org/2000/svg" id="title3749">OpenSCAD_ExpandPlacements</ns0:title>
+  
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata9489">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <ns2:license rdf:resource="https://www.gnu.org/copyleft/lesser.html" />
+        <dc:title>OpenSCAD_ExpandPlacements</dc:title>
+        <dc:description />
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title />
+          </ns2:Agent>
+        </dc:contributor>
+        <dc:subject>
+          <rdf:Bag />
+        </dc:subject>
+        <dc:relation />
+        <dc:identifier />
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <dc:date>12-01-2021</dc:date>
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[bitacovir]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+      </ns2:Work>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M7 3h9v1H7ZM6 4h1v1H6ZM16 4h1v1H16ZM6 5h1v1H6ZM16 5h1v1H16ZM7 6h1v1H7ZM17 6h1v1H17ZM8 7h7v1H8ZM17 7h1v1H17ZM14 8h1v1H14ZM17 8h1v1H17ZM6 9h9v1H6ZM17 9h1v1H17ZM4 10h2v1H4ZM18 10h1v1H18ZM3 11h1v1H3ZM18 11h1v1H18ZM2 12h1v1H2ZM18 12h1v1H18ZM1 13h1v1H1ZM18 13h1v1H18ZM1 14h1v1H1ZM19 14h1v1H19ZM1 15h1v1H1ZM19 15h1v1H19ZM2 16h17v1H2Z"/>
+<path fill="#478047" d="M7 4h1v1H7ZM7 5h1v1H7ZM15 5h1v1H15ZM8 6h6v1H8ZM16 7h1v1H16ZM15 8h2v1H15ZM15 9h2v1H15ZM15 10h1v1H15ZM8 12h1v1H8ZM13 12h1v1H13ZM16 12h2v1H16ZM8 13h1v1H8ZM16 13h1v1H16ZM2 14h1v1H2ZM16 14h1v1H16ZM3 15h16v1H3Z"/>
+<path fill="#75b759" d="M8 4h7v1H8ZM8 5h7v1H8ZM15 6h1v1H15ZM15 7h1v1H15ZM7 10h3v1H7ZM16 10h1v1H16ZM4 11h13v1H4ZM4 12h4v1H4ZM9 12h4v1H9ZM14 12h2v1H14ZM2 13h6v1H2ZM9 13h4v1H9ZM14 13h2v1H14ZM17 13h1v1H17ZM3 14h13v1H3ZM17 14h1v1H17Z"/>
+<path fill="#279b89" d="M15 4h1v1H15ZM16 6h1v1H16ZM6 10h1v1H6ZM17 10h1v1H17ZM3 12h1v1H3Z"/>
+<path fill="#105754" d="M14 6h1v1H14ZM17 11h1v1H17ZM13 13h1v1H13ZM18 14h1v1H18ZM2 15h1v1H2Z"/>
+<path fill="#a4dd80" d="M10 10h5v1H10Z"/>
+</svg>

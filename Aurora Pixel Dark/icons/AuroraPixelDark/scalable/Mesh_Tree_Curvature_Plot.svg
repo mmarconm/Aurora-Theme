@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<ns0:title xmlns:ns0="http://www.w3.org/2000/svg" id="title3727">Mesh_Tree_Curvature_Plot</ns0:title>
+  
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata3025">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title>Mesh_Tree_Curvature_Plot</dc:title>
+        <ns2:license rdf:resource="https://www.gnu.org/copyleft/lesser.html" />
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/Mod/Mesh/Gui/Resources/icons/Mesh_Tree_Curvature_Plot.svg</dc:identifier>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title>[agryson] Alexander Gryson</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>mesh</rdf:li>
+            <rdf:li>color</rdf:li>
+            <rdf:li>plot</rdf:li>
+            <rdf:li>diamond</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+        <dc:description>Diamond Shaped mesh with color coded faces</dc:description>
+        <dc:date>Fri Dec 20 16:28:14 2013 +0100</dc:date>
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[wmayer]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+      </ns2:Work>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M10 0h1v1H10ZM9 1h1v1H9ZM11 1h1v1H11ZM7 2h2v1H7ZM12 2h1v1H12ZM6 3h1v1H6ZM13 3h1v1H13ZM5 4h1v1H5ZM14 4h1v1H14ZM4 5h1v1H4ZM15 5h1v1H15ZM3 6h1v1H3ZM16 6h1v1H16ZM4 7h1v1H4ZM16 7h1v1H16ZM4 8h1v1H4ZM16 8h1v1H16ZM5 9h1v1H5ZM15 9h1v1H15ZM5 10h1v1H5ZM15 10h1v1H15ZM6 11h1v1H6ZM14 11h1v1H14ZM6 12h1v1H6ZM14 12h1v1H14ZM7 13h1v1H7ZM13 13h1v1H13ZM7 14h1v1H7ZM13 14h1v1H13ZM8 15h1v1H8ZM12 15h1v1H12ZM8 16h1v1H8ZM12 16h1v1H12ZM9 17h1v1H9ZM11 17h1v1H11ZM10 18h1v1H10Z"/>
+<path fill="#279b89" d="M10 1h1v1H10ZM7 3h1v1H7ZM11 3h1v1H11ZM12 4h1v1H12ZM11 5h1v1H11ZM13 5h1v1H13ZM11 6h1v1H11ZM14 6h1v1H14ZM13 7h1v1H13Z"/>
+<path fill="#75b759" d="M9 2h1v1H9ZM9 3h1v1H9ZM6 4h5v1H6ZM5 5h6v1H5ZM6 6h5v1H6ZM9 7h2v1H9Z"/>
+<path fill="#105754" d="M10 2h1v1H10ZM10 3h1v1H10ZM5 6h1v1H5ZM7 7h2v1H7ZM11 7h1v1H11ZM10 8h2v1H10Z"/>
+<path fill="#66a8e1" d="M11 2h1v1H11ZM12 3h1v1H12ZM13 4h1v1H13ZM14 5h1v1H14ZM15 6h1v1H15ZM5 7h2v1H5ZM8 8h2v1H8ZM6 9h1v1H6ZM8 9h2v1H8ZM11 9h1v1H11ZM8 10h3v1H8ZM7 11h1v1H7ZM9 11h2v1H9ZM10 12h1v1H10ZM8 13h1v1H8ZM10 13h1v1H10ZM10 14h1v1H10ZM9 15h2v1H9ZM10 16h1v1H10Z"/>
+<path fill="#a4dd80" d="M8 3h1v1H8Z"/>
+<path fill="#76ecc6" d="M11 4h1v1H11ZM12 5h1v1H12ZM12 6h2v1H12ZM12 7h1v1H12Z"/>
+<path fill="#4279b4" d="M4 6h1v1H4ZM5 8h1v1H5ZM6 10h1v1H6ZM7 12h1v1H7ZM8 14h1v1H8ZM9 16h1v1H9Z"/>
+<path fill="#72808b" d="M14 7h1v1H14ZM11 10h1v1H11ZM11 11h1v1H11ZM10 17h1v1H10Z"/>
+<path fill="#923d1e" d="M15 7h1v1H15ZM12 8h1v1H12ZM15 8h1v1H15ZM14 9h1v1H14ZM14 10h1v1H14ZM13 11h1v1H13ZM13 12h1v1H13ZM12 13h1v1H12ZM12 14h1v1H12ZM11 15h1v1H11ZM11 16h1v1H11Z"/>
+<path fill="#9dd5fa" d="M6 8h2v1H6ZM7 9h1v1H7ZM10 9h1v1H10ZM7 10h1v1H7ZM8 11h1v1H8ZM8 12h2v1H8ZM9 13h1v1H9ZM9 14h1v1H9Z"/>
+<path fill="#e87936" d="M13 8h2v1H13ZM12 10h2v1H12ZM11 12h2v1H11ZM11 13h1v1H11ZM11 14h1v1H11Z"/>
+<path fill="#ffd086" d="M12 9h2v1H12ZM12 11h1v1H12Z"/>
+</svg>

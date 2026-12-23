@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata7">
+  <rdf:RDF>
+   <ns2:Work rdf:about="">
+    <dc:format>image/svg+xml</dc:format>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+    <dc:title />
+   </ns2:Work>
+  </rdf:RDF>
+ </ns0:metadata>
+ 
+<path fill="#101214" d="M9 2h2v1H9ZM7 3h2v1H7ZM11 3h2v1H11ZM6 4h1v1H6ZM13 4h1v1H13ZM4 5h2v1H4ZM14 5h2v1H14ZM3 6h1v1H3ZM16 6h1v1H16ZM3 7h1v1H3ZM16 7h1v1H16ZM3 8h1v1H3ZM16 8h1v1H16ZM3 9h1v1H3ZM16 9h1v1H16ZM3 10h1v1H3ZM16 10h1v1H16ZM3 11h1v1H3ZM16 11h1v1H16ZM3 12h1v1H3ZM16 12h1v1H16ZM3 13h1v1H3ZM16 13h1v1H16ZM4 14h1v1H4ZM15 14h1v1H15ZM5 15h2v1H5ZM13 15h2v1H13ZM7 16h2v1H7ZM11 16h2v1H11ZM9 17h2v1H9Z"/>
+<path fill="#66a8e1" d="M9 3h2v1H9ZM7 4h2v1H7ZM11 4h2v1H11ZM6 5h1v1H6ZM13 5h1v1H13ZM4 6h2v1H4ZM14 6h2v1H14Z"/>
+<path fill="#4279b4" d="M9 4h2v1H9ZM7 5h6v1H7ZM6 6h8v1H6ZM4 7h12v1H4ZM4 8h12v1H4ZM4 9h12v1H4ZM4 10h12v1H4ZM4 11h12v1H4ZM4 12h12v1H4ZM4 13h12v1H4ZM5 14h10v1H5ZM7 15h6v1H7ZM9 16h2v1H9Z"/>
+</svg>

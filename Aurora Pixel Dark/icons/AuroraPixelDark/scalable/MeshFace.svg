@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata4">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title>New Document</dc:title>
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>Jakub Steiner</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:source>http://jimmac.musichall.cz</dc:source>
+        <ns2:license rdf:resource="http://creativecommons.org/licenses/by-sa/2.0/" />
+      </ns2:Work>
+      <ns2:License rdf:about="http://creativecommons.org/licenses/by-sa/2.0/">
+        <ns2:permits rdf:resource="http://web.resource.org/cc/Reproduction" />
+        <ns2:permits rdf:resource="http://web.resource.org/cc/Distribution" />
+        <ns2:requires rdf:resource="http://web.resource.org/cc/Notice" />
+        <ns2:requires rdf:resource="http://web.resource.org/cc/Attribution" />
+        <ns2:permits rdf:resource="http://web.resource.org/cc/DerivativeWorks" />
+        <ns2:requires rdf:resource="http://web.resource.org/cc/ShareAlike" />
+      </ns2:License>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M9 1h2v1H9ZM8 2h1v1H8ZM11 2h1v1H11ZM6 3h3v1H6ZM11 3h3v1H11ZM4 4h2v1H4ZM14 4h2v1H14ZM3 5h1v1H3ZM16 5h1v1H16ZM2 6h1v1H2ZM17 6h1v1H17ZM3 7h1v1H3ZM16 7h1v1H16ZM2 8h3v1H2ZM15 8h3v1H15ZM1 9h1v1H1ZM18 9h1v1H18ZM0 10h1v1H0ZM19 10h1v1H19ZM1 11h2v1H1ZM17 11h2v1H17ZM3 12h6v1H3ZM11 12h6v1H11ZM8 13h1v1H8ZM11 13h1v1H11ZM8 14h1v1H8ZM11 14h1v1H11ZM8 15h1v1H8ZM11 15h1v1H11ZM8 16h1v1H8ZM11 16h1v1H11ZM8 17h1v1H8ZM11 17h1v1H11ZM9 18h2v1H9Z"/>
+<path fill="#f5f6ed" d="M9 2h1v1H9Z"/>
+<path fill="#d4dbe0" d="M10 2h1v1H10ZM9 3h2v1H9ZM9 4h2v1H9ZM9 5h2v1H9ZM9 6h2v1H9ZM9 7h2v1H9ZM9 12h1v1H9ZM9 13h2v1H9ZM9 14h2v1H9ZM9 15h2v1H9ZM9 16h2v1H9ZM9 17h1v1H9Z"/>
+<path fill="#e87936" d="M6 4h3v1H6ZM11 4h3v1H11ZM4 5h1v1H4ZM13 5h1v1H13ZM15 5h1v1H15ZM11 6h1v1H11ZM14 6h2v1H14ZM7 7h2v1H7ZM11 7h2v1H11Z"/>
+<path fill="#ffd086" d="M5 5h4v1H5ZM11 5h2v1H11ZM14 5h1v1H14ZM4 6h5v1H4ZM12 6h2v1H12Z"/>
+<path fill="#923d1e" d="M3 6h1v1H3ZM16 6h1v1H16ZM4 7h3v1H4ZM13 7h3v1H13Z"/>
+<path fill="#105754" d="M5 8h4v1H5ZM11 8h4v1H11ZM2 9h1v1H2ZM17 9h1v1H17ZM1 10h2v1H1ZM18 10h1v1H18ZM3 11h3v1H3ZM14 11h3v1H14Z"/>
+<path fill="#279b89" d="M9 8h2v1H9ZM3 9h1v1H3ZM16 9h1v1H16Z"/>
+<path fill="#9dd5fa" d="M4 9h1v1H4ZM6 9h8v1H6ZM15 9h1v1H15ZM3 10h14v1H3Z"/>
+<path fill="#66a8e1" d="M5 9h1v1H5ZM14 9h1v1H14ZM17 10h1v1H17ZM6 11h8v1H6Z"/>
+<path fill="#a7b1bb" d="M10 12h1v1H10ZM10 17h1v1H10Z"/>
+</svg>

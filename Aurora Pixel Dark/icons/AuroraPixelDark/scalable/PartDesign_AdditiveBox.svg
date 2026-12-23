@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata2865">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[Stefan Tröger]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:title>PartDesign_Additive_Box</dc:title>
+        <dc:date>2015-05-18</dc:date>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/Mod/PartDesign/Gui/Resources/icons/PartDesign_Additive_Box.svg</dc:identifier>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <ns2:license>https://www.gnu.org/copyleft/lesser.html</ns2:license>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title>[agryson] Alexander Gryson</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+      </ns2:Work>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M7 2h10v1H7ZM3 3h4v1H3ZM17 3h1v1H17ZM2 4h1v1H2ZM18 4h1v1H18ZM2 5h1v1H2ZM18 5h1v1H18ZM1 6h1v1H1ZM18 6h1v1H18ZM1 7h1v1H1ZM18 7h1v1H18ZM1 8h1v1H1ZM18 8h1v1H18ZM1 9h1v1H1ZM18 9h1v1H18ZM1 10h1v1H1ZM18 10h1v1H18ZM1 11h1v1H1ZM18 11h1v1H18ZM1 12h1v1H1ZM18 12h1v1H18ZM1 13h1v1H1ZM18 13h1v1H18ZM1 14h1v1H1ZM19 14h1v1H19ZM0 15h1v1H0ZM18 15h1v1H18ZM1 16h1v1H1ZM14 16h4v1H14ZM2 17h7v1H2ZM13 17h1v1H13ZM9 18h2v1H9ZM12 18h1v1H12ZM11 19h1v1H11Z"/>
+<path fill="#279b89" d="M7 3h2v1H7ZM12 3h5v1H12ZM3 4h3v1H3ZM14 4h1v1H14ZM17 4h1v1H17ZM3 5h8v1H3ZM14 5h3v1H14ZM2 6h1v1H2ZM9 6h1v1H9ZM12 6h5v1H12ZM10 7h2v1H10ZM13 7h4v1H13ZM10 8h7v1H10ZM10 9h7v1H10ZM10 10h7v1H10ZM10 11h7v1H10ZM10 12h6v1H10ZM10 13h5v1H10ZM17 13h1v1H17ZM3 14h2v1H3ZM10 14h4v1H10ZM15 14h1v1H15ZM4 15h6v1H4ZM11 15h1v1H11ZM13 15h2v1H13ZM16 15h1v1H16ZM2 16h1v1H2ZM7 16h3v1H7ZM12 16h1v1H12ZM10 17h1v1H10Z"/>
+<path fill="#76ecc6" d="M9 3h3v1H9ZM6 4h8v1H6ZM11 5h1v1H11ZM3 6h6v1H3ZM10 6h2v1H10ZM3 7h7v1H3ZM3 8h7v1H3ZM3 9h7v1H3ZM3 10h7v1H3ZM3 11h7v1H3ZM3 12h7v1H3ZM3 13h7v1H3ZM16 13h1v1H16ZM5 14h5v1H5ZM16 14h2v1H16ZM2 15h2v1H2ZM3 16h1v1H3ZM10 16h2v1H10ZM11 17h1v1H11Z"/>
+<path fill="#105754" d="M15 4h2v1H15ZM12 5h2v1H12ZM17 5h1v1H17ZM17 6h1v1H17ZM2 7h1v1H2ZM12 7h1v1H12ZM17 7h1v1H17ZM2 8h1v1H2ZM17 8h1v1H17ZM2 9h1v1H2ZM17 9h1v1H17ZM2 10h1v1H2ZM17 10h1v1H17ZM2 11h1v1H2ZM17 11h1v1H17ZM2 12h1v1H2ZM16 12h2v1H16ZM2 13h1v1H2ZM15 13h1v1H15ZM2 14h1v1H2ZM14 14h1v1H14ZM18 14h1v1H18ZM1 15h1v1H1ZM10 15h1v1H10ZM12 15h1v1H12ZM15 15h1v1H15ZM17 15h1v1H17ZM4 16h3v1H4ZM13 16h1v1H13ZM9 17h1v1H9ZM12 17h1v1H12ZM11 18h1v1H11Z"/>
+</svg>

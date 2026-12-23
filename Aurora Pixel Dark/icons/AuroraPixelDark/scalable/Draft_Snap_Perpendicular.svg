@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata6610">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+        <ns2:license rdf:resource="" />
+        <dc:date>Mon Mar 12 17:20:03 2012 -0300</dc:date>
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[Yorik van Havre]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/Mod/Draft/Resources/icons/Draft_Snap_Perpendicular.svg</dc:identifier>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title>[agryson] Alexander Gryson</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+        <dc:description>Perpendicular symbol</dc:description>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>perpendicular</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </ns2:Work>
+    </rdf:RDF>
+  </ns0:metadata>
+
+<path fill="#101214" d="M8 3h4v1H8ZM7 4h1v1H7ZM12 4h1v1H12ZM7 5h1v1H7ZM12 5h1v1H12ZM7 6h1v1H7ZM12 6h1v1H12ZM7 7h1v1H7ZM12 7h1v1H12ZM7 8h1v1H7ZM12 8h1v1H12ZM7 9h1v1H7ZM12 9h1v1H12ZM7 10h1v1H7ZM12 10h1v1H12ZM1 11h7v1H1ZM12 11h7v1H12ZM0 12h1v1H0ZM19 12h1v1H19ZM0 13h1v1H0ZM19 13h1v1H19ZM0 14h1v1H0ZM19 14h1v1H19ZM0 15h1v1H0ZM19 15h1v1H19ZM1 16h18v1H1Z"/>
+<path fill="#9dd5fa" d="M8 4h1v1H8ZM10 4h1v1H10ZM8 5h3v1H8ZM8 6h3v1H8ZM8 7h3v1H8ZM8 8h3v1H8ZM8 9h3v1H8ZM8 10h3v1H8ZM9 11h2v1H9ZM3 12h8v1H3ZM12 12h5v1H12ZM2 13h7v1H2ZM2 14h3v1H2Z"/>
+<path fill="#e0f5ff" d="M9 4h1v1H9Z"/>
+<path fill="#279b89" d="M11 4h1v1H11ZM11 11h1v1H11ZM1 12h2v1H1ZM17 12h2v1H17Z"/>
+<path fill="#66a8e1" d="M11 5h1v1H11ZM11 6h1v1H11ZM11 7h1v1H11ZM11 8h1v1H11ZM11 9h1v1H11ZM11 10h1v1H11ZM8 11h1v1H8ZM11 12h1v1H11ZM9 13h9v1H9ZM5 14h13v1H5ZM2 15h16v1H2Z"/>
+<path fill="#105754" d="M1 13h1v1H1ZM18 13h1v1H18ZM1 14h1v1H1ZM18 14h1v1H18ZM1 15h1v1H1ZM18 15h1v1H18Z"/>
+</svg>

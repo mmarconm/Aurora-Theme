@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata2821">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+        <dc:title>CAM_FacePocket</dc:title>
+        <dc:date>2016-01-19</dc:date>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/Mod/CAM/Gui/Resources/icons/CAM_</dc:identifier>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <ns2:license>https://www.gnu.org/copyleft/lesser.html</ns2:license>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title>[agryson] Alexander Gryson</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+      </ns2:Work>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M11 0h5v1H11ZM2 1h9v1H2ZM16 1h2v1H16ZM1 2h1v1H1ZM18 2h1v1H18ZM0 3h1v1H0ZM19 3h1v1H19ZM0 4h1v1H0ZM19 4h1v1H19ZM0 5h1v1H0ZM19 5h1v1H19ZM0 6h1v1H0ZM7 6h1v1H7ZM19 6h1v1H19ZM0 7h1v1H0ZM19 7h1v1H19ZM0 8h1v1H0ZM16 8h3v1H16ZM0 9h1v1H0ZM9 9h1v1H9ZM16 9h1v1H16ZM0 10h1v1H0ZM4 10h1v1H4ZM8 10h1v1H8ZM16 10h3v1H16ZM0 11h1v1H0ZM3 11h1v1H3ZM7 11h1v1H7ZM16 11h1v1H16ZM19 11h1v1H19ZM1 12h2v1H1ZM7 12h2v1H7ZM19 12h1v1H19ZM2 13h1v1H2ZM19 13h1v1H19ZM1 14h2v1H1ZM19 14h1v1H19ZM0 15h1v1H0ZM6 15h3v1H6ZM19 15h1v1H19ZM0 16h1v1H0ZM19 16h1v1H19ZM0 17h1v1H0ZM19 17h1v1H19ZM1 18h1v1H1ZM18 18h1v1H18ZM2 19h16v1H2Z"/>
+<path fill="#d4dbe0" d="M11 1h5v1H11ZM15 2h1v1H15ZM14 3h1v1H14ZM14 4h1v1H14ZM14 6h1v1H14ZM14 7h2v1H14ZM12 8h1v1H12ZM14 9h1v1H14ZM12 10h1v1H12ZM14 10h2v1H14ZM12 11h1v1H12ZM14 11h2v1H14ZM14 12h1v1H14Z"/>
+<path fill="#66a8e1" d="M2 2h8v1H2ZM16 2h2v1H16ZM10 3h1v1H10ZM15 3h1v1H15ZM1 4h1v1H1ZM10 4h1v1H10ZM18 4h1v1H18ZM1 5h1v1H1ZM8 5h3v1H8ZM18 5h1v1H18ZM1 6h1v1H1ZM10 6h1v1H10ZM18 6h1v1H18ZM1 7h1v1H1ZM13 7h1v1H13ZM17 7h1v1H17ZM1 8h1v1H1ZM5 8h1v1H5ZM1 9h1v1H1ZM4 9h1v1H4ZM10 9h1v1H10ZM15 9h1v1H15ZM1 10h1v1H1ZM3 10h1v1H3ZM13 10h1v1H13ZM11 11h1v1H11ZM17 11h2v1H17ZM16 12h2v1H16ZM16 13h1v1H16ZM18 13h1v1H18ZM15 14h2v1H15ZM18 14h1v1H18ZM1 15h1v1H1ZM3 15h2v1H3ZM14 15h3v1H14ZM18 15h1v1H18ZM1 16h1v1H1ZM9 16h2v1H9ZM13 16h4v1H13ZM17 17h1v1H17ZM3 18h1v1H3ZM12 18h1v1H12Z"/>
+<path fill="#9dd5fa" d="M10 2h1v1H10ZM1 3h9v1H1ZM16 3h3v1H16ZM2 4h8v1H2ZM16 4h2v1H16ZM2 5h6v1H2ZM16 5h2v1H16ZM2 6h5v1H2ZM16 6h2v1H16ZM2 7h4v1H2ZM2 8h3v1H2ZM2 9h2v1H2ZM2 10h1v1H2ZM17 13h1v1H17ZM17 14h1v1H17ZM2 15h1v1H2ZM17 15h1v1H17ZM2 16h4v1H2ZM7 16h2v1H7ZM17 16h1v1H17ZM2 17h15v1H2Z"/>
+<path fill="#f5f6ed" d="M11 2h4v1H11ZM11 3h3v1H11ZM11 4h1v1H11ZM15 4h1v1H15ZM12 5h4v1H12ZM11 6h3v1H11ZM11 7h1v1H11ZM13 8h3v1H13ZM11 9h3v1H11ZM11 10h1v1H11ZM13 11h1v1H13ZM12 12h2v1H12Z"/>
+<path fill="#a7b1bb" d="M12 4h2v1H12ZM11 5h1v1H11ZM12 7h1v1H12ZM11 8h1v1H11ZM11 12h1v1H11ZM15 12h1v1H15ZM13 13h1v1H13Z"/>
+<path fill="#478047" d="M8 6h1v1H8ZM6 11h1v1H6ZM5 12h1v1H5ZM11 13h1v1H11ZM5 14h3v1H5Z"/>
+<path fill="#105754" d="M9 6h1v1H9ZM6 8h1v1H6ZM5 9h1v1H5ZM8 9h1v1H8ZM7 10h1v1H7ZM6 12h1v1H6ZM9 12h2v1H9ZM3 14h2v1H3ZM13 14h1v1H13ZM9 15h4v1H9Z"/>
+<path fill="#4279b4" d="M15 6h1v1H15ZM6 7h1v1H6ZM16 7h1v1H16ZM18 7h1v1H18ZM1 11h2v1H1ZM18 12h1v1H18ZM14 13h2v1H14ZM14 14h1v1H14ZM5 15h1v1H5ZM13 15h1v1H13ZM11 16h2v1H11ZM18 16h1v1H18ZM1 17h1v1H1ZM18 17h1v1H18ZM2 18h1v1H2ZM4 18h8v1H4ZM13 18h5v1H13Z"/>
+<path fill="#279b89" d="M7 7h1v1H7ZM10 7h1v1H10ZM10 8h1v1H10ZM10 10h1v1H10ZM8 11h1v1H8ZM10 11h1v1H10ZM12 13h1v1H12Z"/>
+<path fill="#75b759" d="M8 7h2v1H8ZM7 8h3v1H7ZM6 9h2v1H6ZM5 10h2v1H5ZM9 10h1v1H9ZM5 11h1v1H5ZM9 11h1v1H9ZM4 12h1v1H4ZM3 13h8v1H3ZM8 14h5v1H8Z"/>
+<path fill="#a4dd80" d="M4 11h1v1H4ZM3 12h1v1H3Z"/>
+<path fill="#e0f5ff" d="M6 16h1v1H6Z"/>
+</svg>

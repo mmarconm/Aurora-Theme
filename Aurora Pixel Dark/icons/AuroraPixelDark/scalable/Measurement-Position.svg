@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata2874">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[maxwxyz]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/</dc:identifier>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <dc:date>2024</dc:date>
+      </ns2:Work>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M9 1h2v1H9ZM8 2h1v1H8ZM11 2h1v1H11ZM7 3h2v1H7ZM11 3h2v1H11ZM5 4h2v1H5ZM13 4h2v1H13ZM4 5h1v1H4ZM15 5h1v1H15ZM4 6h1v1H4ZM7 6h2v1H7ZM11 6h2v1H11ZM15 6h1v1H15ZM3 7h1v1H3ZM6 7h1v1H6ZM8 7h1v1H8ZM11 7h1v1H11ZM13 7h1v1H13ZM16 7h1v1H16ZM2 8h2v1H2ZM6 8h3v1H6ZM11 8h3v1H11ZM16 8h2v1H16ZM1 9h1v1H1ZM18 9h1v1H18ZM1 10h1v1H1ZM18 10h1v1H18ZM2 11h2v1H2ZM6 11h3v1H6ZM11 11h3v1H11ZM16 11h2v1H16ZM3 12h1v1H3ZM6 12h1v1H6ZM8 12h1v1H8ZM11 12h1v1H11ZM13 12h1v1H13ZM16 12h1v1H16ZM4 13h1v1H4ZM7 13h2v1H7ZM11 13h2v1H11ZM15 13h1v1H15ZM4 14h1v1H4ZM15 14h1v1H15ZM5 15h2v1H5ZM13 15h2v1H13ZM7 16h2v1H7ZM11 16h2v1H11ZM8 17h1v1H8ZM11 17h1v1H11ZM9 18h2v1H9Z"/>
+<path fill="#66a8e1" d="M9 2h2v1H9ZM5 5h1v1H5ZM14 5h1v1H14ZM4 7h1v1H4ZM15 7h1v1H15Z"/>
+<path fill="#4279b4" d="M9 3h2v1H9ZM7 4h6v1H7ZM6 5h8v1H6ZM5 6h2v1H5ZM9 6h2v1H9ZM13 6h2v1H13ZM5 7h1v1H5ZM9 7h2v1H9ZM14 7h1v1H14ZM4 8h2v1H4ZM9 8h2v1H9ZM14 8h2v1H14ZM2 9h16v1H2ZM2 10h16v1H2ZM4 11h2v1H4ZM9 11h2v1H9ZM14 11h2v1H14ZM4 12h2v1H4ZM9 12h2v1H9ZM14 12h2v1H14ZM5 13h2v1H5ZM9 13h2v1H9ZM13 13h2v1H13ZM5 14h10v1H5ZM7 15h6v1H7ZM9 16h2v1H9ZM9 17h2v1H9Z"/>
+</svg>

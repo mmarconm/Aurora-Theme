@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<ns0:title xmlns:ns0="http://www.w3.org/2000/svg" id="title930">FEM_ConstraintInitialFlowVelocity</ns0:title>
+  
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata3057">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title>FEM_ConstraintInitialFlowVelocity</dc:title>
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[bitacovir]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:title>PartDesign_MoveTip</dc:title>
+        <dc:date>12-02-2021</dc:date>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier />
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <ns2:license>https://www.gnu.org/copyleft/lesser.html</ns2:license>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title />
+          </ns2:Agent>
+        </dc:contributor>
+        <dc:subject>
+          <rdf:Bag />
+        </dc:subject>
+      </ns2:Work>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M4 0h1v1H4ZM2 1h2v1H2ZM5 1h3v1H5ZM11 1h2v1H11ZM1 2h1v1H1ZM8 2h3v1H8ZM13 2h1v1H13ZM1 3h1v1H1ZM13 3h1v1H13ZM1 4h1v1H1ZM4 4h2v1H4ZM13 4h1v1H13ZM2 5h6v1H2ZM12 5h1v1H12ZM1 6h1v1H1ZM8 6h5v1H8ZM1 7h1v1H1ZM13 7h1v1H13ZM15 7h1v1H15ZM1 8h1v1H1ZM4 8h1v1H4ZM13 8h2v1H13ZM16 8h1v1H16ZM2 9h6v1H2ZM12 9h2v1H12ZM17 9h1v1H17ZM2 10h1v1H2ZM7 10h7v1H7ZM17 10h1v1H17ZM1 11h1v1H1ZM13 11h4v1H13ZM1 12h1v1H1ZM13 12h1v1H13ZM17 12h1v1H17ZM2 13h5v1H2ZM12 13h2v1H12ZM17 13h1v1H17ZM7 14h5v1H7ZM14 14h1v1H14ZM17 14h1v1H17ZM13 15h2v1H13ZM17 15h1v1H17ZM12 16h1v1H12ZM18 16h1v1H18ZM12 17h1v1H12ZM19 17h1v1H19ZM12 18h1v1H12ZM18 18h1v1H18ZM13 19h5v1H13Z"/>
+<path fill="#66a8e1" d="M4 1h1v1H4ZM11 2h1v1H11ZM2 4h2v1H2ZM12 4h1v1H12ZM9 5h2v1H9ZM2 6h1v1H2ZM7 6h1v1H7ZM10 7h1v1H10ZM3 8h1v1H3ZM6 8h1v1H6ZM12 8h1v1H12ZM15 8h1v1H15ZM8 9h2v1H8ZM11 9h1v1H11ZM14 9h1v1H14ZM16 9h1v1H16ZM14 10h1v1H14ZM16 10h1v1H16ZM9 11h2v1H9ZM12 11h1v1H12ZM3 12h1v1H3ZM5 12h1v1H5ZM12 12h1v1H12ZM14 12h1v1H14ZM8 13h1v1H8ZM11 13h1v1H11ZM14 13h1v1H14ZM16 13h1v1H16ZM16 14h1v1H16ZM16 15h1v1H16ZM13 16h2v1H13ZM16 16h2v1H16ZM13 17h1v1H13Z"/>
+<path fill="#9dd5fa" d="M2 2h1v1H2ZM4 2h2v1H4ZM7 2h1v1H7ZM12 2h1v1H12ZM2 3h6v1H2ZM10 3h3v1H10ZM7 4h5v1H7ZM4 6h1v1H4ZM6 6h1v1H6ZM2 7h6v1H2ZM9 7h1v1H9ZM12 7h1v1H12ZM2 8h1v1H2ZM7 8h5v1H7ZM10 9h1v1H10ZM15 9h1v1H15ZM3 10h1v1H3ZM5 10h2v1H5ZM15 10h1v1H15ZM2 11h5v1H2ZM8 11h1v1H8ZM11 11h1v1H11ZM2 12h1v1H2ZM6 12h6v1H6ZM15 12h2v1H15ZM9 13h2v1H9ZM15 13h1v1H15ZM15 14h1v1H15ZM15 15h1v1H15ZM15 16h1v1H15ZM14 17h4v1H14Z"/>
+<path fill="#e0f5ff" d="M3 2h1v1H3ZM6 2h1v1H6ZM8 3h2v1H8ZM3 6h1v1H3ZM5 6h1v1H5ZM8 7h1v1H8ZM11 7h1v1H11ZM4 10h1v1H4ZM7 11h1v1H7Z"/>
+<path fill="#4279b4" d="M6 4h1v1H6ZM8 5h1v1H8ZM11 5h1v1H11ZM5 8h1v1H5ZM4 12h1v1H4ZM7 13h1v1H7ZM18 17h1v1H18ZM13 18h5v1H13Z"/>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<ns0:title xmlns:ns0="http://www.w3.org/2000/svg" id="title872">Draft_Fillet</ns0:title>
+  
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata2874">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title>Draft_Fillet</dc:title>
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[vocx]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:title>Sketcher_CreateFillet</dc:title>
+        <dc:date>2019-08-21 01:17:00 CDT</dc:date>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/Mod/Sketcher/Gui/Resources/icons/Draft_Fillet</dc:identifier>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <ns2:license>https://www.gnu.org/copyleft/lesser.html</ns2:license>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title>[agryson] Alexander Gryson, [wmayer]</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+        <dc:description>A circular arc passing through two vertices. Extending from the vertices two dashed intersect each other at a right angle.</dc:description>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>arc</rdf:li>
+            <rdf:li>vertices</rdf:li>
+            <rdf:li>fillet</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </ns2:Work>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M3 0h2v1H3ZM2 1h1v1H2ZM5 1h1v1H5ZM2 2h1v1H2ZM6 2h1v1H6ZM2 3h1v1H2ZM6 3h1v1H6ZM2 4h1v1H2ZM6 4h1v1H6ZM2 5h1v1H2ZM6 5h1v1H6ZM1 6h1v1H1ZM7 6h1v1H7ZM0 7h1v1H0ZM7 7h1v1H7ZM1 8h1v1H1ZM7 8h1v1H7ZM1 9h1v1H1ZM7 9h1v1H7ZM2 10h1v1H2ZM7 10h1v1H7ZM3 11h2v1H3ZM8 11h2v1H8ZM11 11h3v1H11ZM2 12h1v1H2ZM5 12h1v1H5ZM10 12h1v1H10ZM14 12h1v1H14ZM2 13h1v1H2ZM5 13h2v1H5ZM15 13h3v1H15ZM1 14h2v1H1ZM5 14h3v1H5ZM18 14h1v1H18ZM0 15h1v1H0ZM8 15h1v1H8ZM19 15h1v1H19ZM0 16h1v1H0ZM8 16h1v1H8ZM19 16h1v1H19ZM1 17h2v1H1ZM5 17h3v1H5ZM9 17h2v1H9ZM14 17h5v1H14ZM2 18h1v1H2ZM5 18h1v1H5ZM11 18h3v1H11ZM3 19h2v1H3Z"/>
+<path fill="#d4dbe0" d="M3 1h2v1H3ZM3 2h1v1H3ZM5 2h1v1H5ZM3 3h1v1H3ZM3 4h1v1H3ZM5 10h1v1H5ZM5 11h1v1H5ZM3 12h2v1H3ZM4 13h1v1H4ZM13 13h1v1H13ZM8 14h1v1H8ZM17 14h1v1H17ZM6 15h1v1H6ZM3 16h2v1H3ZM3 17h2v1H3Z"/>
+<path fill="#f5f6ed" d="M4 2h1v1H4ZM4 3h1v1H4ZM4 4h1v1H4ZM6 10h1v1H6ZM6 11h2v1H6ZM7 12h2v1H7ZM8 13h2v1H8ZM15 14h2v1H15ZM15 15h3v1H15Z"/>
+<path fill="#a7b1bb" d="M5 3h1v1H5ZM5 4h1v1H5ZM4 5h1v1H4ZM6 7h1v1H6ZM2 8h1v1H2ZM6 8h1v1H6ZM5 9h1v1H5ZM6 12h1v1H6ZM3 13h1v1H3ZM7 13h1v1H7ZM3 14h2v1H3ZM14 14h1v1H14ZM1 15h5v1H1ZM7 15h1v1H7ZM14 15h1v1H14ZM18 15h1v1H18ZM1 16h2v1H1ZM5 16h3v1H5ZM9 16h1v1H9ZM15 16h4v1H15ZM3 18h2v1H3Z"/>
+<path fill="#e87936" d="M3 5h1v1H3ZM5 5h1v1H5ZM2 9h1v1H2ZM6 9h1v1H6ZM3 10h2v1H3ZM13 12h1v1H13ZM9 15h1v1H9ZM10 16h1v1H10ZM14 16h1v1H14ZM11 17h2v1H11Z"/>
+<path fill="#a4dd80" d="M2 6h1v1H2Z"/>
+<path fill="#76ecc6" d="M3 6h3v1H3ZM2 7h4v1H2ZM5 8h1v1H5ZM3 9h2v1H3ZM11 13h2v1H11ZM10 14h4v1H10ZM10 15h1v1H10ZM13 15h1v1H13ZM11 16h1v1H11ZM13 16h1v1H13Z"/>
+<path fill="#ffd086" d="M6 6h1v1H6ZM11 12h2v1H11ZM10 13h1v1H10ZM14 13h1v1H14ZM9 14h1v1H9Z"/>
+<path fill="#923d1e" d="M1 7h1v1H1ZM13 17h1v1H13Z"/>
+<path fill="#279b89" d="M3 8h2v1H3ZM11 15h2v1H11ZM12 16h1v1H12Z"/>
+<path fill="#9dd5fa" d="M9 12h1v1H9Z"/>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata4">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>Martin Ruskov</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:source>http://commons.wikimedia.org/wiki/Tango_icon</dc:source>
+        <ns2:license rdf:resource="http://creativecommons.org/licenses/by-sa/2.0/" />
+      </ns2:Work>
+      <ns2:License rdf:about="http://creativecommons.org/licenses/by-sa/2.0/">
+        <ns2:permits rdf:resource="http://web.resource.org/cc/Reproduction" />
+        <ns2:permits rdf:resource="http://web.resource.org/cc/Distribution" />
+        <ns2:requires rdf:resource="http://web.resource.org/cc/Notice" />
+        <ns2:requires rdf:resource="http://web.resource.org/cc/Attribution" />
+        <ns2:permits rdf:resource="http://web.resource.org/cc/DerivativeWorks" />
+        <ns2:requires rdf:resource="http://web.resource.org/cc/ShareAlike" />
+      </ns2:License>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M6 0h3v1H6ZM4 1h2v1H4ZM9 1h2v1H9ZM3 2h1v1H3ZM11 2h1v1H11ZM2 3h1v1H2ZM12 3h1v1H12ZM1 4h1v1H1ZM13 4h1v1H13ZM1 5h1v1H1ZM14 5h1v1H14ZM0 6h1v1H0ZM14 6h1v1H14ZM0 7h1v1H0ZM14 7h1v1H14ZM0 8h1v1H0ZM14 8h1v1H14ZM1 9h1v1H1ZM14 9h1v1H14ZM1 10h1v1H1ZM13 10h1v1H13ZM2 11h1v1H2ZM14 11h1v1H14ZM3 12h1v1H3ZM15 12h1v1H15ZM4 13h1v1H4ZM10 13h1v1H10ZM16 13h1v1H16ZM5 14h5v1H5ZM11 14h1v1H11ZM17 14h1v1H17ZM12 15h1v1H12ZM18 15h1v1H18ZM13 16h1v1H13ZM18 16h1v1H18ZM14 17h1v1H14ZM17 17h1v1H17ZM15 18h2v1H15Z"/>
+<path fill="#279b89" d="M6 1h3v1H6ZM4 2h1v1H4ZM10 2h1v1H10ZM3 3h1v1H3ZM2 4h1v1H2ZM4 4h1v1H4ZM13 5h1v1H13ZM1 6h1v1H1ZM11 6h1v1H11ZM11 9h1v1H11ZM13 11h1v1H13ZM14 12h1v1H14ZM15 13h1v1H15ZM16 14h1v1H16Z"/>
+<path fill="#9dd5fa" d="M5 2h1v1H5ZM7 2h3v1H7ZM5 3h4v1H5ZM5 4h2v1H5ZM8 4h2v1H8ZM11 4h1v1H11ZM3 5h1v1H3ZM11 5h1v1H11ZM3 6h1v1H3ZM2 7h1v1H2ZM11 7h1v1H11ZM2 8h2v1H2ZM11 8h1v1H11ZM11 10h1v1H11ZM12 12h2v1H12ZM12 13h3v1H12ZM13 14h3v1H13ZM14 15h3v1H14ZM15 16h2v1H15Z"/>
+<path fill="#66a8e1" d="M6 2h1v1H6ZM4 3h1v1H4ZM9 3h3v1H9ZM3 4h1v1H3ZM10 4h1v1H10ZM12 4h1v1H12ZM2 5h1v1H2ZM12 5h1v1H12ZM2 6h1v1H2ZM12 6h1v1H12ZM3 7h1v1H3ZM12 7h2v1H12ZM12 8h2v1H12ZM2 9h2v1H2ZM12 9h1v1H12ZM3 10h1v1H3ZM12 10h1v1H12ZM4 11h9v1H4ZM5 12h7v1H5ZM7 13h2v1H7ZM17 16h1v1H17ZM16 17h1v1H16Z"/>
+<path fill="#76ecc6" d="M7 4h1v1H7Z"/>
+<path fill="#e0f5ff" d="M4 5h3v1H4ZM8 5h2v1H8ZM4 6h6v1H4ZM5 7h3v1H5ZM9 7h1v1H9ZM4 8h2v1H4ZM4 9h2v1H4ZM5 10h1v1H5ZM7 10h2v1H7ZM10 10h1v1H10Z"/>
+<path fill="#f5f6ed" d="M7 5h1v1H7ZM10 5h1v1H10ZM10 6h1v1H10ZM8 7h1v1H8ZM10 7h1v1H10ZM6 8h5v1H6ZM6 9h5v1H6Z"/>
+<path fill="#105754" d="M13 6h1v1H13ZM1 7h1v1H1ZM1 8h1v1H1ZM13 9h1v1H13ZM2 10h1v1H2ZM5 13h2v1H5ZM9 13h1v1H9ZM11 13h1v1H11ZM12 14h1v1H12ZM13 15h1v1H13ZM17 15h1v1H17ZM14 16h1v1H14ZM15 17h1v1H15Z"/>
+<path fill="#d4dbe0" d="M4 7h1v1H4ZM4 10h1v1H4ZM6 10h1v1H6ZM9 10h1v1H9Z"/>
+<path fill="#4279b4" d="M3 11h1v1H3ZM4 12h1v1H4Z"/>
+</svg>

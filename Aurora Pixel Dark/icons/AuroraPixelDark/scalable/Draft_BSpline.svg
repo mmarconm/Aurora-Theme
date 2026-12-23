@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata3756">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+        <ns2:license rdf:resource="" />
+        <dc:date>Mon Oct 10 13:44:52 2011 +0000</dc:date>
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[wmayer]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/Mod/Draft/Resources/icons/Draft_BSpline.svg</dc:identifier>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title>[agryson] Alexander Gryson</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>dot</rdf:li>
+            <rdf:li>point</rdf:li>
+            <rdf:li>curve</rdf:li>
+            <rdf:li>line</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+        <dc:description>A curved line in the shape of an upside-down U passing through three points</dc:description>
+      </ns2:Work>
+    </rdf:RDF>
+  </ns0:metadata>
+
+<path fill="#101214" d="M8 1h4v1H8ZM7 2h1v1H7ZM12 2h1v1H12ZM6 3h1v1H6ZM13 3h1v1H13ZM6 4h1v1H6ZM13 4h1v1H13ZM5 5h1v1H5ZM14 5h1v1H14ZM4 6h1v1H4ZM15 6h1v1H15ZM3 7h1v1H3ZM8 7h1v1H8ZM15 7h1v1H15ZM3 8h1v1H3ZM7 8h1v1H7ZM9 8h4v1H9ZM16 8h1v1H16ZM2 9h1v1H2ZM6 9h1v1H6ZM12 9h1v1H12ZM16 9h1v1H16ZM2 10h1v1H2ZM6 10h1v1H6ZM12 10h1v1H12ZM16 10h1v1H16ZM1 11h1v1H1ZM7 11h1v1H7ZM13 11h1v1H13ZM16 11h1v1H16ZM1 12h1v1H1ZM7 12h1v1H7ZM12 12h1v1H12ZM17 12h1v1H17ZM1 13h1v1H1ZM7 13h1v1H7ZM11 13h1v1H11ZM18 13h1v1H18ZM1 14h1v1H1ZM7 14h1v1H7ZM11 14h1v1H11ZM18 14h1v1H18ZM2 15h2v1H2ZM5 15h2v1H5ZM11 15h1v1H11ZM18 15h1v1H18ZM4 16h1v1H4ZM12 16h1v1H12ZM17 16h1v1H17ZM13 17h4v1H13Z"/>
+<path fill="#66a8e1" d="M8 2h4v1H8ZM7 3h1v1H7ZM12 3h1v1H12ZM7 5h1v1H7ZM12 5h1v1H12ZM14 6h1v1H14ZM15 8h1v1H15ZM3 9h1v1H3ZM3 10h1v1H3ZM6 11h1v1H6ZM13 12h1v1H13ZM12 13h1v1H12ZM17 13h1v1H17ZM17 14h1v1H17Z"/>
+<path fill="#76ecc6" d="M8 3h4v1H8ZM8 4h4v1H8ZM8 5h1v1H8ZM11 5h1v1H11ZM9 6h2v1H9ZM4 10h1v1H4ZM2 11h4v1H2ZM2 12h4v1H2ZM14 12h2v1H14ZM2 13h1v1H2ZM5 13h1v1H5ZM13 13h4v1H13ZM3 14h1v1H3ZM13 14h2v1H13ZM16 14h1v1H16ZM13 15h1v1H13ZM16 15h1v1H16ZM14 16h2v1H14Z"/>
+<path fill="#4279b4" d="M7 4h1v1H7ZM12 4h1v1H12ZM7 7h1v1H7ZM9 7h3v1H9ZM6 8h1v1H6ZM5 10h1v1H5ZM13 10h1v1H13ZM2 14h1v1H2ZM6 14h1v1H6ZM12 14h1v1H12ZM4 15h1v1H4ZM12 15h1v1H12ZM17 15h1v1H17ZM13 16h1v1H13ZM16 16h1v1H16Z"/>
+<path fill="#d4dbe0" d="M6 5h1v1H6ZM5 6h1v1H5ZM4 7h1v1H4ZM6 7h1v1H6ZM14 7h1v1H14ZM4 8h1v1H4ZM13 8h1v1H13ZM15 10h1v1H15ZM14 11h2v1H14Z"/>
+<path fill="#279b89" d="M9 5h2v1H9ZM8 6h1v1H8ZM11 6h1v1H11ZM6 12h1v1H6ZM16 12h1v1H16ZM3 13h2v1H3ZM6 13h1v1H6ZM4 14h2v1H4ZM15 14h1v1H15ZM14 15h2v1H14Z"/>
+<path fill="#9dd5fa" d="M13 5h1v1H13ZM7 6h1v1H7ZM12 6h1v1H12Z"/>
+<path fill="#f5f6ed" d="M6 6h1v1H6ZM13 6h1v1H13ZM5 7h1v1H5ZM13 7h1v1H13ZM5 8h1v1H5ZM14 8h1v1H14ZM4 9h1v1H4ZM14 10h1v1H14Z"/>
+<path fill="#a7b1bb" d="M12 7h1v1H12ZM5 9h1v1H5ZM13 9h1v1H13ZM15 9h1v1H15Z"/>
+<path fill="#e0f5ff" d="M14 9h1v1H14Z"/>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata2865">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[Yorik van Havre]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:title>Arch_Stairs_Tree</dc:title>
+        <dc:date>2013-07-25</dc:date>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/Mod/Arch/Resources/icons/Arch_Stairs_Tree.svg</dc:identifier>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <ns2:license>https://www.gnu.org/copyleft/lesser.html</ns2:license>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title>[agryson] Alexander Gryson</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+      </ns2:Work>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M11 5h1v1H11ZM9 6h2v1H9ZM12 6h6v1H12ZM8 7h1v1H8ZM18 7h1v1H18ZM6 8h2v1H6ZM18 8h1v1H18ZM5 9h1v1H5ZM16 9h2v1H16ZM4 10h1v1H4ZM15 10h1v1H15ZM2 11h2v1H2ZM13 11h2v1H13ZM1 12h1v1H1ZM12 12h1v1H12ZM2 13h1v1H2ZM11 13h1v1H11ZM3 14h8v1H3Z"/>
+<path fill="#d4dbe0" d="M11 6h1v1H11ZM9 7h3v1H9ZM15 7h1v1H15ZM10 8h3v1H10ZM14 8h3v1H14ZM6 9h1v1H6ZM14 9h1v1H14ZM5 10h2v1H5ZM13 10h1v1H13ZM4 11h2v1H4ZM12 11h1v1H12ZM3 12h4v1H3ZM8 12h2v1H8ZM11 12h1v1H11ZM6 13h3v1H6Z"/>
+<path fill="#f5f6ed" d="M12 7h3v1H12ZM8 8h2v1H8ZM7 9h7v1H7ZM7 10h6v1H7ZM6 11h6v1H6ZM10 12h1v1H10Z"/>
+<path fill="#a7b1bb" d="M16 7h1v1H16ZM13 8h1v1H13ZM17 8h1v1H17ZM15 9h1v1H15ZM14 10h1v1H14ZM2 12h1v1H2ZM7 12h1v1H7ZM3 13h3v1H3ZM9 13h2v1H9Z"/>
+<path fill="#66a8e1" d="M17 7h1v1H17Z"/>
+</svg>

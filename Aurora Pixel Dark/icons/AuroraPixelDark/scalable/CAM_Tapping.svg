@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<ns0:title xmlns:ns0="http://www.w3.org/2000/svg" id="title4225">CAM_Tapping.svg</ns0:title>
+  
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata2821">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title>CAM_Tapping.svg</dc:title>
+        <dc:title>Path_Drilling</dc:title>
+        <dc:date>2015-07-04</dc:date>
+        <dc:relation>http://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/Mod/Path/Gui/Resources/icons/CAM_Tapping.svg</dc:identifier>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <ns2:license>https://www.gnu.org/copyleft/lesser.html</ns2:license>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title>[agryson] Alexander Gryson
+</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[luvtofish] Dan Henderson</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+      </ns2:Work>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M5 0h6v1H5ZM4 1h1v1H4ZM11 1h1v1H11ZM3 2h1v1H3ZM11 2h1v1H11ZM4 3h1v1H4ZM10 3h1v1H10ZM4 4h1v1H4ZM11 4h1v1H11ZM4 5h1v1H4ZM11 5h1v1H11ZM4 6h1v1H4ZM11 6h1v1H11ZM2 7h3v1H2ZM11 7h7v1H11ZM1 8h1v1H1ZM4 8h1v1H4ZM10 8h1v1H10ZM18 8h1v1H18ZM0 9h1v1H0ZM19 9h1v1H19ZM0 10h1v1H0ZM10 10h1v1H10ZM19 10h1v1H19ZM0 11h1v1H0ZM19 11h1v1H19ZM0 12h1v1H0ZM10 12h1v1H10ZM19 12h1v1H19ZM0 13h1v1H0ZM10 13h1v1H10ZM19 13h1v1H19ZM0 14h1v1H0ZM5 14h1v1H5ZM9 14h2v1H9ZM19 14h1v1H19ZM0 15h1v1H0ZM9 15h1v1H9ZM19 15h1v1H19ZM0 16h1v1H0ZM19 16h1v1H19ZM0 17h1v1H0ZM19 17h1v1H19ZM1 18h1v1H1ZM18 18h1v1H18ZM2 19h16v1H2Z"/>
+<path fill="#66a8e1" d="M5 1h5v1H5ZM5 6h1v1H5ZM10 7h1v1H10ZM1 9h4v1H1ZM11 9h1v1H11ZM2 10h2v1H2ZM9 10h1v1H9ZM11 10h1v1H11ZM18 10h1v1H18ZM2 11h2v1H2ZM10 11h2v1H10ZM18 11h1v1H18ZM2 12h2v1H2ZM5 12h1v1H5ZM11 12h1v1H11ZM18 12h1v1H18ZM2 13h2v1H2ZM11 13h1v1H11ZM17 13h1v1H17ZM2 14h2v1H2ZM11 14h1v1H11ZM17 14h1v1H17ZM2 15h4v1H2ZM10 15h6v1H10ZM17 15h1v1H17ZM2 16h4v1H2ZM10 16h8v1H10ZM2 17h16v1H2Z"/>
+<path fill="#4279b4" d="M10 1h1v1H10ZM4 2h1v1H4ZM5 3h1v1H5ZM9 3h1v1H9ZM10 5h1v1H10ZM10 6h1v1H10ZM5 8h1v1H5ZM1 10h1v1H1ZM4 10h2v1H4ZM1 11h1v1H1ZM4 11h1v1H4ZM1 12h1v1H1ZM4 12h1v1H4ZM1 13h1v1H1ZM4 13h2v1H4ZM18 13h1v1H18ZM1 14h1v1H1ZM4 14h1v1H4ZM6 14h1v1H6ZM18 14h1v1H18ZM1 15h1v1H1ZM18 15h1v1H18ZM1 16h1v1H1ZM6 16h1v1H6ZM8 16h1v1H8ZM18 16h1v1H18ZM1 17h1v1H1ZM18 17h1v1H18ZM2 18h16v1H2Z"/>
+<path fill="#a7b1bb" d="M5 2h1v1H5ZM10 2h1v1H10ZM6 3h1v1H6ZM5 4h1v1H5ZM5 5h1v1H5ZM6 8h1v1H6ZM8 8h2v1H8ZM6 10h3v1H6ZM9 12h1v1H9ZM9 13h1v1H9ZM8 14h1v1H8Z"/>
+<path fill="#d4dbe0" d="M6 2h4v1H6ZM7 3h2v1H7ZM6 4h4v1H6ZM6 5h4v1H6ZM6 6h4v1H6ZM5 7h5v1H5ZM7 8h1v1H7ZM5 9h5v1H5ZM5 11h5v1H5ZM6 12h3v1H6ZM6 13h3v1H6ZM7 14h1v1H7Z"/>
+<path fill="#9dd5fa" d="M10 4h1v1H10ZM2 8h2v1H2ZM11 8h7v1H11ZM10 9h1v1H10ZM12 9h7v1H12ZM12 10h6v1H12ZM12 11h6v1H12ZM12 12h6v1H12ZM12 13h5v1H12ZM12 14h5v1H12ZM16 15h1v1H16ZM9 16h1v1H9Z"/>
+<path fill="#105754" d="M6 15h1v1H6Z"/>
+<path fill="#279b89" d="M7 15h1v1H7ZM7 16h1v1H7Z"/>
+<path fill="#478047" d="M8 15h1v1H8Z"/>
+</svg>

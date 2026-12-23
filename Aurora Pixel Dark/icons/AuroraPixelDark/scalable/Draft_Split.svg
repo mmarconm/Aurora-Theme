@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<ns0:title xmlns:ns0="http://www.w3.org/2000/svg" id="title899">Draft_Split</ns0:title>
+  
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata3120">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title>Draft_Split</dc:title>
+        <ns2:license rdf:resource="" />
+        <dc:date>Tue Jan 29, 2019 9:26 am </dc:date>
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[bitacovir]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/Mod/Draft/Resources/icons/Draft_Split.svg</dc:identifier>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title>[agryson] Alexander Gryson</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>line</rdf:li>
+            <rdf:li>vertical lines</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+        <dc:description>One horizontal line. Two vertical lines, perpendicular to the first one, placed close to the midpoint of the first one</dc:description>
+      </ns2:Work>
+    </rdf:RDF>
+  </ns0:metadata>
+
+<path fill="#101214" d="M7 1h2v1H7ZM11 1h2v1H11ZM6 2h1v1H6ZM9 2h2v1H9ZM13 2h1v1H13ZM6 3h1v1H6ZM13 3h1v1H13ZM6 4h1v1H6ZM13 4h1v1H13ZM6 5h1v1H6ZM13 5h1v1H13ZM6 6h1v1H6ZM13 6h1v1H13ZM6 7h1v1H6ZM13 7h1v1H13ZM1 8h6v1H1ZM13 8h6v1H13ZM0 9h1v1H0ZM19 9h1v1H19ZM0 10h1v1H0ZM19 10h1v1H19ZM1 11h6v1H1ZM13 11h6v1H13ZM6 12h1v1H6ZM13 12h1v1H13ZM6 13h1v1H6ZM13 13h1v1H13ZM6 14h1v1H6ZM13 14h1v1H13ZM6 15h1v1H6ZM13 15h1v1H13ZM6 16h1v1H6ZM13 16h1v1H13ZM6 17h1v1H6ZM9 17h2v1H9ZM13 17h1v1H13ZM7 18h2v1H7ZM11 18h2v1H11Z"/>
+<path fill="#66a8e1" d="M7 2h1v1H7ZM12 2h1v1H12ZM7 3h1v1H7ZM9 3h2v1H9ZM12 3h1v1H12ZM7 4h1v1H7ZM12 4h1v1H12ZM7 5h1v1H7ZM12 5h1v1H12ZM7 6h1v1H7ZM12 6h1v1H12ZM7 7h1v1H7ZM12 7h1v1H12ZM7 8h1v1H7ZM12 8h1v1H12ZM7 9h1v1H7ZM12 9h1v1H12ZM7 10h1v1H7ZM12 10h1v1H12ZM7 11h1v1H7ZM12 11h1v1H12ZM7 12h1v1H7ZM7 13h1v1H7ZM7 14h2v1H7ZM7 15h2v1H7ZM7 16h2v1H7Z"/>
+<path fill="#9dd5fa" d="M8 2h1v1H8ZM11 2h1v1H11ZM8 3h1v1H8ZM11 3h1v1H11ZM8 4h1v1H8ZM11 4h1v1H11ZM8 5h1v1H8ZM11 5h1v1H11ZM8 6h1v1H8ZM11 6h1v1H11ZM8 7h1v1H8ZM11 7h1v1H11ZM8 8h1v1H8ZM11 8h1v1H11ZM8 9h1v1H8ZM11 9h1v1H11ZM8 10h1v1H8ZM11 10h1v1H11ZM8 11h1v1H8ZM11 11h1v1H11ZM8 12h1v1H8ZM11 12h1v1H11ZM8 13h1v1H8ZM11 13h1v1H11ZM11 14h1v1H11ZM11 15h1v1H11ZM11 16h1v1H11Z"/>
+<path fill="#4279b4" d="M9 4h2v1H9ZM9 5h2v1H9ZM9 6h2v1H9ZM9 7h2v1H9ZM9 8h2v1H9ZM9 11h2v1H9ZM9 12h2v1H9ZM12 12h1v1H12ZM9 13h2v1H9ZM12 13h1v1H12ZM9 14h2v1H9ZM12 14h1v1H12ZM9 15h2v1H9ZM12 15h1v1H12ZM9 16h2v1H9ZM12 16h1v1H12ZM7 17h2v1H7ZM11 17h2v1H11Z"/>
+<path fill="#a7b1bb" d="M1 9h1v1H1ZM9 9h2v1H9ZM18 9h1v1H18ZM1 10h1v1H1ZM18 10h1v1H18Z"/>
+<path fill="#d4dbe0" d="M2 9h5v1H2ZM13 9h5v1H13ZM2 10h5v1H2ZM9 10h2v1H9ZM13 10h5v1H13Z"/>
+</svg>

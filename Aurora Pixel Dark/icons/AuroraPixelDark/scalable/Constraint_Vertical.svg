@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata2821">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[wmayer]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:date>2011-10-10</dc:date>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/Mod/Sketcher/Gui/Resources/icons/Constraint_Vertical.svg</dc:identifier>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <ns2:license>https://www.gnu.org/copyleft/lesser.html</ns2:license>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title>[agryson] Alexander Gryson</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+      </ns2:Work>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M9 2h2v1H9ZM8 3h1v1H8ZM11 3h1v1H11ZM8 4h1v1H8ZM11 4h1v1H11ZM8 5h1v1H8ZM11 5h1v1H11ZM8 6h1v1H8ZM11 6h1v1H11ZM8 7h1v1H8ZM11 7h1v1H11ZM8 8h1v1H8ZM11 8h1v1H11ZM8 9h1v1H8ZM11 9h1v1H11ZM8 10h1v1H8ZM11 10h1v1H11ZM8 11h1v1H8ZM11 11h1v1H11ZM8 12h1v1H8ZM11 12h1v1H11ZM8 13h1v1H8ZM11 13h1v1H11ZM8 14h1v1H8ZM11 14h1v1H11ZM8 15h1v1H8ZM11 15h1v1H11ZM8 16h1v1H8ZM11 16h1v1H11ZM9 17h2v1H9Z"/>
+<path fill="#e87936" d="M9 3h2v1H9ZM9 4h2v1H9ZM9 5h2v1H9ZM9 6h2v1H9ZM9 7h2v1H9ZM9 8h2v1H9ZM9 9h2v1H9ZM9 10h2v1H9ZM9 11h2v1H9ZM9 12h2v1H9ZM9 13h2v1H9ZM9 14h2v1H9ZM9 15h2v1H9Z"/>
+<path fill="#923d1e" d="M9 16h2v1H9Z"/>
+</svg>

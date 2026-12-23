@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata2990">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[wmayer]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:title>Arch_Add</dc:title>
+        <dc:date>2011-10-10</dc:date>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/Mod/Arch/Resources/icons/Arch_Add.svg</dc:identifier>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <ns2:license>https://www.gnu.org/copyleft/lesser.html</ns2:license>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title>[agryson] Alexander Gryson</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+      </ns2:Work>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M8 1h4v1H8ZM7 2h1v1H7ZM12 2h1v1H12ZM7 3h1v1H7ZM12 3h1v1H12ZM7 4h1v1H7ZM12 4h1v1H12ZM7 5h1v1H7ZM12 5h1v1H12ZM7 6h1v1H7ZM12 6h1v1H12ZM2 7h5v1H2ZM13 7h5v1H13ZM1 8h1v1H1ZM18 8h1v1H18ZM1 9h1v1H1ZM18 9h1v1H18ZM1 10h1v1H1ZM18 10h1v1H18ZM1 11h1v1H1ZM18 11h1v1H18ZM2 12h5v1H2ZM13 12h5v1H13ZM7 13h1v1H7ZM12 13h1v1H12ZM7 14h1v1H7ZM12 14h1v1H12ZM7 15h1v1H7ZM12 15h1v1H12ZM6 16h1v1H6ZM13 16h1v1H13ZM7 17h1v1H7ZM12 17h1v1H12ZM8 18h4v1H8Z"/>
+<path fill="#9dd5fa" d="M8 2h4v1H8ZM8 3h4v1H8ZM8 4h4v1H8ZM8 5h4v1H8ZM8 6h4v1H8ZM8 7h4v1H8ZM2 8h1v1H2ZM7 8h6v1H7ZM17 8h1v1H17ZM3 9h14v1H3ZM3 10h14v1H3ZM3 11h14v1H3ZM8 12h4v1H8ZM8 13h4v1H8ZM8 14h4v1H8ZM8 15h1v1H8ZM11 15h1v1H11ZM8 16h4v1H8Z"/>
+<path fill="#66a8e1" d="M7 7h1v1H7ZM12 7h1v1H12ZM2 9h1v1H2ZM17 9h1v1H17ZM2 10h1v1H2ZM17 10h1v1H17ZM2 11h1v1H2ZM17 11h1v1H17ZM9 15h2v1H9ZM8 17h4v1H8Z"/>
+<path fill="#e0f5ff" d="M3 8h4v1H3ZM13 8h4v1H13Z"/>
+<path fill="#4279b4" d="M7 12h1v1H7ZM12 12h1v1H12ZM7 16h1v1H7ZM12 16h1v1H12Z"/>
+</svg>

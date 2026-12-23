@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata3057">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[jmaustpc]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:title>Part_Point_Parametric</dc:title>
+        <dc:date>2013-03-05</dc:date>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/Mod/Part/Gui/Resources/icons/Part_Point_Parametric.svg</dc:identifier>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <ns2:license>https://www.gnu.org/copyleft/lesser.html</ns2:license>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title>[agryson] Alexander Gryson</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+      </ns2:Work>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M9 6h2v1H9ZM8 7h1v1H8ZM11 7h1v1H11ZM7 8h1v1H7ZM12 8h1v1H12ZM6 9h1v1H6ZM13 9h1v1H13ZM6 10h1v1H6ZM13 10h1v1H13ZM7 11h1v1H7ZM12 11h1v1H12ZM8 12h1v1H8ZM11 12h1v1H11ZM9 13h2v1H9Z"/>
+<path fill="#9dd5fa" d="M9 7h2v1H9ZM11 8h1v1H11Z"/>
+<path fill="#e0f5ff" d="M8 8h1v1H8Z"/>
+<path fill="#ffd086" d="M9 8h2v1H9ZM8 9h3v1H8ZM9 10h2v1H9Z"/>
+<path fill="#66a8e1" d="M7 9h1v1H7ZM12 9h1v1H12ZM7 10h1v1H7ZM12 10h1v1H12ZM8 11h1v1H8ZM11 11h1v1H11ZM9 12h2v1H9Z"/>
+<path fill="#e87936" d="M11 9h1v1H11ZM8 10h1v1H8ZM11 10h1v1H11ZM9 11h2v1H9Z"/>
+</svg>

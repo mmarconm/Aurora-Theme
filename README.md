@@ -4,6 +4,10 @@ Aurora Theme is a light theme for FreeCAD 1.1.4 with a graphite 3D background, i
 
 **Author:** Marcelo Marcon
 
+## Aurora Pixel Dark
+
+Choose **Aurora Pixel Dark** in General preferences and restart FreeCAD. Choose **Aurora Theme** to restore the light design. Install both folders together. Pixel Dark pairs graphite panels with a 20 px pixel-art catalog for the built-in workbenches. Six icons were drawn by hand. The other visible designs use grid conversions of the Aurora SVGs. External workbenches can supply their own icons. Dock placement follows your existing layout.
+
 ## Installation
 
 1. In the FreeCAD Python console, run `App.getUserAppDataDir()` to find your user data directory.

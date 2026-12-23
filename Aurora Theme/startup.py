@@ -6,9 +6,18 @@ from PySide import QtGui, QtCore, QtWidgets
 
 def initialize_aurora_theme():
     prefs = App.ParamGet("User parameter:BaseApp/Preferences/MainWindow")
+    styles = {"Aurora-Theme.qss": "Aurora Theme", "Aurora-Pixel-Dark.qss": "Aurora Pixel Dark"}
+
+    def current_pack():
+        stylesheet = prefs.GetString("StyleSheet").split("/")[-1]
+        return styles.get(stylesheet, prefs.GetString("Theme"))
+
+    pack = current_pack()
+    pixel = pack == "Aurora Pixel Dark"
+
     def is_theme_active():
-        return (prefs.GetString("Theme") == "Aurora Theme"
-                or prefs.GetString("StyleSheet").split("/")[-1] == "Aurora-Theme.qss")
+        return pack in styles.values() and current_pack() == pack
+
     if not is_theme_active():
         return
     theme_directory = Path(App.getUserAppDataDir()) / "Mod" / "Aurora-Theme" / "Aurora Theme"
@@ -16,11 +25,19 @@ def initialize_aurora_theme():
     if "Inter" not in QtGui.QFontDatabase().families():
         QtGui.QFontDatabase.addApplicationFont(str(theme_directory / "fonts" / "Inter.ttf"))
     icon_path = str(theme_directory / "icons")
-    search_paths = list(QtGui.QIcon.themeSearchPaths())
+    pixel_directory = theme_directory.parent / "Aurora Pixel Dark"
+    pixel_path = str(pixel_directory / "icons")
+    search_paths = [p for p in QtGui.QIcon.themeSearchPaths() if p != pixel_path]
+    if pixel:
+        search_paths.insert(0, pixel_path)
+        QtCore.QDir.setSearchPaths("aurorapixeldark", [str(pixel_directory)])
     QtGui.QIcon.setThemeSearchPaths([icon_path] + [p for p in search_paths if p != icon_path])
-    QtGui.QIcon.setThemeName("AuroraTheme")
+    QtGui.QIcon.setThemeName("AuroraPixelDark" if pixel else "AuroraTheme")
     icon_files = {p.stem: p for p in (Path(icon_path) / "AuroraTheme" / "scalable").glob("*.svg")}
 
+    if pixel:
+        overrides = Path(pixel_path) / "AuroraPixelDark" / "scalable"
+        icon_files.update({p.stem: p for p in overrides.glob("*.svg")})
     cache = {}
 
     def load_icon(key):
@@ -45,10 +62,11 @@ def initialize_aurora_theme():
             if submenu is None:
                 continue
             fill_submenu_icons(submenu, visited)
-            if not entry.icon().isNull():
+            if not entry.icon().isNull() and not entry.property("auroraGeneratedIcon"):
                 continue
             for child in submenu.actions():
                 if child.isVisible() and not child.isSeparator() and not child.icon().isNull():
+                    entry.setProperty("auroraGeneratedIcon", True)
                     entry.setIcon(child.icon())
                     break
 
@@ -135,7 +153,7 @@ def initialize_aurora_theme():
         for entry in window.menuBar().actions():
             menu = entry.menu()
             if menu is not None and not menu.property("auroraMenuIconsConnected"):
-                menu.aboutToShow.connect(lambda menu=menu: refresh_opening_menu(menu))
+                menu.aboutToShow.connect(lambda menu=menu: Gui._aurora_refresh_menu(menu))
                 menu.setProperty("auroraMenuIconsConnected", True)
 
         # Split buttons have a separate parent action and remember the last tool.
@@ -154,9 +172,12 @@ def initialize_aurora_theme():
     def schedule_icon_update(*args):
         QtCore.QTimer.singleShot(0, update_command_icons)
 
-    if not hasattr(Gui, "_aurora_schedule_icon_update"):
-        Gui.getMainWindow().workbenchActivated.connect(schedule_icon_update)
-        Gui._aurora_schedule_icon_update = schedule_icon_update
+    Gui._aurora_refresh_menu = refresh_opening_menu
+    previous = getattr(Gui, "_aurora_schedule_icon_update", None)
+    if previous is not None:
+        Gui.getMainWindow().workbenchActivated.disconnect(previous)
+    Gui.getMainWindow().workbenchActivated.connect(schedule_icon_update)
+    Gui._aurora_schedule_icon_update = schedule_icon_update
     schedule_icon_update()
     runpy.run_path(str(theme_directory / "sidebar.py"))
 

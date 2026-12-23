@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata4029">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </ns2:Work>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M1 8h5v1H1ZM7 8h2v1H7ZM11 8h2v1H11ZM14 8h5v1H14ZM0 9h1v1H0ZM6 9h1v1H6ZM9 9h2v1H9ZM13 9h1v1H13ZM19 9h1v1H19ZM0 10h1v1H0ZM6 10h1v1H6ZM9 10h2v1H9ZM13 10h1v1H13ZM19 10h1v1H19ZM1 11h5v1H1ZM7 11h2v1H7ZM11 11h2v1H11ZM14 11h5v1H14Z"/>
+<path fill="#4279b4" d="M1 9h5v1H1ZM7 9h2v1H7ZM11 9h2v1H11ZM14 9h5v1H14ZM1 10h5v1H1ZM7 10h2v1H7ZM11 10h2v1H11ZM14 10h5v1H14Z"/>
+</svg>

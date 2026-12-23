@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata4203">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:date>2005-10-15</dc:date>
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>Andreas Nilsson</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>edit</rdf:li>
+            <rdf:li>copy</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title>Jakub Steiner</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <ns2:license rdf:resource="http://creativecommons.org/licenses/by-sa/4.0/" />
+      </ns2:Work>
+      <ns2:License rdf:about="http://creativecommons.org/licenses/by-sa/4.0/">
+        <ns2:permits rdf:resource="http://creativecommons.org/ns#Reproduction" />
+        <ns2:permits rdf:resource="http://creativecommons.org/ns#Distribution" />
+        <ns2:requires rdf:resource="http://creativecommons.org/ns#Notice" />
+        <ns2:requires rdf:resource="http://creativecommons.org/ns#Attribution" />
+        <ns2:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks" />
+        <ns2:requires rdf:resource="http://creativecommons.org/ns#ShareAlike" />
+      </ns2:License>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M8 1h2v1H8ZM6 2h2v1H6ZM10 2h6v1H10ZM4 3h2v1H4ZM16 3h2v1H16ZM2 4h2v1H2ZM18 4h1v1H18ZM1 5h1v1H1ZM19 5h1v1H19ZM1 6h1v1H1ZM19 6h1v1H19ZM1 7h1v1H1ZM19 7h1v1H19ZM1 8h1v1H1ZM19 8h1v1H19ZM1 9h1v1H1ZM19 9h1v1H19ZM1 10h1v1H1ZM19 10h1v1H19ZM1 11h1v1H1ZM19 11h1v1H19ZM1 12h1v1H1ZM19 12h1v1H19ZM1 13h1v1H1ZM19 13h1v1H19ZM1 14h1v1H1ZM18 14h1v1H18ZM1 15h1v1H1ZM16 15h2v1H16ZM2 16h2v1H2ZM14 16h2v1H14ZM4 17h6v1H4ZM12 17h2v1H12ZM10 18h2v1H10Z"/>
+<path fill="#9dd5fa" d="M8 2h2v1H8ZM15 3h1v1H15ZM2 5h1v1H2ZM4 8h1v1H4ZM3 9h2v1H3ZM6 9h1v1H6ZM7 10h1v1H7ZM5 12h1v1H5ZM9 12h1v1H9ZM8 13h1v1H8Z"/>
+<path fill="#d4dbe0" d="M6 3h3v1H6ZM12 3h3v1H12ZM4 4h2v1H4ZM15 4h3v1H15ZM3 5h2v1H3ZM15 5h1v1H15ZM17 5h1v1H17ZM2 6h1v1H2ZM4 6h2v1H4ZM7 6h2v1H7ZM11 6h1v1H11ZM13 6h1v1H13ZM9 7h1v1H9ZM11 7h1v1H11ZM4 10h2v1H4ZM6 11h1v1H6ZM7 12h1v1H7ZM4 13h1v1H4ZM7 13h1v1H7ZM17 13h1v1H17ZM5 14h2v1H5ZM16 14h1v1H16ZM14 15h1v1H14ZM8 16h3v1H8Z"/>
+<path fill="#f5f6ed" d="M9 3h3v1H9ZM6 4h1v1H6ZM13 4h2v1H13ZM13 5h1v1H13ZM16 5h1v1H16ZM3 6h1v1H3ZM9 6h2v1H9ZM14 6h1v1H14ZM17 6h1v1H17ZM2 7h1v1H2ZM6 7h3v1H6ZM15 7h3v1H15ZM2 8h1v1H2ZM6 8h1v1H6ZM8 8h4v1H8ZM14 8h4v1H14ZM2 9h1v1H2ZM5 9h1v1H5ZM9 9h3v1H9ZM13 9h5v1H13ZM2 10h1v1H2ZM10 10h2v1H10ZM13 10h5v1H13ZM2 11h1v1H2ZM10 11h2v1H10ZM13 11h5v1H13ZM2 12h2v1H2ZM10 12h8v1H10ZM2 13h2v1H2ZM10 13h7v1H10ZM2 14h3v1H2ZM9 14h7v1H9ZM3 15h9v1H3ZM13 15h1v1H13Z"/>
+<path fill="#e0f5ff" d="M7 4h6v1H7ZM5 5h8v1H5ZM15 6h2v1H15ZM3 7h3v1H3ZM12 7h3v1H12ZM3 8h1v1H3ZM12 8h2v1H12ZM12 9h1v1H12ZM3 10h1v1H3ZM12 10h1v1H12ZM12 11h1v1H12ZM12 15h1v1H12Z"/>
+<path fill="#a7b1bb" d="M14 5h1v1H14ZM6 6h1v1H6ZM12 6h1v1H12ZM10 7h1v1H10ZM6 12h1v1H6ZM17 14h1v1H17ZM2 15h1v1H2ZM15 15h1v1H15ZM5 16h3v1H5ZM11 16h2v1H11Z"/>
+<path fill="#66a8e1" d="M18 5h1v1H18ZM5 8h1v1H5ZM5 11h1v1H5ZM7 11h1v1H7ZM6 13h1v1H6ZM9 13h1v1H9ZM7 14h2v1H7ZM4 16h1v1H4ZM13 16h1v1H13Z"/>
+<path fill="#4279b4" d="M18 6h1v1H18ZM18 7h1v1H18ZM18 8h1v1H18ZM18 9h1v1H18ZM18 10h1v1H18ZM18 11h1v1H18ZM18 12h1v1H18ZM18 13h1v1H18ZM10 17h2v1H10Z"/>
+<path fill="#ffe6ad" d="M7 8h1v1H7ZM7 9h2v1H7ZM6 10h1v1H6ZM8 10h2v1H8ZM9 11h1v1H9ZM8 12h1v1H8Z"/>
+<path fill="#e6ffc0" d="M3 11h1v1H3Z"/>
+<path fill="#a4dd80" d="M4 11h1v1H4ZM4 12h1v1H4ZM5 13h1v1H5Z"/>
+<path fill="#ffd086" d="M8 11h1v1H8Z"/>
+</svg>

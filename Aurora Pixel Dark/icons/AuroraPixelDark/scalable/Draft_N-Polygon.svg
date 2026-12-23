@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<ns0:title xmlns:ns0="http://www.w3.org/2000/svg" id="title830">Draft_N-Polygon</ns0:title>
+  
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata4153">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title>Draft_N-Polygon</dc:title>
+        <dc:date>Sat Feb 15 23:00:00 2020 +0000</dc:date>
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[vocx]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/Mod/Draft/Resources/icons/Draft_N-Polygon.svg</dc:identifier>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title />
+          </ns2:Agent>
+        </dc:contributor>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>rectangle</rdf:li>
+            <rdf:li>pentagon</rdf:li>
+            <rdf:li>polygon</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+        <dc:description>The intersecting outlines of a rectangle and a pentagon</dc:description>
+        <ns2:license rdf:resource="http://creativecommons.org/licenses/by-sa/4.0/" />
+      </ns2:Work>
+      <ns2:License rdf:about="http://creativecommons.org/licenses/by-sa/4.0/">
+        <ns2:permits rdf:resource="http://creativecommons.org/ns#Reproduction" />
+        <ns2:permits rdf:resource="http://creativecommons.org/ns#Distribution" />
+        <ns2:requires rdf:resource="http://creativecommons.org/ns#Notice" />
+        <ns2:requires rdf:resource="http://creativecommons.org/ns#Attribution" />
+        <ns2:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks" />
+        <ns2:requires rdf:resource="http://creativecommons.org/ns#ShareAlike" />
+      </ns2:License>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M11 0h1v1H11ZM10 1h1v1H10ZM12 1h2v1H12ZM8 2h2v1H8ZM14 2h1v1H14ZM7 3h1v1H7ZM15 3h2v1H15ZM5 4h2v1H5ZM11 4h1v1H11ZM17 4h1v1H17ZM4 5h1v1H4ZM10 5h1v1H10ZM12 5h1v1H12ZM18 5h1v1H18ZM2 6h3v1H2ZM8 6h7v1H8ZM19 6h1v1H19ZM1 7h1v1H1ZM13 7h1v1H13ZM15 7h1v1H15ZM18 7h1v1H18ZM0 8h1v1H0ZM13 8h2v1H13ZM18 8h1v1H18ZM0 9h1v1H0ZM13 9h2v1H13ZM18 9h1v1H18ZM0 10h1v1H0ZM4 10h2v1H4ZM9 10h1v1H9ZM13 10h1v1H13ZM17 10h1v1H17ZM0 11h1v1H0ZM4 11h2v1H4ZM17 11h1v1H17ZM0 12h1v1H0ZM4 12h1v1H4ZM6 12h1v1H6ZM17 12h1v1H17ZM0 13h1v1H0ZM4 13h1v1H4ZM6 13h1v1H6ZM16 13h1v1H16ZM0 14h1v1H0ZM4 14h1v1H4ZM7 14h3v1H7ZM13 14h3v1H13ZM0 15h1v1H0ZM4 15h6v1H4ZM13 15h1v1H13ZM0 16h1v1H0ZM13 16h1v1H13ZM0 17h1v1H0ZM13 17h1v1H13ZM1 18h1v1H1ZM12 18h1v1H12ZM2 19h10v1H2Z"/>
+<path fill="#66a8e1" d="M11 1h1v1H11ZM13 2h1v1H13ZM8 3h1v1H8ZM11 3h4v1H11ZM13 4h2v1H13ZM16 4h1v1H16ZM5 5h1v1H5ZM8 5h1v1H8ZM14 5h4v1H14ZM5 6h1v1H5ZM7 6h1v1H7ZM16 6h2v1H16ZM5 7h1v1H5ZM7 7h1v1H7ZM12 7h1v1H12ZM17 7h1v1H17ZM1 8h1v1H1ZM5 8h1v1H5ZM7 8h1v1H7ZM12 8h1v1H12ZM16 8h1v1H16ZM3 9h1v1H3ZM7 9h1v1H7ZM15 9h2v1H15ZM3 10h1v1H3ZM6 10h1v1H6ZM14 10h1v1H14ZM16 10h1v1H16ZM3 11h1v1H3ZM8 11h2v1H8ZM11 11h1v1H11ZM13 11h3v1H13ZM3 12h1v1H3ZM15 12h1v1H15ZM3 13h1v1H3ZM7 13h8v1H7ZM3 14h1v1H3ZM3 15h1v1H3ZM3 16h1v1H3ZM10 16h1v1H10ZM7 17h5v1H7Z"/>
+<path fill="#9dd5fa" d="M10 2h3v1H10ZM10 3h1v1H10ZM7 4h3v1H7ZM15 4h1v1H15ZM7 5h1v1H7ZM6 6h1v1H6ZM2 7h3v1H2ZM6 7h1v1H6ZM8 7h4v1H8ZM16 7h1v1H16ZM2 8h3v1H2ZM6 8h1v1H6ZM8 8h4v1H8ZM15 8h1v1H15ZM2 9h1v1H2ZM6 9h1v1H6ZM11 9h1v1H11ZM2 10h1v1H2ZM7 10h1v1H7ZM11 10h1v1H11ZM15 10h1v1H15ZM2 11h1v1H2ZM7 11h1v1H7ZM2 12h1v1H2ZM7 12h8v1H7ZM2 13h1v1H2ZM2 14h1v1H2ZM11 14h1v1H11ZM2 15h1v1H2ZM11 15h1v1H11ZM2 16h1v1H2ZM4 16h6v1H4ZM11 16h1v1H11ZM2 17h5v1H2Z"/>
+<path fill="#e0f5ff" d="M9 3h1v1H9ZM6 5h1v1H6Z"/>
+<path fill="#4279b4" d="M10 4h1v1H10ZM12 4h1v1H12ZM9 5h1v1H9ZM13 5h1v1H13ZM15 6h1v1H15ZM18 6h1v1H18ZM17 8h1v1H17ZM1 9h1v1H1ZM4 9h2v1H4ZM8 9h3v1H8ZM12 9h1v1H12ZM17 9h1v1H17ZM1 10h1v1H1ZM8 10h1v1H8ZM10 10h1v1H10ZM12 10h1v1H12ZM1 11h1v1H1ZM6 11h1v1H6ZM10 11h1v1H10ZM12 11h1v1H12ZM16 11h1v1H16ZM1 12h1v1H1ZM16 12h1v1H16ZM1 13h1v1H1ZM15 13h1v1H15ZM1 14h1v1H1ZM10 14h1v1H10ZM12 14h1v1H12ZM1 15h1v1H1ZM10 15h1v1H10ZM12 15h1v1H12ZM1 16h1v1H1ZM12 16h1v1H12ZM1 17h1v1H1ZM12 17h1v1H12ZM2 18h10v1H2Z"/>
+</svg>

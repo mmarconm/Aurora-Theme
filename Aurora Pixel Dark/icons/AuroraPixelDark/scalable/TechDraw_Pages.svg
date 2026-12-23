@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata8">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[WandererFan]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:date>2016-04-27</dc:date>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/Mod/TechDraw/Gui/Resources/icons/TechDraw_Pages.svg</dc:identifier>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <ns2:license rdf:resource="https://www.gnu.org/licenses/lgpl-3.0.en.html">https://www.gnu.org/copyleft/lesser.html</ns2:license>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title>[agryson] Alexander Gryson</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>pages</rdf:li>
+            <rdf:li>page</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+        <dc:description>Three pages in a pile</dc:description>
+      </ns2:Work>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M4 2h15v1H4ZM2 3h2v1H2ZM19 3h1v1H19ZM1 4h1v1H1ZM19 4h1v1H19ZM0 5h1v1H0ZM19 5h1v1H19ZM0 6h1v1H0ZM19 6h1v1H19ZM0 7h1v1H0ZM19 7h1v1H19ZM0 8h1v1H0ZM19 8h1v1H19ZM0 9h1v1H0ZM19 9h1v1H19ZM0 10h1v1H0ZM19 10h1v1H19ZM0 11h1v1H0ZM19 11h1v1H19ZM0 12h1v1H0ZM19 12h1v1H19ZM0 13h1v1H0ZM19 13h1v1H19ZM0 14h1v1H0ZM19 14h1v1H19ZM0 15h1v1H0ZM18 15h1v1H18ZM0 16h1v1H0ZM16 16h2v1H16ZM1 17h15v1H1Z"/>
+<path fill="#f5f6ed" d="M4 3h15v1H4ZM3 4h13v1H3ZM17 4h1v1H17ZM1 5h17v1H1ZM15 6h3v1H15ZM15 7h3v1H15ZM10 8h1v1H10ZM15 8h3v1H15ZM4 9h2v1H4ZM7 9h1v1H7ZM10 9h1v1H10ZM13 9h1v1H13ZM15 9h3v1H15ZM8 10h2v1H8ZM11 10h1v1H11ZM14 10h4v1H14ZM2 11h5v1H2ZM8 11h10v1H8ZM3 12h15v1H3ZM3 13h15v1H3ZM2 14h15v1H2ZM3 15h2v1H3ZM7 15h9v1H7Z"/>
+<path fill="#d4dbe0" d="M2 4h1v1H2ZM16 4h1v1H16ZM18 4h1v1H18ZM18 5h1v1H18ZM1 6h1v1H1ZM18 6h1v1H18ZM1 7h1v1H1ZM18 7h1v1H18ZM1 8h1v1H1ZM18 8h1v1H18ZM1 9h1v1H1ZM18 9h1v1H18ZM1 10h1v1H1ZM18 10h1v1H18ZM1 11h1v1H1ZM18 11h1v1H18ZM1 12h1v1H1ZM18 12h1v1H18ZM1 13h1v1H1ZM18 13h1v1H18ZM1 14h1v1H1ZM17 14h2v1H17ZM1 15h1v1H1ZM16 15h1v1H16ZM1 16h15v1H1Z"/>
+<path fill="#e0f5ff" d="M2 6h13v1H2ZM2 7h13v1H2ZM2 8h8v1H2ZM11 8h4v1H11ZM2 9h2v1H2ZM6 9h1v1H6ZM8 9h2v1H8ZM11 9h2v1H11ZM14 9h1v1H14ZM2 10h6v1H2ZM10 10h1v1H10ZM12 10h2v1H12ZM7 11h1v1H7ZM2 12h1v1H2ZM2 13h1v1H2ZM2 15h1v1H2ZM5 15h2v1H5Z"/>
+<path fill="#a7b1bb" d="M17 15h1v1H17Z"/>
+</svg>

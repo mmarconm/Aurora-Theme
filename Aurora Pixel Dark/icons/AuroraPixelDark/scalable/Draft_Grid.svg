@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata4658">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <ns2:license rdf:resource="" />
+        <dc:date>Tue Dec 29 12:10:22 2015 -0200</dc:date>
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[Yorik van Havre]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/Mod/Draft/Resources/icons/Draft_Grid.svg</dc:identifier>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title>[agryson] Alexander Gryson</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>grid</rdf:li>
+            <rdf:li>lines</rdf:li>
+            <rdf:li>intersecting</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+        <dc:description>Six mutually intersecting lines forming a grid</dc:description>
+      </ns2:Work>
+    </rdf:RDF>
+  </ns0:metadata>
+
+<path fill="#101214" d="M5 0h1v1H5ZM14 0h1v1H14ZM4 1h1v1H4ZM6 1h1v1H6ZM9 1h2v1H9ZM13 1h1v1H13ZM15 1h1v1H15ZM3 2h1v1H3ZM6 2h1v1H6ZM8 2h1v1H8ZM11 2h1v1H11ZM13 2h1v1H13ZM16 2h1v1H16ZM2 3h2v1H2ZM7 3h1v1H7ZM12 3h1v1H12ZM16 3h2v1H16ZM1 4h1v1H1ZM18 4h1v1H18ZM1 5h1v1H1ZM18 5h1v1H18ZM2 6h2v1H2ZM7 6h2v1H7ZM11 6h2v1H11ZM16 6h2v1H16ZM3 7h1v1H3ZM7 7h2v1H7ZM11 7h2v1H11ZM16 7h1v1H16ZM2 8h2v1H2ZM7 8h2v1H7ZM11 8h2v1H11ZM16 8h2v1H16ZM1 9h1v1H1ZM18 9h1v1H18ZM1 10h1v1H1ZM18 10h1v1H18ZM2 11h2v1H2ZM7 11h2v1H7ZM11 11h2v1H11ZM16 11h2v1H16ZM3 12h1v1H3ZM7 12h2v1H7ZM11 12h2v1H11ZM16 12h1v1H16ZM1 13h2v1H1ZM17 13h2v1H17ZM0 14h1v1H0ZM19 14h1v1H19ZM1 15h1v1H1ZM18 15h1v1H18ZM2 16h2v1H2ZM7 16h2v1H7ZM11 16h2v1H11ZM16 16h2v1H16ZM3 17h1v1H3ZM6 17h1v1H6ZM8 17h1v1H8ZM11 17h2v1H11ZM16 17h1v1H16ZM4 18h1v1H4ZM6 18h1v1H6ZM9 18h2v1H9ZM13 18h1v1H13ZM15 18h1v1H15ZM5 19h1v1H5ZM14 19h1v1H14Z"/>
+<path fill="#66a8e1" d="M5 1h1v1H5ZM14 1h1v1H14ZM6 3h1v1H6ZM8 3h1v1H8ZM11 3h1v1H11ZM13 3h1v1H13ZM3 13h1v1H3ZM7 13h2v1H7ZM11 13h2v1H11ZM16 13h1v1H16Z"/>
+<path fill="#f5f6ed" d="M4 2h2v1H4ZM9 2h2v1H9ZM14 2h1v1H14ZM5 3h1v1H5ZM9 3h1v1H9ZM14 3h1v1H14ZM2 4h2v1H2ZM6 4h3v1H6ZM10 4h4v1H10ZM15 4h2v1H15ZM4 5h2v1H4ZM9 5h2v1H9ZM5 6h1v1H5ZM9 6h1v1H9ZM14 6h1v1H14ZM5 7h1v1H5ZM9 7h1v1H9ZM14 7h1v1H14ZM5 8h1v1H5ZM9 8h1v1H9ZM14 8h1v1H14ZM3 9h11v1H3ZM15 9h2v1H15ZM4 10h2v1H4ZM9 10h2v1H9ZM14 10h1v1H14ZM14 11h1v1H14ZM14 12h1v1H14ZM14 13h1v1H14ZM3 14h14v1H3ZM14 15h1v1H14ZM14 16h1v1H14Z"/>
+<path fill="#d4dbe0" d="M15 2h1v1H15ZM4 3h1v1H4ZM10 3h1v1H10ZM15 3h1v1H15ZM17 4h1v1H17ZM2 5h2v1H2ZM6 5h3v1H6ZM11 5h3v1H11ZM15 5h3v1H15ZM4 6h1v1H4ZM10 6h1v1H10ZM4 7h1v1H4ZM10 7h1v1H10ZM4 8h1v1H4ZM10 8h1v1H10ZM2 9h1v1H2ZM17 9h1v1H17ZM2 10h2v1H2ZM6 10h3v1H6ZM11 10h3v1H11ZM15 10h3v1H15ZM4 11h2v1H4ZM9 11h2v1H9ZM4 12h2v1H4ZM9 12h2v1H9ZM4 13h2v1H4ZM9 13h2v1H9ZM2 14h1v1H2ZM17 14h1v1H17ZM4 15h2v1H4ZM9 15h2v1H9ZM4 16h2v1H4ZM9 16h2v1H9ZM4 17h2v1H4ZM9 17h1v1H9ZM14 17h1v1H14Z"/>
+<path fill="#e0f5ff" d="M4 4h2v1H4ZM9 4h1v1H9ZM14 4h1v1H14ZM14 5h1v1H14ZM14 9h1v1H14Z"/>
+<path fill="#4279b4" d="M6 6h1v1H6ZM13 6h1v1H13ZM6 7h1v1H6ZM13 7h1v1H13ZM6 8h1v1H6ZM13 8h1v1H13ZM6 11h1v1H6ZM13 11h1v1H13ZM6 12h1v1H6ZM13 12h1v1H13ZM6 13h1v1H6ZM13 13h1v1H13ZM1 14h1v1H1ZM18 14h1v1H18ZM6 16h1v1H6ZM13 16h1v1H13ZM13 17h1v1H13ZM5 18h1v1H5ZM14 18h1v1H14Z"/>
+<path fill="#a7b1bb" d="M15 6h1v1H15ZM15 7h1v1H15ZM15 8h1v1H15ZM15 11h1v1H15ZM15 12h1v1H15ZM15 13h1v1H15ZM2 15h2v1H2ZM6 15h3v1H6ZM11 15h3v1H11ZM15 15h3v1H15ZM15 16h1v1H15ZM10 17h1v1H10ZM15 17h1v1H15Z"/>
+</svg>

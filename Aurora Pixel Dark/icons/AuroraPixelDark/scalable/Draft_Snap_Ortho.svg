@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata6562">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+        <ns2:license rdf:resource="" />
+        <dc:date>Mon Mar 12 17:20:03 2012 -0300</dc:date>
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[Yorik van Havre]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/Mod/Draft/Resources/icons/Draft_Snap_Ortho.svg</dc:identifier>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title>[agryson] Alexander Gryson</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+        <dc:description>Crosshair like symbol</dc:description>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>cross</rdf:li>
+            <rdf:li>orthogonal</rdf:li>
+            <rdf:li>plus</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </ns2:Work>
+    </rdf:RDF>
+  </ns0:metadata>
+
+<path fill="#101214" d="M8 3h4v1H8ZM7 4h1v1H7ZM12 4h1v1H12ZM7 5h1v1H7ZM12 5h1v1H12ZM7 6h1v1H7ZM12 6h1v1H12ZM4 7h4v1H4ZM12 7h4v1H12ZM3 8h1v1H3ZM16 8h1v1H16ZM3 9h1v1H3ZM16 9h1v1H16ZM3 10h1v1H3ZM16 10h1v1H16ZM3 11h1v1H3ZM16 11h1v1H16ZM4 12h4v1H4ZM12 12h4v1H12ZM7 13h1v1H7ZM12 13h1v1H12ZM7 14h1v1H7ZM12 14h1v1H12ZM7 15h1v1H7ZM12 15h1v1H12ZM8 16h4v1H8Z"/>
+<path fill="#279b89" d="M8 4h1v1H8ZM11 4h1v1H11ZM8 7h1v1H8ZM4 8h1v1H4ZM15 8h1v1H15Z"/>
+<path fill="#9dd5fa" d="M9 4h2v1H9ZM9 5h2v1H9ZM9 6h2v1H9ZM9 7h2v1H9ZM5 8h3v1H5ZM9 8h2v1H9ZM12 8h3v1H12ZM5 9h10v1H5ZM5 10h4v1H5ZM11 10h4v1H11ZM9 11h2v1H9Z"/>
+<path fill="#66a8e1" d="M8 5h1v1H8ZM11 5h1v1H11ZM8 6h1v1H8ZM11 6h1v1H11ZM11 7h1v1H11ZM8 8h1v1H8ZM11 8h1v1H11ZM4 9h1v1H4ZM15 9h1v1H15ZM4 10h1v1H4ZM9 10h2v1H9ZM15 10h1v1H15ZM5 11h4v1H5ZM11 11h4v1H11ZM9 12h3v1H9ZM8 13h4v1H8ZM8 14h4v1H8ZM9 15h2v1H9Z"/>
+<path fill="#105754" d="M4 11h1v1H4ZM15 11h1v1H15ZM8 12h1v1H8ZM8 15h1v1H8ZM11 15h1v1H11Z"/>
+</svg>

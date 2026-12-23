@@ -18,6 +18,12 @@ Aurora Theme is Marcelo Marcon’s FreeCAD UI theme. The target installation is 
 
 - Version 1.2.0 increases color separation across the SVG catalog. Graphite outlines, blue faces, teal, amber and green details use a wider lightness range for the 24 px toolbar. Toolbar boundaries are visible in both orientations. Part gets additional separators inside Solids, Part Tools and Boolean Tools. Part Design already separates additive, subtractive and Boolean features.
 
+## Aurora Pixel Dark
+
+Version 1.3.0 registers a second theme in the same manifest. Pixel Dark uses a separate QSS, viewport and AuroraPixelDark icon theme with six overrides. The shared startup script switches catalogs and menu handlers. Pixel uses native dock titles and layout. Keep the light pack installed for fonts, scripts and fallback icons. Check both directions of theme switching on Fedora, especially split buttons, menu icons and the Model/Tasks divider.
+
+Version 1.4.0 follows Marcelo’s Windows 26.3 screenshots and Aseprite reference. Use neutral graphite panels and viewport (#202124), muted metal bevels and mint focus. The Pixel catalog mirrors the light catalog with six custom drawings, 1,567 grid conversions and the transparent none.svg placeholder. Third-party commands are outside this catalog. Reapply the pack to import the new viewport color.
+
 ## Verification and next steps
 
 Version 1.2.5 increases vertical padding from 2 px to 4 px on menu bar items and workbench tabs after Marcelo found both strips too tight on Fedora.

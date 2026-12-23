@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<ns0:title xmlns:ns0="http://www.w3.org/2000/svg" id="title2509">Std_UserEditModeCutting</ns0:title>
+  
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata4030">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title>Std_UserEditModeCutting</dc:title>
+        <dc:date>11-10-2021</dc:date>
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[bitacovir]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <ns2:license rdf:resource="http://creativecommons.org/licenses/by-sa/4.0/" />
+      </ns2:Work>
+      <ns2:License rdf:about="http://creativecommons.org/licenses/by-sa/4.0/">
+        <ns2:permits rdf:resource="http://creativecommons.org/ns#Reproduction" />
+        <ns2:permits rdf:resource="http://creativecommons.org/ns#Distribution" />
+        <ns2:requires rdf:resource="http://creativecommons.org/ns#Notice" />
+        <ns2:requires rdf:resource="http://creativecommons.org/ns#Attribution" />
+        <ns2:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks" />
+        <ns2:requires rdf:resource="http://creativecommons.org/ns#ShareAlike" />
+      </ns2:License>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M2 0h8v1H2ZM1 1h1v1H1ZM10 1h2v1H10ZM15 1h2v1H15ZM0 2h1v1H0ZM12 2h3v1H12ZM17 2h1v1H17ZM0 3h1v1H0ZM17 3h1v1H17ZM0 4h1v1H0ZM17 4h1v1H17ZM0 5h1v1H0ZM12 5h1v1H12ZM16 5h1v1H16ZM0 6h1v1H0ZM10 6h2v1H10ZM16 6h1v1H16ZM1 7h7v1H1ZM11 7h1v1H11ZM15 7h1v1H15ZM7 8h1v1H7ZM15 8h1v1H15ZM8 9h1v1H8ZM14 9h1v1H14ZM8 10h1v1H8ZM13 10h1v1H13ZM7 11h2v1H7ZM13 11h3v1H13ZM6 12h1v1H6ZM16 12h1v1H16ZM5 13h1v1H5ZM11 13h1v1H11ZM17 13h1v1H17ZM4 14h1v1H4ZM7 14h2v1H7ZM11 14h1v1H11ZM15 14h1v1H15ZM18 14h1v1H18ZM4 15h1v1H4ZM7 15h1v1H7ZM10 15h1v1H10ZM12 15h1v1H12ZM15 15h1v1H15ZM18 15h1v1H18ZM4 16h1v1H4ZM7 16h1v1H7ZM10 16h1v1H10ZM12 16h1v1H12ZM16 16h1v1H16ZM19 16h1v1H19ZM4 17h1v1H4ZM9 17h1v1H9ZM13 17h1v1H13ZM18 17h1v1H18ZM5 18h1v1H5ZM7 18h2v1H7ZM14 18h2v1H14ZM17 18h1v1H17ZM6 19h1v1H6ZM16 19h1v1H16Z"/>
+<path fill="#66a8e1" d="M2 1h4v1H2ZM8 1h2v1H8ZM1 2h8v1H1ZM2 3h7v1H2ZM11 3h2v1H11ZM2 4h7v1H2ZM11 4h3v1H11ZM2 5h7v1H2ZM11 5h1v1H11ZM7 6h2v1H7Z"/>
+<path fill="#9dd5fa" d="M6 1h2v1H6ZM9 2h3v1H9ZM9 3h1v1H9ZM13 3h1v1H13ZM10 5h1v1H10ZM9 6h1v1H9Z"/>
+<path fill="#f5f6ed" d="M15 2h2v1H15ZM14 3h1v1H14ZM16 3h1v1H16ZM14 4h3v1H14ZM13 5h1v1H13ZM15 5h1v1H15ZM12 6h2v1H12ZM15 6h1v1H15ZM8 7h3v1H8ZM12 7h3v1H12ZM8 8h7v1H8ZM9 9h5v1H9ZM9 10h4v1H9Z"/>
+<path fill="#4279b4" d="M1 3h1v1H1ZM1 4h1v1H1ZM1 5h1v1H1ZM1 6h6v1H1Z"/>
+<path fill="#e0f5ff" d="M10 3h1v1H10ZM15 3h1v1H15ZM9 4h2v1H9ZM9 5h1v1H9ZM14 5h1v1H14ZM14 6h1v1H14Z"/>
+<path fill="#ffd086" d="M9 11h1v1H9ZM12 11h1v1H12ZM8 12h1v1H8ZM10 12h3v1H10ZM15 12h1v1H15ZM6 13h4v1H6ZM13 13h3v1H13ZM5 14h2v1H5ZM9 14h2v1H9ZM13 14h1v1H13ZM16 14h1v1H16ZM5 15h1v1H5ZM8 15h2v1H8ZM13 15h1v1H13ZM17 15h1v1H17ZM5 16h1v1H5ZM8 16h2v1H8ZM13 16h3v1H13ZM17 16h2v1H17ZM5 17h4v1H5ZM14 17h4v1H14ZM16 18h1v1H16Z"/>
+<path fill="#ffe6ad" d="M10 11h2v1H10ZM13 12h2v1H13ZM16 13h1v1H16ZM17 14h1v1H17Z"/>
+<path fill="#e87936" d="M7 12h1v1H7ZM9 12h1v1H9ZM10 13h1v1H10ZM12 13h1v1H12ZM12 14h1v1H12ZM14 14h1v1H14ZM6 15h1v1H6ZM14 15h1v1H14ZM16 15h1v1H16ZM6 16h1v1H6ZM6 18h1v1H6Z"/>
+</svg>

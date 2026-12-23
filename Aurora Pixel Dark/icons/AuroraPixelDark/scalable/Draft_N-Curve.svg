@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<ns0:title xmlns:ns0="http://www.w3.org/2000/svg" id="title830">Draft_N-Curve</ns0:title>
+  
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata4153">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title>Draft_N-Curve</dc:title>
+        <dc:date>Sat Feb 15 23:00:00 2020 +0000</dc:date>
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[vocx]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier>FreeCAD/src/Mod/Draft/Resources/icons/Draft_N-Curve.svg</dc:identifier>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title />
+          </ns2:Agent>
+        </dc:contributor>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>curve</rdf:li>
+            <rdf:li>spline</rdf:li>
+            <rdf:li>bezier</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+        <dc:description>A curve going up, with a bend to the left, then to the right, and then again to the left</dc:description>
+        <ns2:license rdf:resource="http://creativecommons.org/licenses/by-sa/4.0/" />
+      </ns2:Work>
+      <ns2:License rdf:about="http://creativecommons.org/licenses/by-sa/4.0/">
+        <ns2:permits rdf:resource="http://creativecommons.org/ns#Reproduction" />
+        <ns2:permits rdf:resource="http://creativecommons.org/ns#Distribution" />
+        <ns2:requires rdf:resource="http://creativecommons.org/ns#Notice" />
+        <ns2:requires rdf:resource="http://creativecommons.org/ns#Attribution" />
+        <ns2:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks" />
+        <ns2:requires rdf:resource="http://creativecommons.org/ns#ShareAlike" />
+      </ns2:License>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M11 1h2v1H11ZM10 2h1v1H10ZM13 2h1v1H13ZM9 3h1v1H9ZM13 3h2v1H13ZM10 4h1v1H10ZM15 4h1v1H15ZM11 5h1v1H11ZM16 5h1v1H16ZM12 6h1v1H12ZM17 6h1v1H17ZM13 7h2v1H13ZM18 7h1v1H18ZM6 8h9v1H6ZM18 8h1v1H18ZM4 9h2v1H4ZM17 9h1v1H17ZM3 10h1v1H3ZM16 10h1v1H16ZM2 11h1v1H2ZM14 11h2v1H14ZM1 12h1v1H1ZM5 12h9v1H5ZM1 13h1v1H1ZM5 13h1v1H5ZM2 14h1v1H2ZM6 14h3v1H6ZM2 15h1v1H2ZM9 15h2v1H9ZM3 16h2v1H3ZM11 16h1v1H11ZM5 17h1v1H5ZM11 17h1v1H11ZM6 18h5v1H6Z"/>
+<path fill="#9dd5fa" d="M11 2h1v1H11ZM11 3h1v1H11ZM12 4h2v1H12ZM13 5h1v1H13ZM14 6h3v1H14ZM8 9h6v1H8ZM15 9h1v1H15ZM4 10h9v1H4ZM3 11h2v1H3ZM3 12h1v1H3ZM3 13h1v1H3ZM4 14h1v1H4ZM5 15h2v1H5ZM6 16h2v1H6Z"/>
+<path fill="#66a8e1" d="M12 2h1v1H12ZM12 3h1v1H12ZM11 4h1v1H11ZM14 4h1v1H14ZM12 5h1v1H12ZM14 5h2v1H14ZM13 6h1v1H13ZM15 7h2v1H15ZM15 8h2v1H15ZM6 9h2v1H6ZM14 9h1v1H14ZM16 9h1v1H16ZM13 10h2v1H13ZM5 11h3v1H5ZM4 12h1v1H4ZM3 14h1v1H3ZM5 14h1v1H5ZM4 15h1v1H4ZM7 15h2v1H7ZM5 16h1v1H5ZM8 16h2v1H8ZM7 17h3v1H7Z"/>
+<path fill="#4279b4" d="M10 3h1v1H10ZM17 7h1v1H17ZM17 8h1v1H17ZM15 10h1v1H15ZM8 11h6v1H8ZM2 12h1v1H2ZM2 13h1v1H2ZM4 13h1v1H4ZM3 15h1v1H3ZM10 16h1v1H10ZM6 17h1v1H6ZM10 17h1v1H10Z"/>
+</svg>

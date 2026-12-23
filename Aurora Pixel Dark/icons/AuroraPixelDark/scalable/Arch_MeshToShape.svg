@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<ns0:title xmlns:ns0="http://www.w3.org/2000/svg" id="title3735">Mesh_Mesh_from_Shape</ns0:title>
+  
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata3025">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title>Mesh_Mesh_from_Shape</dc:title>
+        <ns2:license rdf:resource="https://www.gnu.org/copyleft/lesser.html" />
+        <dc:description>Solid cube with arrow pointing towards a tessellated cube mesh</dc:description>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title>[agryson] Alexander Gryson</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>cube</rdf:li>
+            <rdf:li>mesh</rdf:li>
+            <rdf:li>solid</rdf:li>
+            <rdf:li>convert</rdf:li>
+            <rdf:li>tessellated</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+        <dc:relation>https://www.freecad.org/wiki/index.php?title=Artwork</dc:relation>
+        <dc:identifier>FreeCAD/src/Mod/Mesh/Gui/Resources/icons/Mesh_Mesh_from_Shape.svg</dc:identifier>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:date>Sat Dec 14 00:58:58 2013 +1100</dc:date>
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[jmaustpc]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <ns2:license>https://www.gnu.org/copyleft/lesser.html</ns2:license>
+      </ns2:Work>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M5 0h1v1H5ZM3 1h2v1H3ZM6 1h2v1H6ZM2 2h1v1H2ZM8 2h2v1H8ZM1 3h1v1H1ZM10 3h1v1H10ZM0 4h1v1H0ZM10 4h1v1H10ZM0 5h1v1H0ZM10 5h1v1H10ZM0 6h1v1H0ZM10 6h1v1H10ZM0 7h1v1H0ZM10 7h1v1H10ZM12 7h4v1H12ZM0 8h1v1H0ZM10 8h2v1H10ZM16 8h2v1H16ZM0 9h1v1H0ZM10 9h1v1H10ZM18 9h1v1H18ZM1 10h1v1H1ZM19 10h1v1H19ZM2 11h2v1H2ZM8 11h2v1H8ZM19 11h1v1H19ZM3 12h1v1H3ZM6 12h2v1H6ZM9 12h1v1H9ZM19 12h1v1H19ZM2 13h1v1H2ZM8 13h2v1H8ZM19 13h1v1H19ZM2 14h1v1H2ZM9 14h1v1H9ZM19 14h1v1H19ZM3 15h1v1H3ZM9 15h1v1H9ZM19 15h1v1H19ZM4 16h1v1H4ZM18 16h1v1H18ZM5 17h1v1H5ZM9 17h3v1H9ZM17 17h1v1H17ZM6 18h3v1H6ZM12 18h2v1H12ZM15 18h2v1H15ZM14 19h1v1H14Z"/>
+<path fill="#279b89" d="M5 1h1v1H5ZM2 3h1v1H2ZM9 3h1v1H9ZM1 4h1v1H1Z"/>
+<path fill="#75b759" d="M3 2h5v1H3ZM3 3h6v1H3ZM3 4h5v1H3ZM2 5h2v1H2ZM5 5h2v1H5ZM2 6h4v1H2ZM7 6h1v1H7ZM2 7h2v1H2ZM5 7h1v1H5ZM7 7h1v1H7ZM2 8h1v1H2ZM4 8h2v1H4ZM8 8h1v1H8ZM3 9h3v1H3ZM8 9h1v1H8ZM4 10h2v1H4ZM7 10h1v1H7Z"/>
+<path fill="#478047" d="M2 4h1v1H2ZM8 4h1v1H8ZM1 5h1v1H1ZM4 5h1v1H4ZM7 5h2v1H7ZM1 6h1v1H1ZM8 6h2v1H8ZM1 7h1v1H1ZM4 7h1v1H4ZM8 7h2v1H8ZM1 8h1v1H1ZM3 8h1v1H3ZM7 8h1v1H7ZM9 8h1v1H9ZM1 9h2v1H1ZM7 9h1v1H7ZM9 9h1v1H9ZM2 10h2v1H2ZM8 10h2v1H8ZM5 11h1v1H5Z"/>
+<path fill="#105754" d="M9 4h1v1H9ZM9 5h1v1H9ZM6 6h1v1H6ZM6 7h1v1H6ZM6 8h1v1H6ZM6 9h1v1H6ZM6 10h1v1H6ZM4 11h1v1H4ZM6 11h2v1H6Z"/>
+<path fill="#66a8e1" d="M12 8h1v1H12ZM15 8h1v1H15ZM17 9h1v1H17ZM10 10h2v1H10ZM18 10h1v1H18ZM10 11h4v1H10ZM17 11h1v1H17ZM4 12h1v1H4ZM10 12h1v1H10ZM13 12h1v1H13ZM15 12h3v1H15ZM3 13h1v1H3ZM5 13h3v1H5ZM10 13h1v1H10ZM12 13h6v1H12ZM3 14h1v1H3ZM8 14h1v1H8ZM10 14h1v1H10ZM12 14h2v1H12ZM15 14h3v1H15ZM4 15h2v1H4ZM8 15h1v1H8ZM10 15h1v1H10ZM12 15h2v1H12ZM15 15h3v1H15ZM6 16h3v1H6ZM11 16h2v1H11ZM15 16h2v1H15ZM13 17h1v1H13Z"/>
+<path fill="#9dd5fa" d="M13 8h2v1H13ZM11 9h6v1H11ZM12 10h5v1H12ZM14 11h2v1H14ZM11 12h2v1H11ZM4 13h1v1H4ZM11 13h1v1H11ZM4 14h4v1H4ZM11 14h1v1H11ZM6 15h2v1H6ZM11 15h1v1H11ZM13 16h1v1H13Z"/>
+<path fill="#4279b4" d="M17 10h1v1H17ZM16 11h1v1H16ZM18 11h1v1H18ZM5 12h1v1H5ZM14 12h1v1H14ZM18 12h1v1H18ZM18 13h1v1H18ZM14 14h1v1H14ZM18 14h1v1H18ZM14 15h1v1H14ZM18 15h1v1H18ZM5 16h1v1H5ZM9 16h2v1H9ZM14 16h1v1H14ZM17 16h1v1H17ZM6 17h3v1H6ZM12 17h1v1H12ZM14 17h3v1H14ZM14 18h1v1H14Z"/>
+</svg>

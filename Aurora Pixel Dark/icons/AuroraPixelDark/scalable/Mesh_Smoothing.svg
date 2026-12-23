@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<ns0:title xmlns:ns0="http://www.w3.org/2000/svg" id="title3262">Mesh_Smoothing</ns0:title>
+  
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata2789">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title>Mesh_Smoothing</dc:title>
+        <ns2:license rdf:resource="" />
+        <dc:date>20-06-2020</dc:date>
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[bitacovir]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier />
+        <dc:relation />
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>mesh</rdf:li>
+            <rdf:li>apple</rdf:li>
+            <rdf:li>smooth</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+        <dc:description>Green smooth apple, lit from top</dc:description>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title />
+          </ns2:Agent>
+        </dc:contributor>
+      </ns2:Work>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M13 0h2v1H13ZM7 1h3v1H7ZM11 1h2v1H11ZM15 1h1v1H15ZM5 2h2v1H5ZM10 2h1v1H10ZM15 2h1v1H15ZM4 3h1v1H4ZM15 3h1v1H15ZM3 4h1v1H3ZM16 4h1v1H16ZM2 5h1v1H2ZM17 5h1v1H17ZM2 6h1v1H2ZM17 6h1v1H17ZM1 7h1v1H1ZM18 7h1v1H18ZM1 8h1v1H1ZM18 8h1v1H18ZM1 9h1v1H1ZM18 9h1v1H18ZM1 10h1v1H1ZM18 10h1v1H18ZM2 11h1v1H2ZM17 11h1v1H17ZM2 12h1v1H2ZM17 12h1v1H17ZM3 13h1v1H3ZM16 13h1v1H16ZM3 14h1v1H3ZM16 14h1v1H16ZM4 15h1v1H4ZM15 15h1v1H15ZM5 16h1v1H5ZM14 16h1v1H14ZM6 17h3v1H6ZM11 17h3v1H11ZM9 18h2v1H9Z"/>
+<path fill="#279b89" d="M13 1h1v1H13ZM7 2h2v1H7ZM11 2h1v1H11ZM17 7h1v1H17Z"/>
+<path fill="#75b759" d="M14 1h1v1H14ZM9 2h1v1H9ZM12 2h1v1H12ZM7 3h3v1H7ZM5 4h1v1H5ZM8 4h2v1H8ZM11 4h5v1H11ZM4 5h1v1H4ZM8 5h1v1H8ZM11 5h6v1H11ZM3 6h1v1H3ZM9 6h8v1H9ZM2 7h2v1H2ZM8 7h9v1H8ZM2 8h2v1H2ZM8 8h9v1H8ZM3 9h1v1H3ZM7 9h10v1H7ZM3 10h14v1H3ZM3 11h14v1H3ZM3 12h14v1H3ZM4 13h12v1H4ZM5 14h10v1H5ZM6 15h8v1H6ZM8 16h4v1H8Z"/>
+<path fill="#478047" d="M13 2h2v1H13ZM11 3h3v1H11ZM10 4h1v1H10ZM9 5h2v1H9ZM17 8h1v1H17ZM2 9h1v1H2ZM17 9h1v1H17ZM2 10h1v1H2ZM4 14h1v1H4ZM7 16h1v1H7ZM12 16h1v1H12Z"/>
+<path fill="#a4dd80" d="M5 3h2v1H5ZM10 3h1v1H10ZM4 4h1v1H4ZM6 4h2v1H6ZM3 5h1v1H3ZM5 5h3v1H5ZM4 6h2v1H4ZM7 6h2v1H7ZM4 7h1v1H4ZM7 7h1v1H7ZM4 8h4v1H4ZM4 9h3v1H4Z"/>
+<path fill="#105754" d="M14 3h1v1H14ZM17 10h1v1H17ZM15 14h1v1H15ZM5 15h1v1H5ZM14 15h1v1H14ZM6 16h1v1H6ZM13 16h1v1H13ZM9 17h2v1H9Z"/>
+<path fill="#e6ffc0" d="M6 6h1v1H6ZM5 7h2v1H5Z"/>
+</svg>

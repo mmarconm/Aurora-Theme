@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+<ns0:title xmlns:ns0="http://www.w3.org/2000/svg" id="title3262">Mesh_Section_by_Plane</ns0:title>
+  
+<ns0:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" id="metadata2789">
+    <rdf:RDF>
+      <ns2:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title>Mesh_Section_by_Plane</dc:title>
+        <ns2:license rdf:resource="" />
+        <dc:date>04-07-2020</dc:date>
+        <dc:creator>
+          <ns2:Agent>
+            <dc:title>[bitacovir]</dc:title>
+          </ns2:Agent>
+        </dc:creator>
+        <dc:rights>
+          <ns2:Agent>
+            <dc:title>FreeCAD LGPL2+</dc:title>
+          </ns2:Agent>
+        </dc:rights>
+        <dc:publisher>
+          <ns2:Agent>
+            <dc:title>FreeCAD</dc:title>
+          </ns2:Agent>
+        </dc:publisher>
+        <dc:identifier />
+        <dc:relation />
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>sphere</rdf:li>
+            <rdf:li>mesh</rdf:li>
+            <rdf:li>plane</rdf:li>
+            <rdf:li>red line</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+        <dc:description>Red section of a sphere by a plane </dc:description>
+        <dc:contributor>
+          <ns2:Agent>
+            <dc:title>Based on a jmaustpc's work</dc:title>
+          </ns2:Agent>
+        </dc:contributor>
+      </ns2:Work>
+    </rdf:RDF>
+  </ns0:metadata>
+  
+<path fill="#101214" d="M17 0h1v1H17ZM8 1h9v1H8ZM18 1h1v1H18ZM5 2h3v1H5ZM18 2h1v1H18ZM3 3h2v1H3ZM18 3h1v1H18ZM2 4h1v1H2ZM18 4h1v1H18ZM2 5h1v1H2ZM18 5h1v1H18ZM2 6h1v1H2ZM18 6h1v1H18ZM1 7h1v1H1ZM18 7h1v1H18ZM1 8h1v1H1ZM18 8h1v1H18ZM1 9h1v1H1ZM18 9h1v1H18ZM1 10h1v1H1ZM18 10h1v1H18ZM1 11h1v1H1ZM18 11h1v1H18ZM1 12h1v1H1ZM18 12h1v1H18ZM1 13h1v1H1ZM18 13h1v1H18ZM1 14h1v1H1ZM18 14h1v1H18ZM1 15h1v1H1ZM17 15h1v1H17ZM1 16h1v1H1ZM14 16h3v1H14ZM1 17h1v1H1ZM12 17h2v1H12ZM2 18h10v1H2Z"/>
+<path fill="#66a8e1" d="M17 1h1v1H17ZM10 2h2v1H10ZM17 2h1v1H17ZM5 3h3v1H5ZM13 3h1v1H13ZM17 3h1v1H17ZM5 4h1v1H5ZM17 4h1v1H17ZM3 5h1v1H3ZM15 5h1v1H15ZM17 5h1v1H17ZM3 6h1v1H3ZM16 6h2v1H16ZM2 7h2v1H2ZM17 7h1v1H17ZM17 9h1v1H17ZM16 10h2v1H16ZM2 11h1v1H2ZM14 11h4v1H14ZM2 12h1v1H2ZM12 12h6v1H12ZM2 13h1v1H2ZM9 13h9v1H9ZM2 14h1v1H2ZM4 14h13v1H4ZM2 15h1v1H2ZM4 15h13v1H4ZM2 16h1v1H2ZM4 16h7v1H4ZM3 17h3v1H3Z"/>
+<path fill="#279b89" d="M8 2h2v1H8ZM4 5h1v1H4Z"/>
+<path fill="#9dd5fa" d="M12 2h5v1H12ZM14 3h3v1H14ZM3 4h2v1H3ZM15 4h2v1H15ZM16 5h1v1H16ZM3 14h1v1H3ZM3 15h1v1H3ZM3 16h1v1H3Z"/>
+<path fill="#4279b4" d="M8 3h2v1H8ZM2 8h1v1H2ZM2 9h1v1H2ZM2 10h1v1H2ZM17 14h1v1H17ZM11 16h3v1H11ZM2 17h1v1H2ZM6 17h3v1H6Z"/>
+<path fill="#105754" d="M10 3h3v1H10ZM6 4h1v1H6ZM13 4h2v1H13ZM5 5h1v1H5ZM14 5h1v1H14ZM4 6h1v1H4ZM12 6h1v1H12ZM15 6h1v1H15ZM3 8h1v1H3ZM3 9h2v1H3ZM3 10h1v1H3ZM3 11h1v1H3ZM9 17h3v1H9Z"/>
+<path fill="#75b759" d="M7 4h3v1H7ZM12 4h1v1H12ZM6 5h1v1H6ZM10 5h2v1H10ZM8 6h1v1H8ZM4 7h6v1H4ZM11 7h4v1H11ZM5 8h3v1H5ZM10 8h3v1H10ZM14 8h1v1H14ZM5 10h1v1H5ZM7 10h3v1H7ZM11 10h1v1H11ZM5 11h1v1H5ZM7 11h2v1H7Z"/>
+<path fill="#478047" d="M10 4h2v1H10ZM7 5h3v1H7ZM12 5h2v1H12ZM5 6h3v1H5ZM9 6h3v1H9ZM13 6h2v1H13ZM10 7h1v1H10ZM15 7h1v1H15ZM4 8h1v1H4ZM8 8h2v1H8ZM13 8h1v1H13ZM15 8h1v1H15ZM5 9h9v1H5ZM4 10h1v1H4ZM6 10h1v1H6ZM10 10h1v1H10ZM4 11h1v1H4ZM6 11h1v1H6ZM9 11h1v1H9Z"/>
+<path fill="#a7b1bb" d="M16 7h1v1H16ZM15 10h1v1H15ZM11 12h1v1H11ZM8 13h1v1H8Z"/>
+<path fill="#e87936" d="M16 8h1v1H16ZM15 9h2v1H15ZM13 10h2v1H13ZM11 11h3v1H11ZM7 12h4v1H7ZM3 13h5v1H3Z"/>
+<path fill="#72808b" d="M17 8h1v1H17Z"/>
+<path fill="#923d1e" d="M14 9h1v1H14ZM12 10h1v1H12ZM10 11h1v1H10ZM3 12h4v1H3Z"/>
+</svg>
