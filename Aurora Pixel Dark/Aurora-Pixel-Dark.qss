@@ -326,3 +326,17 @@ QDialog#AuroraPalette { background: #24272b; border: 2px solid #586169; }
     background: #79d9bb; color: #172527; border-color: #a4edd5;
 }
 #AuroraPalette QPushButton:focus { border-color: #96f0d6; }
+/* Selection tools float over the model without taking keyboard focus. */
+QFrame#AuroraContext { background: #24272b; border: 2px solid #111518; border-radius: 4px; }
+#AuroraContext QLabel#ContextKind {
+    color: #91e1c7; background: #253c3b; border: 1px solid #476e66;
+    padding: 4px 7px; font-size: 12px; font-weight: bold;
+}
+#AuroraContext QToolButton {
+    min-width: 48px; padding: 3px 5px; font-size: 12px;
+    background: #30353a; border: 1px solid #17191b;
+    border-top-color: #555f65; border-left-color: #555f65; border-radius: 2px;
+}
+#AuroraContext QToolButton:hover:enabled { background: #27514e; border-color: #7cdbbc; }
+#AuroraContext QToolButton:pressed:enabled { background: #1d3937; border-color: #4a8b7d; }
+#AuroraContext QToolButton:disabled { background: #282b30; color: #939da3; }

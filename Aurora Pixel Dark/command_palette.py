@@ -55,10 +55,30 @@ class Entry:
         self.description = normalize(self.tip)
 
 
-def entries(lessons, benches):
+def movie_widget(key):
+    if key not in SURFACE:
+        return None
+    path = HELP / (SURFACE[key][1]+".gif")
+    if not path.is_file():
+        return None
+    movie = G.QMovie(str(path))
+    if not movie.isValid():
+        return None
+    widget = W.QLabel()
+    widget.setAlignment(Qt.AlignCenter)
+    movie.setParent(widget)
+    movie.jumpToFrame(0)
+    movie.setScaledSize(movie.currentPixmap().size().scaled(244,130,Qt.KeepAspectRatio))
+    widget.setMovie(movie)
+    movie.start()
+    return widget
+
+
+def entries(lessons, benches, keys=None):
     registered = set(Gui.Command.listAll())
     result = {}
-    for key in registered | set(lessons) | set(SURFACE):
+    candidates = keys if keys is not None else registered | set(lessons) | set(SURFACE)
+    for key in candidates:
         prefix = key.partition("_")[0]
         bench = MODULES.get(prefix, prefix) + "Workbench"
         if bench not in benches:
@@ -338,29 +358,16 @@ class Palette(W.QDialog):
     def show_preview(self, item):
         icon = self.icon(item)
         animated = self.owner.current("Animated")
-        if animated and item.key in SURFACE:
-            path = HELP / (SURFACE[item.key][1]+".gif")
-            if path.is_file():
-                self.preview = W.QLabel()
-                self.preview.setAlignment(Qt.AlignCenter)
-                self.movie = G.QMovie(str(path))
-                self.movie.setParent(self.preview)
-                if self.movie.isValid():
-                    self.movie.jumpToFrame(0)
-                    size = self.movie.currentPixmap().size().scaled(244,130,Qt.KeepAspectRatio)
-                    self.movie.setScaledSize(size)
-                    self.preview.setMovie(self.movie)
-                    self.movie.start()
-                else:
-                    self.clear_preview()
-        if self.preview is None:
-            if animated and item.key in self.lessons:
-                self.preview = self.lesson(self, self.lessons[item.key][0], icon)
-            else:
-                self.preview = W.QLabel()
-                self.preview.setAlignment(Qt.AlignCenter)
-                self.preview.setFixedHeight(78)
-                self.preview.setPixmap(icon.pixmap(48,48))
+        self.preview = movie_widget(item.key) if animated else None
+        if self.preview is not None:
+            self.movie = self.preview.movie()
+        elif animated and item.key in self.lessons:
+            self.preview = self.lesson(self, self.lessons[item.key][0], icon)
+        else:
+            self.preview = W.QLabel()
+            self.preview.setAlignment(Qt.AlignCenter)
+            self.preview.setFixedHeight(78)
+            self.preview.setPixmap(icon.pixmap(48,48))
         self.art.addWidget(self.preview)
 
     def describe(self, *_):
@@ -423,7 +430,7 @@ class Palette(W.QDialog):
         self.accept()
         C.QTimer.singleShot(0, lambda: self.dispatch(item))
 
-    def dispatch(self, item):
+    def dispatch(self, item, guard=None):
         if not self.running or not self.owner.active() or W.QApplication.activeModalWidget():
             return
         try:
@@ -433,6 +440,8 @@ class Palette(W.QDialog):
                 Gui.activateWorkbench(item.bench)
             if item.bench and Gui.activeWorkbench().name() != item.bench:
                 raise RuntimeError("Could not activate " + item.group)
+            if guard is not None and not guard():
+                raise RuntimeError("Selection changed. Select the geometry again.")
             cmd = Gui.Command.get(item.key)
             if not cmd or not cmd.isActive():
                 raise RuntimeError("Unavailable for the current document or selection.")

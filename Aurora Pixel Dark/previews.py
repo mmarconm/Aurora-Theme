@@ -212,7 +212,7 @@ class Previews(QtCore.QObject):
             self.show_card(obj, lesson)
         return self.card is not None
 
-    def show_card(self, button, lesson):
+    def show_card(self, button, lesson, media=None):
         self.dismiss()
         W.QToolTip.hideText()
         self.button = button
@@ -230,7 +230,7 @@ class Previews(QtCore.QObject):
         title.setWordWrap(True)
         title.setObjectName("AuroraHeading")
         layout.addWidget(title)
-        layout.addWidget(Lesson(card, lesson[0], button.icon()))
+        layout.addWidget(media or Lesson(card, lesson[0], button.icon()))
         note = W.QLabel()
         note.setTextFormat(Qt.PlainText)
         note.setText(lesson[1])
@@ -251,7 +251,7 @@ class Previews(QtCore.QObject):
         limits = button.screen().availableGeometry()
         if card.height() > limits.height() or card.width() > limits.width():
             self.dismiss()
-            return
+            return False
         pos = button.mapToGlobal(QtCore.QPoint(0,0))
         x = min(pos.x(), limits.right()-card.width()+1)
         y = pos.y()+button.height()+5
@@ -259,6 +259,7 @@ class Previews(QtCore.QObject):
             y = pos.y()-card.height()-5
         card.move(max(limits.left(),x),max(limits.top(),y))
         card.show()
+        return True
 
     def dismiss(self):
         card, self.card, self.button = self.card, None, None

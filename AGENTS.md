@@ -103,3 +103,9 @@ Isolated Windows FreeCAD 26.3 with simulated Qt keys and cursor positions verifi
 command_palette.py searches registered command metadata and known lesson IDs for available workbenches. Keep indexing free of workbench activation. Resolve native commands by ID again at dispatch and guard switches during edits or tasks. Keep the QDialog, shortcut and preview lifetime scoped to PixelSettings. Reuse the lesson renderer and optional Surface Offset GIFs without importing the extension. Ctrl+Shift+P belongs to Std_SendToPythonConsole on Windows 26.3.
 
 Windows FreeCAD 26.3 isolated offscreen profile. Verified Ctrl+Alt+P, arrows, Escape, PartDesign to Part with Part_Box, disabled Part_Cut, Std_ViewFitAll with selection, Surface Offset preview, empty results, saved history and favorites, menu-only mode and shortcut cleanup on theme changes. Check desktop shortcuts and extension commands on Fedora manually.
+
+## Pixel Dark 2.4
+
+context_toolbar.py observes selection changes and uses the same command lookup, previews and guarded execution as the palette. Keep manual activation by default. Preserve Sketcher's Q sequences. Check the ordered document, object and subelement references before and after workbench activation. Stop the selection observer, timers and event filter on theme exit. Never modify geometry from hover or selection callbacks.
+
+Isolated Windows FreeCAD 26.3 verified manual and automatic opening, Escape, disabled mode, edge, planar and cylindrical face, sketch and two-solid suggestions, an optional Surface Offset GIF, Cut operand order in both directions on temporary objects, edit mode exclusion and controller changes. Verify Fedora Flatpak, physical shortcuts, third-party commands and linked subobjects manually.

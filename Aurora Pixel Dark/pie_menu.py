@@ -264,7 +264,7 @@ class PieMenu(C.QObject):
             bar.setMaximumHeight(high)
             bar.setMinimumHeight(low)
 
-    def context(self):
+    def context(self, allow_tree=False):
         if (not self.area or not self.owner.active() or self.app.activeModalWidget()
                 or self.app.activePopupWidget() or self.app.mouseButtons() != Qt.NoButton):
             return None
@@ -273,7 +273,8 @@ class PieMenu(C.QObject):
             return None
         view = sub.widget()
         focus = self.app.focusWidget()
-        if focus not in (sub, view) and not (focus and view.isAncestorOf(focus) and
+        tree = allow_tree and focus and focus.inherits("Gui::TreeWidget")
+        if not tree and focus not in (sub, view) and not (focus and view.isAncestorOf(focus) and
                 (focus.inherits("Gui::View3DInventorViewer") or focus.inherits("QOpenGLWidget"))):
             return None
         doc = Gui.activeDocument()

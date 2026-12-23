@@ -10,7 +10,8 @@ ROOT = Path(__file__).parent
 FONTS = {"Pixelify Sans": "pixelifysans.ttf", "Jersey 10": "jersey10.ttf"}
 PIE = runpy.run_path(str(ROOT / "pie_menu.py"))
 PALETTE = runpy.run_path(str(ROOT / "command_palette.py"))
-DEFAULTS = {**PIE["DEFAULTS"], "PaletteShortcut": PALETTE["SHORTCUTS"][0],
+CONTEXT = runpy.run_path(str(ROOT / "context_toolbar.py"))
+DEFAULTS = {**CONTEXT["DEFAULTS"], **PIE["DEFAULTS"], "PaletteShortcut": PALETTE["SHORTCUTS"][0],
             "Icon Size": 20, "Typography": "Inter", "Icon Palette": "Steel", "Animated": True}
 
 
@@ -34,6 +35,7 @@ class PixelSettings(QtCore.QObject):
         self.tips = previews["Previews"](self)
         self.pie = PIE["PieMenu"](self)
         self.palette = PALETTE["Palette"](self, previews, PIE["workbenches"])
+        self.context_bar = CONTEXT["ContextToolbar"](self, PALETTE)
         self.menu.addSeparator()
         for family, file in FONTS.items():
             if family not in QtGui.QFontDatabase().families():
@@ -112,6 +114,8 @@ class PixelSettings(QtCore.QObject):
                 self.prefs.SetString(key.replace(" ", ""), value)
         if "PaletteShortcut" in changes:
             self.palette.configure()
+        if CONTEXT["DEFAULTS"].keys() & changes.keys():
+            self.context_bar.configure()
         if PIE["DEFAULTS"].keys() & changes.keys():
             self.pie.configure()
         if "Icon Palette" in changes:
@@ -169,6 +173,7 @@ class PixelSettings(QtCore.QObject):
 
     def stop(self):
         self.timer.stop()
+        self.context_bar.stop()
         self.palette.stop()
         self.pie.stop()
         self.tips.stop()
@@ -204,6 +209,8 @@ class SettingsDialog(QtWidgets.QDialog):
         self.pie = PIE["PieOptions"]()
         tabs.addTab(appearance, "Appearance")
         tabs.addTab(self.pie, "Pie Menu")
+        self.context_bar = CONTEXT["Options"]()
+        tabs.addTab(self.context_bar, "Contextual Toolbar")
         layout = QtWidgets.QVBoxLayout(appearance)
         layout.setContentsMargins(12, 12, 12, 12)
         layout.setSpacing(16)
@@ -265,6 +272,7 @@ class SettingsDialog(QtWidgets.QDialog):
         outer.addLayout(buttons)
 
     def populate(self, values):
+        self.context_bar.populate(values)
         self.pie.populate(values)
         self.shortcut.setCurrentText(values["PaletteShortcut"])
         size = values["Icon Size"]
@@ -299,7 +307,12 @@ class SettingsDialog(QtWidgets.QDialog):
         if shortcut != self.owner.current("PaletteShortcut") and PALETTE["conflict"](shortcut):
             QtWidgets.QMessageBox.warning(self, "Command Palette", "This shortcut is already in use.")
             return
-        changes = {**pie, "PaletteShortcut": shortcut, "Typography": self.typeface.currentText(),
+        context = self.context_bar.values()
+        key = context["ContextShortcut"]
+        if key != self.owner.current("ContextShortcut") and PALETTE["conflict"](key):
+            QtWidgets.QMessageBox.warning(self, "Contextual Toolbar", "This shortcut is already in use.")
+            return
+        changes = {**pie, **context, "PaletteShortcut": shortcut, "Typography": self.typeface.currentText(),
                    "Icon Palette": "Steel" if self.steel_button.isChecked() else "Original",
                    "Animated": self.animated.isChecked()}
         if self.sizes.checkedId() > 0:
