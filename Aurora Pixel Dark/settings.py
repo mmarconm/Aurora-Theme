@@ -17,6 +17,56 @@ DEFAULTS = {**STYLE["DEFAULTS"], **CONTEXT["DEFAULTS"], **PIE["DEFAULTS"], "Pale
             "Icon Size": 20, "Typography": "Inter", "Icon Palette": "Steel", "Animated": True}
 
 
+class DimensionEditors(QtCore.QObject):
+    """Repair collapsed no-button quantity editors in the 3D view only."""
+
+    def __init__(self, owner):
+        super().__init__(owner)
+        self.pending = set()
+        self.timer = QtCore.QTimer(self)
+        self.timer.setSingleShot(True)
+        self.timer.timeout.connect(self.fit)
+        QtWidgets.QApplication.instance().installEventFilter(self)
+
+    def eventFilter(self, obj, event):
+        if (event.type() in (QtCore.QEvent.Show, QtCore.QEvent.Resize, QtCore.QEvent.PaletteChange)
+                and isinstance(obj, QtWidgets.QLineEdit) and obj.objectName() == "qt_spinbox_lineedit"):
+            box = obj.parentWidget()
+            if (box and box.inherits("Gui::QuantitySpinBox")
+                    and box.buttonSymbols() == QtWidgets.QAbstractSpinBox.NoButtons
+                    and box.parentWidget() and box.parentWidget().parentWidget()
+                    and box.parentWidget().parentWidget().inherits("Gui::View3DInventor")):
+                self.pending.add(obj)
+                if not self.timer.isActive():
+                    self.timer.start(0)
+        return False
+
+    def fit(self):
+        pending, self.pending = self.pending, set()
+        for edit in pending:
+            try:
+                box = edit.parentWidget()
+                if not box or not edit.isVisible():
+                    continue
+                # Qt can reset the internal edit to one pixel on each unit/width change.
+                if edit.width() < box.width() - 8:
+                    edit.setGeometry(box.rect().adjusted(2, 1, -2, -1))
+                palette = edit.palette()
+                role = QtGui.QPalette.Text
+                if palette.color(role).lightness() < 110:
+                    palette.setColor(role, QtGui.QColor("#f5f7fa"))
+                    edit.setPalette(palette)
+            except RuntimeError:
+                # The drawing command may have ended before the queued update.
+                continue
+
+    def stop(self):
+        QtWidgets.QApplication.instance().removeEventFilter(self)
+        self.timer.stop()
+        self.pending.clear()
+
+
+
 class PixelSettings(QtCore.QObject):
     def __init__(self, active, refresh_icons):
         self.window = Gui.getMainWindow()
@@ -28,11 +78,13 @@ class PixelSettings(QtCore.QObject):
         self.prefs = App.ParamGet("User parameter:BaseApp/Preferences/AuroraPixel")
         self.menu = QtWidgets.QMenu("Aurora", self.window)
         self.menu.setObjectName("AuroraPixelMenu")
+        self.dimensions = DimensionEditors(self)
         self.items = {}
         self.dialog = None
         self.menu.addAction("Aurora Settings…").triggered.connect(self.configure)
         self.home = runpy.run_path(str(ROOT / "welcome.py"))["StartPage"](self)
         self.menu.addAction("Aurora Start").triggered.connect(self.home.open)
+        self.panels = runpy.run_path(str(ROOT / "panels.py"))["Panels"](self)
         self.smart_tree = runpy.run_path(str(ROOT / "smart_tree.py"))["SmartTree"](self, PALETTE["blocked"])
         self.menu.addSeparator()
         previews = runpy.run_path(str(ROOT / "previews.py"))
@@ -157,7 +209,7 @@ class PixelSettings(QtCore.QObject):
 
     def dock_titles(self, enabled):
         # Keep dragging and the three FreeCAD controls on tabbed docks.
-        for name in ("Model", "Tasks"):
+        for name in ("Model", "Tasks", "Selection view"):
             dock = self.window.findChild(QtWidgets.QDockWidget, name)
             title = dock.titleBarWidget() if dock else None
             if title is None or title.objectName() != "OverlayTitle":
@@ -186,6 +238,8 @@ class PixelSettings(QtCore.QObject):
 
     def stop(self):
         self.timer.stop()
+        self.dimensions.stop()
+        self.panels.stop()
         self.smart_tree.stop()
         self.context_bar.stop()
         self.palette.stop()

@@ -7,7 +7,7 @@ import FreeCADGui as Gui
 Qt = C.Qt
 EVENT = C.QEvent
 KEYS = {"Tab": Qt.Key_Tab, "F6": Qt.Key_F6, "F7": Qt.Key_F7, "F8": Qt.Key_F8}
-SMART_KEYS = ("Shift+Tab", "Ctrl+Alt+Space", "Disabled")
+SMART_KEYS = ("Ctrl+Space", "Shift+Space", "Shift+Tab", "Ctrl+Alt+Space", "Disabled")
 PREFERRED = ("PartDesign", "Part", "Surface", "Assembly", "SurfaceOffset",
              "Curves", "Draft", "Sketcher", "TechDraw", "Spreadsheet", "Mesh")
 DEFAULTS = {"SmartShortcut": SMART_KEYS[0], "PieEnabled": True, "PieShortcut": "Tab", "PieRadius": 140,
@@ -50,7 +50,7 @@ class PieOptions(W.QWidget):
         form.addRow("Workbenches", self.shortcut)
         self.smart = W.QComboBox()
         self.smart.addItems(SMART_KEYS)
-        self.smart.setToolTip("Hold in the 3D view, point at a tool and release to run it.")
+        self.smart.setToolTip("Press once in the 3D view, then click a tool. Esc or click outside to cancel.")
         form.addRow("Smart Pie Menu", self.smart)
         sizes = W.QHBoxLayout()
         self.radius = W.QSpinBox()
@@ -81,7 +81,7 @@ class PieOptions(W.QWidget):
             grid.addWidget(combo, i%4, 2*(i//4)+1)
             self.slots.append(combo)
         form.addRow(grid)
-        tip = W.QLabel("Hold the shortcut and release over a tool or workbench. Return to the center or press Esc to cancel.")
+        tip = W.QLabel("Workbenches: hold and release. Smart Pie: press once, then click a tool. Press Esc or click outside to cancel.")
         tip.setWordWrap(True)
         form.addRow(tip)
 
@@ -123,7 +123,9 @@ class Wheel(W.QWidget):
     def __init__(self, window, items, active, pos, radius, size, animate, colors):
         super().__init__(window)
         self.setObjectName("AuroraWheel")
-        self.setAttribute(Qt.WA_TransparentForMouseEvents)
+        self.setAttribute(Qt.WA_TransparentForMouseEvents, active is not None)
+        self.setMouseTracking(active is None)
+        self.pressed = -1
         self.setAttribute(Qt.WA_NoSystemBackground)
         self.setFocusPolicy(Qt.NoFocus)
         self.items = items
@@ -154,7 +156,7 @@ class Wheel(W.QWidget):
         index = -1
         distance = hypot(delta.x(), delta.y())
         in_range = self.active is not None or distance <= self.radius
-        if in_range and (pos-self.origin).manhattanLength() > 5 and distance > self.dead:
+        if in_range and distance > self.dead and (self.active is None or (pos-self.origin).manhattanLength() > 5):
             angle = atan2(delta.x(), -delta.y())
             index = int((angle/(2*pi)*count + .5) % count)
         if index != self.selected:
@@ -214,7 +216,7 @@ class Wheel(W.QWidget):
             painter.drawEllipse(C.QPoint(),h,h)
             chosen = self.items[self.selected] if self.selected >= 0 else None
             title = chosen[1] if chosen else ("Tools" if self.active is None else "Aurora")
-            action = "Run" if self.active is None else "Switch"
+            action = "Click to run" if self.active is None else "Switch"
             hint = (action if chosen[3] else "Unavailable") if chosen else "Cancel"
             if chosen and chosen[0] == self.active:
                 hint = "Active"
@@ -277,9 +279,10 @@ class PieMenu(C.QObject):
             bar.setMaximumHeight(high)
             bar.setMinimumHeight(low)
 
-    def context(self, allow_tree=False, tools=False):
+    def context(self, allow_tree=False, tools=False, right_click=False):
         if (not self.area or not self.owner.active() or self.app.activeModalWidget()
-                or self.app.activePopupWidget() or self.app.mouseButtons() != Qt.NoButton):
+                or self.app.activePopupWidget() or (self.app.mouseButtons() != Qt.NoButton
+                and not (right_click and self.app.mouseButtons() == Qt.RightButton))):
             return None
         sub = self.area.activeSubWindow()
         if not sub or not sub.widget() or not sub.widget().inherits("Gui::View3DInventor"):
@@ -348,9 +351,9 @@ class PieMenu(C.QObject):
             self.wheel = None
             self.view = None
 
-    def finish(self):
+    def finish(self, pos=None):
         wheel = self.wheel
-        wheel.point(G.QCursor.pos())
+        wheel.point(G.QCursor.pos() if pos is None else pos)
         choice = wheel.items[wheel.selected] if wheel.selected >= 0 else None
         view, commands = self.view, self.commands
         self.cancel()
@@ -377,6 +380,10 @@ class PieMenu(C.QObject):
         if shortcut == "Shift+Tab":
             match = (event.key() in (Qt.Key_Tab, Qt.Key_Backtab)
                      and event.modifiers() == Qt.ShiftModifier)
+        elif shortcut == "Shift+Space":
+            match = event.key() == Qt.Key_Space and event.modifiers() == Qt.ShiftModifier
+        elif shortcut == "Ctrl+Space":
+            match = event.key() == Qt.Key_Space and event.modifiers() == Qt.ControlModifier
         elif shortcut == "Ctrl+Alt+Space":
             match = event.key() == Qt.Key_Space and event.modifiers() == (Qt.ControlModifier | Qt.AltModifier)
         else:
@@ -387,8 +394,10 @@ class PieMenu(C.QObject):
         if lookup and lookup(shortcut):
             return False
         seq = G.QKeySequence(shortcut)
-        return not any(seq in a.shortcuts() for a in self.window.findChildren(G.QAction)) and not any(
-            s.key() == seq for s in self.window.findChildren(G.QShortcut))
+        # Qt routes active QShortcuts before KeyPress. Hidden editors can own
+        # Ctrl+Space without claiming that key in the 3D viewer.
+        return not any(a.isEnabled() and seq in a.shortcuts()
+                       for a in self.window.findChildren(G.QAction))
 
     def eventFilter(self, obj, event):
         kind = event.type()
@@ -405,15 +414,35 @@ class PieMenu(C.QObject):
                 self.cancel()
                 App.Console.PrintWarning(f"Aurora Pie Menu: {exc}\n")
                 return False
-        if kind in (EVENT.KeyPress, EVENT.KeyRelease):
-            if self.commands:
-                if event.key() in (Qt.Key_Shift, Qt.Key_Control, Qt.Key_Alt) and kind == EVENT.KeyRelease:
+        if self.commands:
+            wheel = self.wheel
+            if kind in (EVENT.MouseButtonPress, EVENT.MouseButtonRelease) and isinstance(obj, W.QWidget):
+                pos = event.globalPos()
+                wheel.point(pos)
+                if kind == EVENT.MouseButtonPress:
+                    if event.button() != Qt.LeftButton or wheel.selected < 0:
+                        self.cancel()
+                    else:
+                        wheel.pressed = wheel.selected
+                elif event.button() == Qt.LeftButton and wheel.pressed >= 0:
+                    if wheel.pressed == wheel.selected and wheel.items[wheel.selected][3]:
+                        self.finish(pos)
+                    else:
+                        wheel.pressed = -1
+                return True
+            if kind == EVENT.MouseButtonPress:
+                return False  # Wait for the QWidget event after the native window event.
+            if kind == EVENT.KeyRelease:
+                return event.key() in (Qt.Key_Tab, Qt.Key_Backtab, Qt.Key_Space)
+            if kind == EVENT.KeyPress:
+                if event.key() in (Qt.Key_Shift, Qt.Key_Control, Qt.Key_Alt):
                     return False
-                match = (event.key() in (Qt.Key_Tab, Qt.Key_Backtab) if self.options["SmartShortcut"] == "Shift+Tab"
-                         else event.key() == Qt.Key_Space)
-            else:
-                match = event.key() == self.key
-            if match:
+                if event.isAutoRepeat():
+                    return True
+                self.cancel()
+                return True
+        if kind in (EVENT.KeyPress, EVENT.KeyRelease):
+            if event.key() == self.key:
                 if kind == EVENT.KeyRelease and not event.isAutoRepeat():
                     self.finish()
                 return True

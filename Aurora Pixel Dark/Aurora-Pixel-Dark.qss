@@ -66,6 +66,8 @@ QDockWidget::title, QHeaderView::section, QSint--ActionGroup QFrame[class="heade
     background: #43464a; color: #ebebea; padding: 4px 6px; font-weight: bold;
 }
 QMainWindow::separator, QSplitter::handle { background: #202020; width: 5px; height: 5px; }
+/* Blend side dock grips into the viewport without shrinking their drag area. */
+QMainWindow::separator:vertical:!hover { background: #202124; border: none; }
 QMainWindow::separator:hover, QSplitter::handle:hover { background: #7cdbbc; }
 QGroupBox { border: 1px solid #54585c; margin-top: 9px; padding-top: 8px; }
 QGroupBox::title { subcontrol-origin: margin; left: 7px; padding: 0 4px; }
@@ -351,3 +353,78 @@ QWidget#SmartPanel { background: #292b30; }
 #SmartTitle QLabel { color: #ebeff3; font-weight: bold; }
 #SmartTitle QToolButton { background: transparent; border: none; padding: 0; }
 #SmartTitle QToolButton:hover { background: #515960; }
+
+/* In-view dimensions have no step buttons. */
+Gui--View3DInventor Gui--QuantitySpinBox {
+    padding: 1px 2px; color: #f5f7fa; background: #1c2024;
+}
+
+/* Slim dock tabs and property rows. Leave document and workbench tabs alone. */
+QMainWindow > QTabBar, QTabWidget#propertyTab QTabBar { background: #25272b; border: none; }
+QMainWindow > QTabBar::tab, QTabWidget#propertyTab QTabBar::tab {
+    background: #25272b; color: #c4cbd2; border: none; border-radius: 0;
+    border-bottom: 2px solid transparent; padding: 6px 9px;
+}
+QMainWindow > QTabBar::tab:hover, QTabWidget#propertyTab QTabBar::tab:hover {
+    background: #32353a; color: #ffffff;
+}
+QDockWidget#Model Gui--TreeWidget, QDockWidget#Model Gui--PropertyEditor--PropertyEditor,
+QDockWidget#AuroraSmartTree QTreeWidget, Gui--DockWnd--SelectionView QTreeWidget, Gui--DockWnd--SelectionView QListWidget {
+    background: #222427; alternate-background-color: #222427; border: none;
+    gridline-color: #222427; color: #dee2e6;
+}
+QDockWidget#Model Gui--TreeWidget::item, #SmartPanel QTreeWidget::item,
+Gui--DockWnd--SelectionView QTreeWidget::item, Gui--DockWnd--SelectionView QListWidget::item {
+    min-height: 21px; padding: 3px 0;
+}
+QDockWidget#Model Gui--TreeWidget Gui--ExpLineEdit {
+    padding: 0 5px; margin: 0; border-radius: 3px;
+    font-size: 13px; background: #1b1d20; color: #f8fafb;
+}
+QDockWidget#Model Gui--PropertyEditor--PropertyEditor {
+    qproperty-itemBackground: #222427;
+    qproperty-groupBackground: #2d3035; qproperty-groupTextColor: #ecf0f4;
+}
+QDockWidget#Model Gui--PropertyEditor--PropertyEditor::item { padding: 4px 5px; }
+QDockWidget#Model QTabWidget::pane { border: none; }
+QWidget#OverlayTitle[auroraTabbed="true"] { background: #25272b; }
+QDockWidget#Tasks QGroupBox {
+    background: transparent; border: none; border-top: 1px solid #41444a;
+    margin-top: 9px; padding-top: 6px;
+}
+QDockWidget#Tasks QGroupBox::title { color: #e4e8ed; padding: 0 5px; left: 2px; }
+QDockWidget#Tasks QFrame[class="content"], QDockWidget#Tasks QScrollArea { border: none; }
+QDockWidget#Tasks QFrame[class="header"] { background: #33363b; border: none; padding: 0; }
+QDockWidget#Tasks QDialogButtonBox QPushButton { padding: 5px 14px; border: 1px solid #464b51; }
+QDockWidget#Tasks QComboBox, QDockWidget#Tasks QAbstractSpinBox {
+    border-radius: 3px; background: #1e2024; border-color: #43474f;
+}
+#Gui__TaskTransformDialog QGroupBox { margin-top: 7px; padding-top: 4px; }
+#Gui__TaskTransformDialog QGroupBox#transformOriginGroupBox,
+#Gui__TaskTransformDialog QGroupBox#groupBox { margin: 0; padding: 0; border: none; }
+#Gui__TaskTransformDialog QLabel#xPositionLabel, #Gui__TaskTransformDialog QLabel#xRotationLabel { color: #ff8181; }
+#Gui__TaskTransformDialog QLabel#yPositionLabel, #Gui__TaskTransformDialog QLabel#yRotationLabel { color: #8adc9c; }
+#Gui__TaskTransformDialog QLabel#zPositionLabel, #Gui__TaskTransformDialog QLabel#zRotationLabel { color: #84baff; }
+QDockWidget#Tasks QToolButton#AuroraFold, QDockWidget#Tasks QToolButton#AuroraPin {
+    border: none; padding: 4px; background: transparent; color: #e2e7ed;
+}
+QDockWidget#Tasks QToolButton#AuroraFold:hover, QDockWidget#Tasks QToolButton#AuroraPin:hover { background: #41464e; }
+
+
+QDockWidget#Tasks Gui--TaskTransform { border: none; background: #292b30; }
+QDockWidget#Tasks QWidget#Gui__TaskTransformDialog { background: #292b30; }
+QDockWidget#Tasks QToolButton#AuroraFold { text-align: left; font-weight: bold; }
+QDockWidget#Tasks QDialogButtonBox QPushButton { border-radius: 4px; }
+
+Gui--DockWnd--SelectionView { background: #222427; }
+Gui--DockWnd--SelectionView QLineEdit {
+    margin: 5px; padding: 5px 7px; border-radius: 3px; border: 1px solid #41464e; background: #191b1e;
+}
+Gui--DockWnd--SelectionView QToolButton {
+    padding: 4px; border-radius: 3px; border: none; background: #30343a;
+}
+Gui--DockWnd--SelectionView QToolButton:hover { background: #424850; }
+Gui--DockWnd--SelectionView QCheckBox { padding: 6px; }
+Gui--DockWnd--SelectionView QLabel { padding: 4px 7px; color: #c4cbd2; font-weight: bold; }
+Gui--DockWnd--SelectionView QListWidget::item { padding: 4px 7px; }
+Gui--DockWnd--SelectionView QListWidget::item:hover:!selected { background: #30343a; }

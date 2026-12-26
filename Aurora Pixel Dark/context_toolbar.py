@@ -7,7 +7,7 @@ Qt = C.Qt
 E = C.QEvent
 MODES = ("Manual", "Automatic", "Disabled")
 KEYS = {"Shift+Q": Qt.ShiftModifier, "Ctrl+Alt+Q": Qt.ControlModifier | Qt.AltModifier}
-DEFAULTS = {"ContextMode": MODES[0], "ContextShortcut": "Shift+Q"}
+DEFAULTS = {"ContextMode": MODES[0], "ContextShortcut": "Shift+Q", "ContextRightClick": True}
 CAPTIONS = {
     "PartDesign_NewSketch": "Sketch", "Sketcher_NewSketch": "Sketch",
     "Part_RuledSurface": "Ruled", "Part_Offset": "3D Offset", "Part_XOR": "XOR",
@@ -111,9 +111,11 @@ class Options(W.QWidget):
         self.shortcut.addItems(list(KEYS))
         form.addRow("Activation", self.mode)
         form.addRow("Shortcut", self.shortcut)
+        self.mouse = W.QCheckBox("Shift + Right Click in the 3D view")
+        form.addRow("Mouse", self.mouse)
         for text in (
                 "Manual   ·   Select geometry in the 3D view or Model tree and press the shortcut.",
-                "Automatic   ·   Show tools after a short pause in selection. The shortcut still works.",
+                "Automatic   ·   Show tools along the bottom of the view, or at the top if you select near the bottom.",
                 "Hover for help. Click a tool to run it in its workbench. Press Esc to dismiss.",
                 "Tools depend on your selection and installed workbenches. Leave edit mode before using the toolbar."):
             label = W.QLabel(text)
@@ -121,11 +123,13 @@ class Options(W.QWidget):
             form.addRow(label)
 
     def populate(self, values):
+        self.mouse.setChecked(values["ContextRightClick"])
         self.mode.setCurrentText(values["ContextMode"])
         self.shortcut.setCurrentText(values["ContextShortcut"])
 
     def values(self):
-        return {"ContextMode": self.mode.currentText(), "ContextShortcut": self.shortcut.currentText()}
+        return {"ContextMode": self.mode.currentText(), "ContextShortcut": self.shortcut.currentText(),
+                "ContextRightClick": self.mouse.isChecked()}
 
 
 class ContextToolbar(C.QObject):
@@ -141,6 +145,11 @@ class ContextToolbar(C.QObject):
         self.pending = C.QTimer(self)
         self.pending.setSingleShot(True)
         self.pending.timeout.connect(self.open)
+        self.anchor = None
+        self.right_view = None
+        self.suppress = C.QTimer(self)
+        self.suppress.setSingleShot(True)
+        self.suppress.timeout.connect(self.clear_mouse)
         self.action = owner.menu.addAction("Contextual Toolbar")
         self.action.triggered.connect(self.from_menu)
         self.configure()
@@ -152,12 +161,19 @@ class ContextToolbar(C.QObject):
 
     def configure(self):
         self.dismiss()
+        self.clear_mouse()
+        self.mouse = self.owner.current("ContextRightClick")
         self.mode = self.owner.current("ContextMode")
         self.shortcut = self.owner.current("ContextShortcut")
         self.action.setVisible(self.mode != "Disabled")
         self.action.setText(f"Contextual Toolbar    {self.shortcut}")
 
+    def clear_mouse(self):
+        self.suppress.stop()
+        self.right_view = None
+
     def from_menu(self):
+        self.anchor = None
         self.pending.start(0)
 
     def changed(self, *args):
@@ -165,6 +181,7 @@ class ContextToolbar(C.QObject):
             return
         self.dismiss()
         if self.mode == "Automatic" and not self.owner.pie.wheel:
+            self.anchor = G.QCursor.pos()
             self.pending.start(320)
 
     addSelection = changed
@@ -180,7 +197,8 @@ class ContextToolbar(C.QObject):
             if self.mode == "Automatic":
                 self.pending.start(140)
             return False
-        if not self.owner.pie.context(allow_tree=True):
+        view = self.owner.pie.context(allow_tree=True)
+        if not view:
             return False
         try:
             stamp = signature()
@@ -195,18 +213,19 @@ class ContextToolbar(C.QObject):
             items = [entries[key] for key in keys if key in entries]
             if not items:
                 return False
+            anchor = self.anchor
             self.dismiss()
             self.owner.tips.dismiss()
             palette.icons.clear()
             palette.benches = benches
-            self.build(title, items, stamp, active)
+            self.build(title, items, stamp, active, view, anchor)
             return True
         except Exception as exc:
             self.dismiss()
             App.Console.PrintWarning(f"Aurora Contextual Toolbar: {exc}\n")
             return False
 
-    def build(self, title, items, stamp, active):
+    def build(self, title, items, stamp, active, view, anchor):
         panel = self.panel = W.QFrame(self.window)
         panel.setObjectName("AuroraContext")
         panel.setFocusPolicy(Qt.NoFocus)
@@ -219,7 +238,8 @@ class ContextToolbar(C.QObject):
         lines = W.QVBoxLayout()
         lines.setSpacing(3)
         layout.addLayout(lines)
-        space = self.window.width() - kind.sizeHint().width() - 40
+        bounds = C.QRect(view.mapTo(self.window, C.QPoint()), view.size()).adjusted(12, 12, -12, -12)
+        space = bounds.width() - kind.sizeHint().width() - 40
         line = None
         used = 0
         for item in items:
@@ -249,12 +269,18 @@ class ContextToolbar(C.QObject):
             used += width
             line.addWidget(button)
         panel.adjustSize()
-        pos = self.window.mapFromGlobal(G.QCursor.pos())
-        x = min(pos.x()-panel.width()//2, self.window.width()-panel.width()-4)
-        y = pos.y()+20
-        if y+panel.height() > self.window.height()-4:
-            y = pos.y()-panel.height()-16
-        panel.move(max(4,x),max(4,y))
+        pos = self.window.mapFromGlobal(anchor if anchor is not None else G.QCursor.pos())
+        if anchor is not None:
+            x = bounds.center().x() - panel.width() // 2
+            y = bounds.bottom() - panel.height()
+            if pos.y() > y - 60:
+                y = bounds.top()
+        else:
+            x = pos.x() - panel.width() // 2
+            y = pos.y() + 32
+            if y + panel.height() > bounds.bottom():
+                y = pos.y() - panel.height() - 32
+        panel.move(max(bounds.left(), min(x, bounds.right() - panel.width())), max(bounds.top(), y))
         panel.show()
         panel.raise_()
         self.reveal = C.QPropertyAnimation(panel,b"pos",panel)
@@ -278,6 +304,27 @@ class ContextToolbar(C.QObject):
 
     def eventFilter(self, obj, event):
         kind = event.type()
+        if self.right_view is not None:
+            if kind in (E.ApplicationDeactivate, E.WindowDeactivate):
+                self.clear_mouse()
+            elif kind == E.ContextMenu and isinstance(obj, W.QWidget):
+                if obj == self.right_view or self.right_view.isAncestorOf(obj):
+                    return True
+            elif kind == E.MouseButtonRelease and event.button() == Qt.RightButton and isinstance(obj, W.QWidget):
+                if not self.suppress.isActive():
+                    self.suppress.start(200)
+                    self.from_menu()
+                    return True
+            elif kind == E.MouseButtonPress and self.suppress.isActive():
+                self.clear_mouse()
+        if (kind == E.MouseButtonPress and self.mouse and self.mode != "Disabled"
+                and event.button() == Qt.RightButton and event.modifiers() == Qt.ShiftModifier
+                and isinstance(obj, W.QWidget) and not self.owner.pie.wheel):
+            view = self.owner.pie.context(allow_tree=True, right_click=True)
+            if view and (obj == view or view.isAncestorOf(obj)) and signature():
+                self.dismiss()
+                self.right_view = view
+                return True
         if kind == E.KeyPress:
             if event.key() in (Qt.Key_Shift, Qt.Key_Control, Qt.Key_Alt):
                 return False
@@ -288,6 +335,7 @@ class ContextToolbar(C.QObject):
                 if self.panel:
                     self.dismiss()
                     return True
+                self.anchor = None
                 return self.open()
             if self.panel or self.pending.isActive():
                 visible = self.panel is not None
@@ -313,6 +361,7 @@ class ContextToolbar(C.QObject):
 
     def dismiss(self, *args):
         self.pending.stop()
+        self.anchor = None
         if self.panel:
             if self.owner.tips.button in self.buttons:
                 self.owner.tips.dismiss()
@@ -323,6 +372,7 @@ class ContextToolbar(C.QObject):
 
     def stop(self):
         self.running = False
+        self.clear_mouse()
         self.dismiss()
         Gui.Selection.removeObserver(self)
         self.app.removeEventFilter(self)

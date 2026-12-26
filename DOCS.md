@@ -1,19 +1,19 @@
 # Aurora Theme user guide
 
-**Version 2.7.0** · [Installation](README.md#installation) · [Updating](README.md#updating) · [Removal](README.md#removal)
+**Version 2.8.0** · [Installation](README.md#installation) · [Updating](README.md#updating) · [Removal](README.md#removal)
 
 Aurora installs three themes together. Choose **Aurora Pixel Dark** for the shortcuts and previews in this guide, **Aurora Modern** for grouped toolbars, or **Aurora Theme** for light panels and a graphite viewport. Keep all three folders together.
 
-[First model](#first-model) · [Smart Tree](#smart-tree) · [Pie Menu](#pie-menu) · [Smart Pie Menu](#smart-pie-menu) · [Command Palette](#command-palette) · [Contextual Toolbar](#contextual-toolbar) · [Appearance](#appearance) · [Aurora Start](#aurora-start) · [Modern](#aurora-modern) · [Troubleshooting](#troubleshooting)
+[First model](#first-model) · [Smart Tree](#smart-tree) · [Pie Menu](#pie-menu) · [Smart Pie Menu](#smart-pie-menu) · [Command Palette](#command-palette) · [Contextual Toolbar](#contextual-toolbar) · [Compact panels](#compact-panels) · [Appearance](#appearance) · [Aurora Start](#aurora-start) · [Modern](#aurora-modern) · [Troubleshooting](#troubleshooting)
 
 ## Pixel Dark shortcuts
 
 | What you want to do | Default | Alternative |
 | --- | --- | --- |
 | Switch workbenches | Hold **Tab**, point, release | **F6**, **F7** or **F8** |
-| Run a tool in the current workbench | Hold **Shift+Tab**, point, release | **Ctrl+Alt+Space** or **Disabled** |
-| Find a command by name | **Ctrl+Alt+P** | **Ctrl+Shift+K**, **Ctrl+K** or **Menu only** |
-| Show tools for selected geometry | **Shift+Q** | **Ctrl+Alt+Q** or automatic activation |
+| Run a tool in the current workbench | Press **Ctrl+Space**, then click | **Shift+Space**, **Shift+Tab**, **Ctrl+Alt+Space** or **Disabled** |
+| Find a command by name | **Ctrl+Alt+P** | **Shift+P**, **Ctrl+Shift+K**, **Ctrl+K** or **Menu only** |
+| Show tools for selected geometry | **Shift+Q** | **Shift + right-click** in 3D, **Ctrl+Alt+Q** or automatic activation |
 | Dismiss the open Aurora control | **Esc** | Release in the center of the Pie Menu to cancel |
 
 Change these defaults under **Aurora → Aurora Settings…**. The shortcuts are specific to Pixel Dark. Plain **Q** remains available for Sketcher sequences such as **Q, S** and **Q, P**.
@@ -82,9 +82,9 @@ Choose **Apply** to save. **Cancel** discards pending changes. The wheel stays o
 
 ## Smart Pie Menu
 
-Click inside the 3D view. Hold **Shift+Tab**, move onto a segment, read the tool name in the center and release **Tab** to run it. Keep the pointer inside the ring. Release at the center or outside the ring, or press **Esc**, to cancel. Dimmed commands are unavailable. A command may still require more input.
+Click inside the 3D view. Press **Ctrl+Space** once, release the keys and move onto a segment. Read the tool name in the center and click to run it. Click the center or outside the wheel, or press **Esc**, to cancel. Dimmed commands are unavailable. A command may still require more input.
 
-**Try it in Part.** Select the base solid first and the cutting solid second. Hold **Shift+Tab** and point to **Cut** at the upper right. Releasing there runs the native Cut command in selection order. Changing the selection before release cancels the action.
+**Try it in Part.** Select the base solid first and the cutting solid second. Press **Ctrl+Space** and click **Cut** at the upper right. This runs the native Cut command in selection order. Changing the selection before clicking cancels the action.
 
 | Part · Two solids | Sketcher · Editing | Surface Offset |
 | --- | --- | --- |
@@ -101,7 +101,7 @@ The top segment is the first suggestion. The wheel uses the active workbench and
 | Surface | Filling, Sections and Blend Curve. Extend Face comes first for a face. |
 | Surface Offset | Six tools when the extension is installed and active. |
 
-Under **Aurora → Aurora Settings… → Pie Menu**, both wheels share radius, icon size and animation. The smart shortcut works independently of the workbench wheel. Use **Ctrl+Alt+Space** if Shift+Tab conflicts with another shortcut. Other workbenches, editors and active tasks keep their normal key handling, except for the sketch tools during sketch editing.
+Under **Aurora → Aurora Settings… → Pie Menu**, both wheels share radius, icon size and animation. The smart shortcut works independently of the workbench wheel. Existing installations keep saved shortcuts. Choose **Ctrl+Space**, **Shift+Space**, **Shift+Tab** or **Ctrl+Alt+Space** here. All four open the same click-to-run menu. Other workbenches, editors and active tasks keep their normal key handling, except for the sketch tools during sketch editing.
 
 ## Command Palette
 
@@ -119,7 +119,7 @@ Use **Ctrl+Alt+P** or **Aurora → Command Palette…** when you know what you w
 - **Favorites** lists commands saved with **Add favorite**. Select a saved command and choose **Remove favorite** to unpin it. These favorites are separate from the workbenches in the Pie Menu.
 - **Recent** tracks the last 15 distinct commands launched through Aurora. Contextual Toolbar actions share this history. Favorites and history persist in your FreeCAD profile.
 
-Change the shortcut in **Aurora Settings… → Appearance → Command Palette**. Choose **Menu only** if you prefer the menu or if your desktop uses the available shortcuts.
+Choose **Shift+P** or another shortcut in **Aurora Settings… → Appearance → Command Palette**. Choose **Menu only** if you prefer the menu or if your desktop uses the available shortcuts.
 
 ## Contextual Toolbar
 
@@ -162,17 +162,31 @@ Open **Aurora → Aurora Settings… → Contextual Toolbar**.
 
 | Mode | Behavior |
 | --- | --- |
-| **Manual** | The default. Open the toolbar with the shortcut or Aurora menu. |
-| **Automatic** | Show the toolbar after a short pause in selection. The shortcut still works. |
+| **Manual** | The default. Use the keyboard shortcut, Shift + right-click or the Aurora menu. |
+| **Automatic** | The toolbar appears near the bottom of the 3D view after a pause. It moves to the top for selections near the bottom. Manual shortcuts still work. |
 | **Disabled** | Stop opening the toolbar and hide its Aurora menu entry. |
 
-![Contextual Toolbar settings with Manual activation and Shift+Q](docs/images/context-settings.png)
+With **Shift + Right Click** enabled, select geometry first, then hold **Shift** and right-click in the 3D view. A plain right-click keeps the native context menu.
+
+![Contextual Toolbar settings with Automatic activation and Shift+Q](docs/images/context-settings.png)
 
 ### Surface Offset integration
 
 With the separate Surface Offset workbench installed, Aurora can suggest **Stitch**, **Offset**, **Normals**, **Extend** and **Make Solid** for compatible selections. A planar face on a solid can expose **Extend**. Selecting the entire solid gives a different set of tools. For commands outside that set, search the Command Palette.
 
 Aurora uses the extension's local GIFs when available. The Surface Offset toolbar keeps its own hover help. Without the extension, the contextual bar can offer FreeCAD’s **3D Offset** and **Convert to Solid** where applicable.
+
+## Compact panels
+
+Pixel Dark marks the active dock tab with your accent color. Switch between **Model**, **Selection View** and **Smart Tree** using the native tabs. In Model, right-click an object and choose **Rename**. The editor uses the remaining row width and gives the text more vertical space. Press Enter to confirm or Esc to cancel.
+
+Open **Transform** on an object. Expand **Snapping** to set increments or **Utilities** for additional actions. The colored U, V and W labels identify the axes. Use **OK** or **Cancel** at the bottom to finish.
+
+With the FreeCAD Tasks overlay enabled, drag the three dots in the header within the overlay area. **Pin** locks the position for this task. Docked panels stay in place. Other tasks and unrecognized Transform layouts keep their native controls.
+
+| Model and Rename | Transform |
+| --- | --- |
+| ![Model with an active rename field](docs/images/rename.png) | ![Compact Transform inspector](docs/images/transform.png) |
 
 ## Appearance
 
@@ -187,7 +201,7 @@ Open **Aurora → Aurora Settings… → Appearance**. Preview your choices, the
 | Typography | Inter | Pixelify Sans or Jersey 10 for menus and tabs |
 | Icon palette | Steel | Original colors of the Pixel artwork |
 | Animated tooltips | On | Turn off to use static icons in the palette and text help on controls |
-| Command Palette | Ctrl+Alt+P | Ctrl+Shift+K, Ctrl+K or Menu only |
+| Command Palette | Ctrl+Alt+P | Shift+P, Ctrl+Shift+K, Ctrl+K or Menu only |
 
 ![Appearance with Mint, Normal spacing and Pixel buttons](docs/images/appearance.png)
 
@@ -252,5 +266,6 @@ Window scaling, translations and custom layouts can cause overflow. FreeCAD reta
 | 2.5 | Settings sidebar, six accents, interface density and toolbar borders |
 | 2.6 | Smart Pie Menu for six workbenches |
 | 2.7 | Smart Tree with virtual groups, search, favorites and visibility controls |
+| 2.8 | Compact dock tabs, Model rename and Transform controls |
 
 The screenshots and interaction checks used an isolated Windows FreeCAD 26.3 profile. Physical shortcuts, high-DPI layouts, third-party tools and Fedora Flatpak behavior may vary. See the [project overview and credits](README.md#package-contents) for artwork and font sources.

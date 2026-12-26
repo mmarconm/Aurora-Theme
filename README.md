@@ -86,9 +86,11 @@ Pixel Dark combines graphite panels, a mint selection color and a pixel-art icon
 | Shortcut | Action | Guide |
 | --- | --- | --- |
 | Hold **Tab** | Point to a workbench and release to switch | [Pie Menu](DOCS.md#pie-menu) |
-| Hold **Shift+Tab** | Point to a tool in the current workbench and release to run it | [Smart Pie Menu](DOCS.md#smart-pie-menu) |
-| **Ctrl+Alt+P** | Search commands, save favorites and revisit recent tools | [Command Palette](DOCS.md#command-palette) |
-| **Shift+Q** | Show tools for selected geometry | [Contextual Toolbar](DOCS.md#contextual-toolbar) |
+| **Ctrl+Space** | Click a tool in the current workbench. Existing users keep saved shortcuts | [Smart Pie Menu](DOCS.md#smart-pie-menu) |
+| **Ctrl+Alt+P** or optional **Shift+P** | Search commands, save favorites and revisit recent tools | [Command Palette](DOCS.md#command-palette) |
+| **Shift+Q** or **Shift + right-click** | Show tools for selected geometry | [Contextual Toolbar](DOCS.md#contextual-toolbar) |
+
+Pixel Dark 2.8 adds [compact panels](DOCS.md#compact-panels), a wider Model rename field and a collapsible Transform inspector. The native Tasks dock keeps its current placement.
 
 Open **Aurora → Smart Tree** for a [virtual folder view](DOCS.md#smart-tree) of the active document. Search, favorite and select objects without reorganizing the native Model hierarchy. Eye buttons change object visibility.
 

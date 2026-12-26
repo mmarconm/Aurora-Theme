@@ -124,3 +124,18 @@ Windows FreeCAD 26.3 isolated offscreen profile. Simulated keyboard and pointer 
 smart_tree.py owns the dock, coalesced document updates and selection sync. tree_groups.py provides classification and pixel icons. Never reparent document objects. Treat source workbench as a heuristic and object visibility as a local flag. Only explicit eye actions or Space may edit visibility. Store favorites in AuroraPixel by document UID and internal name. Remove both observers and detach the dock on theme exit.
 
 Windows FreeCAD 26.3, isolated offscreen profile. Verified group modes, rename, error indication, filtered visibility and Undo, selection order, document switching, favorites, reopening and zero/one Smart Tree dock on light/Pixel transitions. Verify large assemblies, nested visibility, custom dock arrangements, saved document identifiers and Fedora manually.
+
+### Sketcher on-view dimensions
+
+FreeCAD 26.3 on Windows can collapse the inner qt_spinbox_lineedit to 1 px and reset its text to black when an on-view quantity changes width. Keep DimensionEditors scoped to no-button Gui::QuantitySpinBox editors under Gui::View3DInventor and remove its event filter on theme exit. The isolated rectangle test confirmed legible focused and inactive values including -123.45 mm and 12345.67 mm. Check other display scales and Fedora manually.
+
+### Pixel shortcut and placement refinement
+
+Keep Tab hold-to-switch separate from the click-to-run Smart Pie Menu. Ctrl+Space belongs to the Python console only when that widget has focus. Preserve saved shortcuts. Shift+P is an optional palette shortcut. Shift + right-click requires a selection in the 3D view and can be disabled independently. Automatic placement uses the selection cursor position and the 3D view bounds.
+
+Windows FreeCAD 26.3 isolated profile with simulated Qt input. Verified Shift+P launch and typing P in Smart Tree search, Ctrl+Space release without dispatch, Box by click, outside click, Escape, Shift + right-click and both automatic toolbar positions. Check physical mouse navigation, OS shortcuts and Fedora manually.
+
+## Pixel Dark 2.8
+
+- Keep panel styling local to Pixel Dark. Resize the native Model editor and adapt only recognized Transform layouts. Preserve the Tasks dock, native actions and original controls on teardown.
+- Verified in an isolated FreeCAD 26.3 Windows profile offscreen. Checked Rename, Selection View, 344 px Transform overlay, drag, pin, foldouts, Cancel, reopen, OK, Sketcher isolation and theme switching. Manual Windows and Fedora checks remain pending.

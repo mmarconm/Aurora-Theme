@@ -80,7 +80,17 @@ def highlights(accent):
 
 def stylesheet(values):
     delta = DENSITIES[values["Density"]]
-    rules = ""
+    color, shade = colors(values["Accent"])
+    rules = f"""
+    QMainWindow > QTabBar::tab:selected, QTabWidget#propertyTab QTabBar::tab:selected {{
+        background: #292b30; color: white; border: none; border-bottom: 2px solid {color};
+    }}
+    QDockWidget#Model Gui--TreeWidget Gui--ExpLineEdit {{
+        border: 1px solid {color}; selection-background-color: {shade}; selection-color: white;
+    }}
+    Gui--DockWnd--SelectionView QLineEdit:focus {{ border-color: {color}; }}
+    #Tasks QToolButton#AuroraPin:checked {{ color: {color}; }}
+    """
     if values["Accent"] != "Mint":
         rules += highlights(values["Accent"])
     if values["Borders"] != "Pixel" or values["Accent"] != "Mint":

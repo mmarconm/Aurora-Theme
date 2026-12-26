@@ -10,7 +10,7 @@ import FreeCADGui as Gui
 from PySide import QtCore as C, QtGui as G, QtWidgets as W
 
 Qt = C.Qt
-SHORTCUTS = ("Ctrl+Alt+P", "Ctrl+Shift+K", "Ctrl+K", "Menu only")
+SHORTCUTS = ("Ctrl+Alt+P", "Shift+P", "Ctrl+Shift+K", "Ctrl+K", "Menu only")
 MODULES = {"FEM": "Fem", "MeshPart": "Mesh", "Reen": "ReverseEngineering",
            "Arch": "BIM", "Path": "CAM", "Materials": "Material"}
 SURFACE = {
