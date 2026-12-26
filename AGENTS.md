@@ -139,3 +139,8 @@ Windows FreeCAD 26.3 isolated profile with simulated Qt input. Verified Shift+P 
 
 - Keep panel styling local to Pixel Dark. Resize the native Model editor and adapt only recognized Transform layouts. Preserve the Tasks dock, native actions and original controls on teardown.
 - Verified in an isolated FreeCAD 26.3 Windows profile offscreen. Checked Rename, Selection View, 344 px Transform overlay, drag, pin, foldouts, Cancel, reopen, OK, Sketcher isolation and theme switching. Manual Windows and Fedora checks remain pending.
+
+## Pixel Dark · Surface Offset
+
+- Eight original 20 px SVGs use the exact SurfaceOffsetWorkbench and SurfaceOffset_* identifiers. Keep the stock icons in the Surface Offset package independent. The Pixel palette uses these assets even before command registration.
+- Checked SVG parsing and rendering with Qt 6.11.3 at 20 and 24 px in Steel and Original. Manual toolbar and menu verification pending.

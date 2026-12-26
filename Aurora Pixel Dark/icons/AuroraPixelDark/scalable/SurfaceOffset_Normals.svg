@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" shape-rendering="crispEdges">
+  <title>Surface Offset · Offset Normals</title>
+  <path fill="#83ffda" d="M9 2h2v1h-2zM8 3h4v1h-4zM7 4h1v1h-1zM9 4h2v1h-2zM12 4h1v1h-1zM6 5h1v1h-1zM9 5h2v1h-2zM13 5h1v1h-1zM2 6h5v1h-5zM9 6h2v1h-2zM13 6h5v1h-5zM2 7h1v1h-1zM9 7h2v1h-2zM17 7h1v1h-1zM2 8h1v1h-1zM9 8h2v1h-2zM17 8h1v1h-1zM2 9h1v1h-1zM9 9h2v1h-2zM17 9h1v1h-1zM2 10h1v1h-1zM9 10h2v1h-2zM17 10h1v1h-1z"/>
+  <path fill="#2fd5ac" d="M3 7h1v1h-1zM16 7h1v1h-1zM3 8h2v1h-2zM15 8h2v1h-2zM4 9h2v1h-2zM14 9h2v1h-2zM5 10h2v1h-2zM13 10h2v1h-2zM6 11h2v1h-2zM12 11h2v1h-2zM7 12h1v1h-1zM12 12h1v1h-1z"/>
+  <path fill="#10151d" d="M6 12h1v1h-1zM8 12h4v1h-4zM13 12h1v1h-1zM4 13h2v1h-2zM14 13h2v1h-2zM3 14h1v1h-1zM16 14h1v1h-1zM2 15h1v1h-1zM6 15h8v1h-8zM17 15h1v1h-1zM1 16h1v1h-1zM4 16h2v1h-2zM14 16h2v1h-2zM18 16h1v1h-1zM3 17h1v1h-1zM16 17h1v1h-1zM2 18h1v1h-1zM17 18h1v1h-1zM1 19h1v1h-1zM18 19h1v1h-1z"/>
+  <path fill="#c2dcf4" d="M6 13h8v1h-8zM4 14h2v1h-2zM14 14h2v1h-2zM3 15h1v1h-1zM16 15h1v1h-1zM2 16h1v1h-1zM17 16h1v1h-1zM1 17h1v1h-1zM18 17h1v1h-1z"/>
+  <path fill="#45729b" d="M6 14h8v1h-8zM4 15h2v1h-2zM14 15h2v1h-2zM3 16h1v1h-1zM16 16h1v1h-1zM2 17h1v1h-1zM17 17h1v1h-1zM1 18h1v1h-1zM18 18h1v1h-1z"/>
+</svg>

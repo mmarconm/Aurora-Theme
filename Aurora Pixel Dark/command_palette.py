@@ -14,7 +14,8 @@ SHORTCUTS = ("Ctrl+Alt+P", "Shift+P", "Ctrl+Shift+K", "Ctrl+K", "Menu only")
 MODULES = {"FEM": "Fem", "MeshPart": "Mesh", "Reen": "ReverseEngineering",
            "Arch": "BIM", "Path": "CAM", "Materials": "Material"}
 SURFACE = {
-    "SurfaceOffset_Stitch": ("Stitch Surfaces", "stitch"),
+    "SurfaceOffset_Inspector": ("Surface Inspector", "inspector"),
+    "SurfaceOffset_Stitch": ("Smart Stitch", "stitch"),
     "SurfaceOffset_MakeSolid": ("Make Solid", "solid"),
     "SurfaceOffset_Offset": ("Native Offset", "offset"),
     "SurfaceOffset_Normals": ("Offset Normals", "normals"),
@@ -267,7 +268,9 @@ class Palette(W.QDialog):
                 if actions:
                     image = actions[0].icon()
             if image.isNull() and item.key in SURFACE:
-                path = HELP.parent / "icons" / (SURFACE[item.key][1] + ".svg")
+                path = Path(__file__).parent / "icons" / "AuroraPixelDark" / "scalable" / (item.key + ".svg")
+                if not path.is_file():
+                    path = HELP.parent / "icons" / (SURFACE[item.key][1] + ".svg")
                 if path.is_file():
                     image = G.QIcon(str(path))
             if image.isNull():

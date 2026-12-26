@@ -54,8 +54,10 @@ def icon_for(path, steel=True):
     if muted.isNull() or (steel and normal.isNull()):
         return original
     icon = QtGui.QIcon()
+    pixels = original.pixmap(20, 20) if path.stem.startswith("SurfaceOffset") else None
     for size in (16, 20, 24, 32, 40, 48, 64):
-        active = original.pixmap(size, size)
+        active = (pixels.scaled(size, size, QtCore.Qt.KeepAspectRatio, QtCore.Qt.FastTransformation)
+                  if pixels is not None else original.pixmap(size, size))
         idle = normal.scaled(size, size, QtCore.Qt.KeepAspectRatio,
                              QtCore.Qt.FastTransformation) if steel else active
         icon.addPixmap(idle, QtGui.QIcon.Normal)

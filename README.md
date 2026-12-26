@@ -71,6 +71,8 @@ Mod/
 2. Select **Aurora Pixel Dark**, **Aurora Modern** or **Aurora Theme**.
 3. Apply the change and restart FreeCAD to load the icons and interface.
 
+Pixel Dark includes hand-drawn icons for the optional Surface Offset workbench and its seven commands, including Smart Stitch and Surface Inspector. Both Steel and Original palettes are supported.
+
 For Pixel Dark, open **Aurora → Aurora Settings…** to preview [accent colors, density and toolbar borders](DOCS.md#appearance), adjust icon size and typography, or configure animated tooltips.
 
 If Aurora is missing, check that `package.xml` and `InitGui.py` are directly inside `Mod/Aurora-Theme/`. An extra directory from ZIP extraction or a different FreeCAD profile can prevent loading.

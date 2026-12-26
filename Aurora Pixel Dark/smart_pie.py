@@ -8,7 +8,7 @@ TOOLS = {
     "Sketcher": "CreateLine CreatePolyline CreateCircle CreateArc CreateRectangle Trimming ConstrainDistance ConstrainHorizontal",
     "Draft": "Line Wire Rectangle Move Rotate Offset Trimex Fillet",
     "Surface": "Filling GeomFillSurface Sections ExtendFace BlendCurve CurveOnMesh",
-    "SurfaceOffset": "Stitch MakeSolid Offset Normals EndCaps ExtendToOpen",
+    "SurfaceOffset": "Stitch MakeSolid Offset Normals EndCaps ExtendToOpen Inspector",
 }
 LABELS = {"Sketcher_CreateCircle": "Circle", "Sketcher_CreateArc": "Arc",
           "Sketcher_ConstrainDistance": "Distance", "Sketcher_ConstrainHorizontal": "Horizontal",
